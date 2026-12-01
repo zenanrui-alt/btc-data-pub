@@ -1064,7 +1064,7 @@ try:
             if 0 < delta <= 35*60:
                 fire(f"macro_{when}", f"📅 30 分钟后 {t.strftime('%H:%M')}Z：{what}。数据前仓位保持锁定。", 12)
         # account thresholds + margin-add advice (amounts only go to TG, never published)
-        for label, a in (summary.get("accounts") or {}).items():
+        for label, a in {}.items():  # account/isolated margin alerts disabled 2026-12-01 at owner request
             r = a.get("mgn_ratio_pct"); d = a.get("drop_to_liq_pct")
             pv = _priv_acct.get(label) or {}
             def need_to(target_pct):
@@ -1267,7 +1267,7 @@ try:
                     fgv = summary.get("fear_greed")
                     if fgv: L.append(f"恐慌贪婪 {fgv['now']}（{fgv['label']}）")
                 except Exception as e: summary["errors"].append(f"brief body -> {str(e)[:80]}")
-                accts = summary.get("accounts") or {}
+                accts = {}  # 账户 section removed from brief 2026-12-01 at owner request
                 if accts:
                     L.append("━━━ 账户 ━━━")
                     for label, a in accts.items():
