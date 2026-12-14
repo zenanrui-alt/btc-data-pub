@@ -93,6 +93,72 @@ try:
                            "buy_ratio": round(buy / (buy + sell) * 100, 1) if buy + sell else None, "span_min": span}
 except Exception as e:
     summary["errors"].append(f"coinbase -> {e}")
+# 2b) Coinbase extras, read-only (nothing below feeds alerts): order book in 250-USD bins, hourly candles,
+#     and a rolling log of the last-1000-trades taker sample taken on each pass.
+try:
+    _bk = get("https://api.exchange.coinbase.com/products/BTC-USD/book?level=2")
+    def _cbins(rows, rev):
+        a = {}
+        for row in rows:
+            k = int(float(row[0]) // 250 * 250); a[k] = a.get(k, 0.0) + float(row[1])
+        return [[k, round(a[k], 1)] for k in sorted(a, reverse=rev)[:12]]
+    summary["coinbase_book"] = {"best_bid": float(_bk["bids"][0][0]), "best_ask": float(_bk["asks"][0][0]), "bin_usd": 250,
+                                "asks": _cbins(_bk["asks"], False), "bids": _cbins(_bk["bids"], True)}
+except Exception as e:
+    summary["errors"].append(f"coinbase book -> {str(e)[:100]}")
+try:
+    _cc = get("https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600")
+    summary["coinbase_h1"] = [[dt.datetime.utcfromtimestamp(c[0]).strftime("%m-%d %H:%M"), c[4], round(c[5], 1)] for c in _cc[:48]]
+except Exception as e:
+    summary["errors"].append(f"coinbase candles -> {str(e)[:100]}")
+try:
+    _cfl = (json.load(open("summary.json", encoding="utf-8")).get("coinbase_flow") or []) if os.path.exists("summary.json") else []
+    _cb = summary.get("coinbase") or {}
+    if _cb.get("last1000_taker_buy_btc") is not None:
+        _cfl.append({"t": summary["ts_utc"], "px": _cb.get("price"), "buy": _cb["last1000_taker_buy_btc"], "sell": _cb["last1000_taker_sell_btc"], "span_min": _cb.get("span_min")})
+    summary["coinbase_flow"] = _cfl[-200:]
+except Exception as e:
+    summary["errors"].append(f"coinbase flow -> {str(e)[:100]}")
+# 2c) Binance public market data, read-only. Binance often blocks cloud runners, so every call is a probe:
+#     data lands in summary["binance"], and what worked or failed in summary["binance"]["probe"] (never in errors).
+try:
+    _bn = {"probe": {}}; _bdead = set()
+    def _bget(name, grp, hosts, path):
+        if grp in _bdead: _bn["probe"][name] = "skipped"; return None
+        for h in hosts:
+            try:
+                r = get(h + path, timeout=12); _bn["probe"][name] = "ok " + h.split("//")[1]; return r
+            except Exception as e:
+                _bn["probe"][name] = f"fail {h.split('//')[1]}: {str(e)[:60]}"
+        _bdead.add(grp); return None
+    _BSPOT = ["https://data-api.binance.vision", "https://api.binance.com"]; _BFUT = ["https://fapi.binance.com"]
+    _hh = lambda ms: dt.datetime.utcfromtimestamp(int(ms) / 1000).strftime("%m-%d %H:%M")
+    _k = _bget("spot_klines", "spot", _BSPOT, "/api/v3/klines?symbol=BTCUSDT&interval=1h&limit=48")
+    if _k:  # [hour, close, volume BTC, taker net BTC (buy - sell)], newest first
+        _bn["spot_h1"] = [[_hh(x[0]), float(x[4]), round(float(x[5]), 1), round(2 * float(x[9]) - float(x[5]), 1)] for x in _k][::-1]
+    _d = _bget("spot_depth", "spot", _BSPOT, "/api/v3/depth?symbol=BTCUSDT&limit=5000")
+    if _d:
+        def _bbins(rows, rev):
+            a = {}
+            for row in rows:
+                k = int(float(row[0]) // 250 * 250); a[k] = a.get(k, 0.0) + float(row[1])
+            return [[k, round(a[k], 1)] for k in sorted(a, reverse=rev)[:12]]
+        _bn["spot_book"] = {"bin_usd": 250, "asks": _bbins(_d["asks"], False), "bids": _bbins(_d["bids"], True)}
+    _fk = _bget("fut_klines", "fut", _BFUT, "/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=48")
+    if _fk:  # [hour, close, turnover M USD, taker net M USD], newest first
+        _bn["fut_h1"] = [[_hh(x[0]), float(x[4]), round(float(x[7]) / 1e6, 1), round((2 * float(x[10]) - float(x[7])) / 1e6, 1)] for x in _fk][::-1]
+    _fo = _bget("fut_oi", "fut", _BFUT, "/futures/data/openInterestHist?symbol=BTCUSDT&period=1h&limit=48")
+    if _fo:  # [hour, OI BTC, OI B USD], newest first
+        _bn["fut_oi_h1"] = [[_hh(x["timestamp"]), round(float(x["sumOpenInterest"])), round(float(x["sumOpenInterestValue"]) / 1e9, 3)] for x in _fo][::-1]
+    _fl = _bget("fut_ls", "fut", _BFUT, "/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=24")
+    if _fl: _bn["fut_ls_h1"] = [[_hh(x["timestamp"]), round(float(x["longShortRatio"]), 2)] for x in _fl][::-1]
+    _ft = _bget("fut_top_pos", "fut", _BFUT, "/futures/data/topLongShortPositionRatio?symbol=BTCUSDT&period=1h&limit=24")
+    if _ft: _bn["fut_top_pos_h1"] = [[_hh(x["timestamp"]), round(float(x["longShortRatio"]), 2)] for x in _ft][::-1]
+    _fp = _bget("fut_funding", "fut", _BFUT, "/fapi/v1/premiumIndex?symbol=BTCUSDT")
+    if _fp: _bn["fut_funding"] = {"mark": float(_fp["markPrice"]), "rate": float(_fp["lastFundingRate"])}
+    summary["binance"] = _bn
+except Exception as e:
+    summary["binance"] = {"probe": {"error": str(e)[:100]}}
 
 # 3) ETF flows (Coinglass)
 if CG:
