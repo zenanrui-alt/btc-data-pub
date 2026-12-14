@@ -612,18 +612,30 @@ JIN_KW = _re.compile(r"CPI|PPI|非农|就业|失业|美联储|鲍威尔|FOMC|降
 try:
     r = get("https://flash-api.jin10.com/get_flash_list?channel=-8200&vip=1",
             {"x-app-id": "bVBF4FyRTn5NJF5n", "x-version": "1.0.0", "Referer": "https://www.jin10.com/", "Origin": "https://www.jin10.com"})
-    jin = []
+    jin = []; jall = []
     for x in (r.get("data") or [])[:80]:
         dd = x.get("data") or {}
         txt = _clean(dd.get("content") or dd.get("title") or "")
         if not txt and dd.get("name"):
             txt = f"{dd.get('name')} 公布 {dd.get('actual')} 预期 {dd.get('consensus')} 前值 {dd.get('previous')}"
         imp = int(x.get("important") or 0)
+        if txt:
+            jall.append({"id": str(x.get("id")), "time": x.get("time"), "text": txt[:200], "imp": imp, "kw": bool(JIN_KW.search(txt))})
         if txt and JIN_KW.search(txt) and (imp == 1 or x.get("type") == 1):
             jin.append({"id": str(x.get("id")), "time": x.get("time"), "text": txt[:260], "imp": imp})
     summary["jin10"] = jin[:15]
+    # jin10_all: rolling list of recent flashes for reading only (alerts still use "jin10" above).
+    # Merged with the previous run's list; newest first, capped at 300 items.
+    try: _jprev = (json.load(open("summary.json", encoding="utf-8")).get("jin10_all") or []) if os.path.exists("summary.json") else []
+    except Exception: _jprev = []
+    _jids = {j["id"] for j in jall}
+    jall += [j for j in _jprev if isinstance(j, dict) and j.get("id") not in _jids]
+    jall.sort(key=lambda j: j.get("time") or "", reverse=True)
+    summary["jin10_all"] = jall[:300]
 except Exception as e:
     summary["jin10"] = []; summary["errors"].append(f"jin10 -> {str(e)[:100]}")
+    try: summary["jin10_all"] = (json.load(open("summary.json", encoding="utf-8")).get("jin10_all") or [])[:300]
+    except Exception: summary["jin10_all"] = []
 # Stablecoin supply (DefiLlama public API): USDT and all stablecoins, 7/30/60-day change
 try:
     sc = {}
