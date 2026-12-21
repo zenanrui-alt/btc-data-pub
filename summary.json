@@ -1,163 +1,62 @@
 {
- "ts_utc": "2026-12-21T20:38:38Z",
+ "ts_utc": "2026-12-21T20:50:10Z",
  "heatmap": {},
  "heatmap_extra": {},
  "coinbase": {
-  "price": 44606.18,
+  "price": 44593.71,
   "ref": "okx",
-  "binance_price": 44662.0,
-  "premium_pct": -0.125,
+  "binance_price": 44647.6,
+  "premium_pct": -0.121,
   "usdc_usdt": 1.0008,
   "usdt_disc_pct": -0.08,
-  "premium_adj_pct": -0.045,
-  "last1000_taker_buy_btc": 13.225,
-  "last1000_taker_sell_btc": 10.651,
-  "buy_ratio": 55.4,
-  "span_min": 1.3
+  "premium_adj_pct": -0.041,
+  "last1000_taker_buy_btc": 6.036,
+  "last1000_taker_sell_btc": 6.054,
+  "buy_ratio": 49.9,
+  "span_min": 1.2
  },
  "etf": null,
  "errors": [
-  "coinglass BTC https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=BTC&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass BTC https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=BTCUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass ETH https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=ETH&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass ETH https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=ETHUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass SOL https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=SOL&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass SOL https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=SOLUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass UNI https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=UNI&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass UNI https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=UNIUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass SUI https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=SUI&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass SUI https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=SUIUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass ADA https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=ADA&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass ADA https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=ADAUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass XRP https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=XRP&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass XRP https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=XRPUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass DOGE https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=DOGE&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass DOGE https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=DOGEUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass LTC https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=LTC&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass LTC https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=LTCUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass XLM https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=XLM&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass XLM https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=XLMUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass LINK https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=LINK&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass LINK https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=LINKUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass AAVE https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=AAVE&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass AAVE https://open-api-v4.coinglass.com/api/futures/liquidation/heatmap/model1?exchange=Binance&symbol=AAVEUSDT&range=24h -> code=401 msg=Upgrade plan",
-  "coinglass etf -> code=401 msg=Upgrade plan",
-  "cg oi_agg_1h futures/open-interest/aggregated-history -> code=401 msg=Upgrade plan",
-  "cg oi_agg_1h futures/open-interest/aggregated-history -> code=401 msg=Upgrade plan",
-  "cg ls_global_1h futures/global-long-short-account-ratio/history -> code=401 msg=Upgrade plan",
-  "cg ls_global_1h futures/global-long-short-account-ratio/history -> code=401 msg=Upgrade plan",
-  "cg ls_top_acct_1h futures/top-long-short-account-ratio/history -> code=401 msg=Upgrade plan",
-  "cg ls_top_pos_1h futures/top-long-short-position-ratio/history -> code=401 msg=Upgrade plan",
-  "cg liq_agg_1h futures/liquidation/aggregated-history -> code=401 msg=Upgrade plan",
-  "cg liq_by_exch_24h futures/liquidation/exchange-list -> code=401 msg=Upgrade plan",
-  "cg liq_by_exch_24h futures/liquidation/exchange-list -> code=401 msg=Upgrade plan",
-  "cg liq_map_agg futures/liquidation/aggregated-map -> code=401 msg=Upgrade plan",
-  "cg liq_map_agg futures/liquidation/aggregated-map -> code=401 msg=Upgrade plan",
-  "cg orderbook_hist spot/orderbook/history -> code=401 msg=Upgrade plan",
-  "cg orderbook_hist spot/orderbook/history -> code=401 msg=Upgrade plan",
-  "cg opt_max_pain option/max-pain -> code=401 msg=Upgrade plan",
-  "cg opt_max_pain option/max-pain -> code=401 msg=Upgrade plan",
-  "cg opt_info option/info -> code=401 msg=Upgrade plan",
-  "cg funding_oi_weighted futures/funding-rate/oi-weight-history -> code=401 msg=Upgrade plan",
-  "cg stablecoin_mcap index/stableCoin-marketCap-history -> code=401 msg=Upgrade plan",
-  "cg stablecoin_mcap index/stableCoin-marketCap-history -> code=401 msg=Upgrade plan",
-  "cg liq_daily BTC -> code=401 msg=Upgrade plan",
-  "cg liq_daily BTC -> code=401 msg=Upgrade plan",
-  "cg liq_daily ETH -> code=401 msg=Upgrade plan",
-  "cg liq_daily ETH -> code=401 msg=Upgrade plan",
-  "cg liq_daily SOL -> code=401 msg=Upgrade plan",
-  "cg liq_daily SOL -> code=401 msg=Upgrade plan",
-  "cg liq_daily UNI -> code=401 msg=Upgrade plan",
-  "cg liq_daily UNI -> code=401 msg=Upgrade plan",
-  "cg liq_daily ADA -> code=401 msg=Upgrade plan",
-  "cg liq_daily ADA -> code=401 msg=Upgrade plan",
-  "cg liq_daily DOGE -> code=401 msg=Upgrade plan",
-  "cg liq_daily DOGE -> code=401 msg=Upgrade plan",
-  "cg liq_daily XRP -> code=401 msg=Upgrade plan",
-  "cg liq_daily XRP -> code=401 msg=Upgrade plan",
-  "cg liq_daily XLM -> code=401 msg=Upgrade plan",
-  "cg liq_daily XLM -> code=401 msg=Upgrade plan",
-  "cg liq_daily SUI -> code=401 msg=Upgrade plan",
-  "cg liq_daily SUI -> code=401 msg=Upgrade plan",
-  "cg liq_daily LTC -> code=401 msg=Upgrade plan",
-  "cg liq_daily LTC -> code=401 msg=Upgrade plan",
-  "cg liq_daily LINK -> code=401 msg=Upgrade plan",
-  "cg liq_daily LINK -> code=401 msg=Upgrade plan",
-  "cg liq_daily AAVE -> code=401 msg=Upgrade plan",
-  "cg liq_daily AAVE -> code=401 msg=Upgrade plan",
-  "cg coin_agg ETH oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg ETH ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg ETH top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg ETH top_acct -> code=401 msg=Upgrade plan",
-  "cg coin_agg ETH liq_1h -> code=401 msg=Upgrade plan",
-  "cg coin_agg SOL oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg SOL ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg SOL top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg SOL top_acct -> code=401 msg=Upgrade plan",
-  "cg coin_agg SOL liq_1h -> code=401 msg=Upgrade plan",
-  "cg coin_agg XRP oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg XRP ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg XRP top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg XLM oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg XLM ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg XLM top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg UNI oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg UNI ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg UNI top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg SUI oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg SUI ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg SUI top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg LTC oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg LTC ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg LTC top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg LINK oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg LINK ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg LINK top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg ADA oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg ADA ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg ADA top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg DOGE oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg DOGE ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg DOGE top_pos -> code=401 msg=Upgrade plan",
-  "cg coin_agg AAVE oi -> code=401 msg=Upgrade plan",
-  "cg coin_agg AAVE ls -> code=401 msg=Upgrade plan",
-  "cg coin_agg AAVE top_pos -> code=401 msg=Upgrade plan",
-  "hl whale-position -> code=401 msg=Upgrade plan",
-  "hl whale-alert -> code=401 msg=Upgrade plan",
+  "coinglass skipped this pass -> code=401 msg=Upgrade plan",
   "gold gld_opt -> HTTP Error 403: Forbidden",
-  "etf_hold cg -> code=401 msg=Upgrade plan",
   "tg subs -> HTTP Error 401: Unauthorized",
   "tg 8734.. -> HTTP Error 401: Unauthorized",
+  "tg 8734.. -> HTTP Error 401: Unauthorized",
+  "tg 5107.. -> HTTP Error 401: Unauthorized",
   "tg 5107.. -> HTTP Error 401: Unauthorized",
   "tg 8652.. -> HTTP Error 401: Unauthorized",
+  "tg 8652.. -> HTTP Error 401: Unauthorized",
   "tg 8551.. -> HTTP Error 401: Unauthorized",
+  "tg 8551.. -> HTTP Error 401: Unauthorized",
+  "tg 8942.. -> HTTP Error 401: Unauthorized",
   "tg 8942.. -> HTTP Error 401: Unauthorized"
  ],
  "source": "github-actions",
+ "coinglass_status": "code=401 msg=Upgrade plan",
  "coinbase_book": {
-  "best_bid": 44606.17,
-  "best_ask": 44606.18,
+  "best_bid": 44587.82,
+  "best_ask": 44587.83,
   "bin_usd": 250,
   "asks": [
    [
     44500,
-    122.2
+    116.0
    ],
    [
     44750,
-    54.6
+    21.7
    ],
    [
     45000,
-    51.2
+    53.6
    ],
    [
     45250,
-    18.0
+    20.0
    ],
    [
     45500,
-    11.2
+    14.0
    ],
    [
     45750,
@@ -165,11 +64,11 @@
    ],
    [
     46000,
-    13.5
+    12.5
    ],
    [
     46250,
-    11.8
+    12.8
    ],
    [
     46500,
@@ -191,19 +90,19 @@
   "bids": [
    [
     44500,
-    74.4
+    76.7
    ],
    [
     44250,
-    105.7
+    193.0
    ],
    [
     44000,
-    303.3
+    190.3
    ],
    [
     43750,
-    76.0
+    77.2
    ],
    [
     43500,
@@ -215,23 +114,23 @@
    ],
    [
     43000,
-    138.8
+    139.1
    ],
    [
     42750,
-    19.2
+    19.1
    ],
    [
     42500,
-    126.3
+    126.4
    ],
    [
     42250,
-    86.6
+    86.1
    ],
    [
     42000,
-    276.0
+    276.3
    ],
    [
     41750,
@@ -242,8 +141,8 @@
  "coinbase_h1": [
   [
    "12-21 20:00",
-   44603.77,
-   541.7
+   44639.85,
+   684.4
   ],
   [
    "12-21 19:00",
@@ -482,13 +381,6 @@
   ]
  ],
  "coinbase_flow": [
-  {
-   "t": "2026-12-17T21:19:42Z",
-   "px": 45940.63,
-   "buy": 5.315,
-   "sell": 2.097,
-   "span_min": 1.1
-  },
   {
    "t": "2026-12-17T22:58:10Z",
    "px": 45659.61,
@@ -1881,8 +1773,35 @@
    "buy": 13.225,
    "sell": 10.651,
    "span_min": 1.3
+  },
+  {
+   "t": "2026-12-21T20:50:10Z",
+   "px": 44593.71,
+   "buy": 6.036,
+   "sell": 6.054,
+   "span_min": 1.2
   }
  ],
+ "coinbase_taker": {
+  "last_id": 1196711779,
+  "last_t": "2026-12-21T20:50:07.978549Z",
+  "complete": false,
+  "new_trades": 5000,
+  "hours": {
+   "2026-12-21T20": [
+    28.161,
+    47.893,
+    5.93
+   ]
+  },
+  "today": {
+   "date": "2026-12-21",
+   "buy": 28.2,
+   "sell": 47.9,
+   "net": -19.7,
+   "covered_pct": 0.5
+  }
+ },
  "binance": {
   "probe": {
    "spot_klines": "ok data-api.binance.vision",
@@ -1896,9 +1815,9 @@
   "spot_h1": [
    [
     "12-21 20:00",
-    44661.05,
-    1101.1,
-    -351.4
+    44645.92,
+    1297.7,
+    -299.5
    ],
    [
     "12-21 19:00",
@@ -2188,15 +2107,15 @@
    "asks": [
     [
      44500,
-     120.8
+     135.7
     ],
     [
      44750,
-     113.0
+     142.7
     ],
     [
      45000,
-     27.0
+     26.5
     ],
     [
      45250,
@@ -2204,41 +2123,41 @@
     ],
     [
      45500,
-     20.5
+     20.0
     ],
     [
      45750,
-     21.3
+     21.4
     ],
     [
      46000,
-     465.7
+     315.6
     ]
    ],
    "bids": [
     [
      44500,
-     273.1
+     225.0
     ],
     [
      44250,
-     213.2
+     183.3
     ],
     [
      44000,
-     153.7
+     174.7
     ],
     [
      43750,
-     87.7
+     88.8
     ],
     [
      43500,
-     126.6
+     107.1
     ],
     [
      43250,
-     2.3
+     1.9
     ]
    ]
   }
@@ -6556,95 +6475,6 @@
  },
  "cryptoquant_hist_day": "2026-12-21",
  "cryptoquant_hist_try": 1797811221.359802,
- "cg": {
-  "oi_agg_1h": null,
-  "ls_global_1h": null,
-  "ls_top_acct_1h": null,
-  "ls_top_pos_1h": null,
-  "liq_agg_1h": null,
-  "liq_by_exch_24h": null,
-  "liq_map_agg": null,
-  "orderbook_hist": null,
-  "opt_max_pain": null,
-  "opt_info": null,
-  "funding_oi_weighted": null,
-  "stablecoin_mcap": null,
-  "liq_daily": {
-   "BTC": null,
-   "ETH": null,
-   "SOL": null,
-   "UNI": null,
-   "ADA": null,
-   "DOGE": null,
-   "XRP": null,
-   "XLM": null,
-   "SUI": null,
-   "LTC": null,
-   "LINK": null,
-   "AAVE": null
-  },
-  "coin_agg": {
-   "ETH": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null,
-    "top_acct": null,
-    "liq_1h": null
-   },
-   "SOL": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null,
-    "top_acct": null,
-    "liq_1h": null
-   },
-   "XRP": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "XLM": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "UNI": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "SUI": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "LTC": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "LINK": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "ADA": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "DOGE": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   },
-   "AAVE": {
-    "oi": null,
-    "ls": null,
-    "top_pos": null
-   }
-  }
- },
  "accounts": {
   "大神1": {
    "n_isolated": 0,
@@ -6662,22 +6492,22 @@
    "leverage": 0.0,
    "drop_to_liq_pct": null,
    "coins": {},
-   "avail_pct": 911095.1
+   "avail_pct": 909070.1
   }
  },
  "onchain_liq": {
   "BTC": {
-   "price": 44555.6,
+   "price": 44618.2,
    "n_whales": 11,
    "total_usd": 2365591262,
    "below": [
     {
-     "price": 39877.261999999995,
+     "price": 39710.198,
      "usd": 12456348.276438683,
      "n": 1,
      "long": 12456348.276438683,
      "short": 0,
-     "dist_pct": -10.5
+     "dist_pct": -11.0
     }
    ],
    "above": [],
@@ -6686,166 +6516,166 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 1332755766.7087371,
-     "liq": 10901.801336385308,
+     "liq": 10862.798858090217,
      "lev": 1.3,
      "hf": 4.056,
-     "dist_pct": -75.53,
+     "dist_pct": -75.65,
      "addr": "0x7cd0…c912"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 618956592.9763529,
-     "liq": 14825.076883817344,
+     "liq": 14772.038425167915,
      "lev": 1.4,
      "hf": 3.02,
-     "dist_pct": -66.73,
+     "dist_pct": -66.89,
      "addr": "0xabdb…f8d6"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 74970020.66042902,
-     "liq": 15117.2042544412,
+     "liq": 15063.120675716602,
      "lev": 1.4,
      "hf": 2.962,
-     "dist_pct": -66.07,
+     "dist_pct": -66.24,
      "addr": "0x219d…ded1"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 69856039.16851392,
-     "liq": 16148.503385990654,
+     "liq": 16090.730213156527,
      "lev": 1.4,
      "hf": 2.773,
-     "dist_pct": -63.76,
+     "dist_pct": -63.94,
      "addr": "0x9d8f…b9ea"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 67526978.77142003,
-     "liq": 10556.776564986727,
+     "liq": 10519.00845344833,
      "lev": 1.3,
      "hf": 4.242,
-     "dist_pct": -76.31,
+     "dist_pct": -76.42,
      "addr": "0x8559…36c0"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 61291197.065418124,
-     "liq": 8597.516255595383,
+     "liq": 8566.757628575515,
      "lev": 1.2,
      "hf": 5.208,
-     "dist_pct": -80.7,
+     "dist_pct": -80.8,
      "addr": "0xb561…5f60"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 58237794.15782659,
-     "liq": 17742.024002936763,
+     "liq": 17678.54982241065,
      "lev": 1.4,
-     "hf": 2.744,
-     "dist_pct": -60.18,
+     "hf": 2.743,
+     "dist_pct": -60.38,
      "addr": "0xb213…5e08"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 54397384.80587629,
-     "liq": 15455.093178593923,
+     "liq": 15399.800762446612,
      "lev": 1.4,
      "hf": 2.897,
-     "dist_pct": -65.31,
+     "dist_pct": -65.49,
      "addr": "0x834b…8389"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 12456348.276438683,
-     "liq": 39940.689609491004,
+     "liq": 39797.79708819858,
      "lev": 4.1,
      "hf": 1.121,
-     "dist_pct": -10.36,
+     "dist_pct": -10.8,
      "addr": "0x5f46…0726"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 9033335.67059705,
-     "liq": 56401.979664254046,
+     "liq": 56200.19493897994,
      "lev": null,
      "hf": 0.794,
-     "dist_pct": 26.59,
+     "dist_pct": 25.96,
      "addr": "0xb5c9…adf4"
     },
     {
      "src": "Aave-eth",
      "side": "long",
      "usd": 6109803.576981042,
-     "liq": 53849.655035231655,
+     "liq": 53657.00155193068,
      "lev": null,
      "hf": 0.832,
-     "dist_pct": 20.86,
+     "dist_pct": 20.26,
      "addr": "0x9297…21bf"
     }
    ]
   },
   "ETH": {
-   "price": 1462.86,
+   "price": 1465.31,
    "n_whales": 36,
-   "total_usd": 1381985223,
+   "total_usd": 1367562553,
    "below": [
     {
-     "price": 1367.7740999999999,
-     "usd": 169174554.43630552,
+     "price": 1370.06485,
+     "usd": 167401339.93683976,
      "n": 6,
-     "long": 169174554.43630552,
+     "long": 167401339.93683976,
      "short": 0,
      "dist_pct": -6.5
     },
     {
-     "price": 1309.2596999999998,
-     "usd": 28633398.6141383,
+     "price": 1318.779,
+     "usd": 28333275.715864677,
      "n": 1,
-     "long": 28633398.6141383,
+     "long": 28333275.715864677,
      "short": 0,
-     "dist_pct": -10.5
+     "dist_pct": -10.0
     },
     {
-     "price": 1250.7452999999998,
-     "usd": 13707361.736465314,
+     "price": 1260.1666,
+     "usd": 13563687.100161344,
      "n": 1,
-     "long": 13707361.736465314,
+     "long": 13563687.100161344,
      "short": 0,
-     "dist_pct": -14.5
+     "dist_pct": -14.0
     }
    ],
    "above": [
     {
-     "price": 1536.003,
-     "usd": 59903243.35690606,
+     "price": 1538.5755,
+     "usd": 59275363.47249067,
      "n": 2,
-     "long": 59903243.35690606,
+     "long": 59275363.47249067,
      "short": 0,
      "dist_pct": 5.0
     },
     {
-     "price": 1499.4315,
-     "usd": 25757193.98347963,
+     "price": 1509.2693,
+     "usd": 25487218.21797966,
      "n": 1,
-     "long": 25757193.98347963,
+     "long": 25487218.21797966,
      "short": 0,
-     "dist_pct": 2.5
+     "dist_pct": 3.0
     },
     {
-     "price": 1587.2031,
-     "usd": 7769880.487197821,
+     "price": 1589.8613500000001,
+     "usd": 7688439.9609619295,
      "n": 1,
-     "long": 7769880.487197821,
+     "long": 7688439.9609619295,
      "short": 0,
      "dist_pct": 8.5
     }
@@ -6854,184 +6684,184 @@
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 229112311.28493673,
-     "liq": 938.627294143683,
+     "usd": 226710855.14556488,
+     "liq": 941.0239275836009,
      "lev": 2.1,
-     "hf": 1.61,
-     "dist_pct": -35.84,
+     "hf": 1.593,
+     "dist_pct": -35.78,
      "addr": "0x741a…31f3"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 175984102.4213576,
-     "liq": 899.2052037109985,
+     "usd": 174139513.1855307,
+     "liq": 901.501179199894,
      "lev": 2.0,
-     "hf": 1.692,
-     "dist_pct": -38.53,
+     "hf": 1.674,
+     "dist_pct": -38.48,
      "addr": "0x28a5…a6b0"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 165571132.35525915,
-     "liq": 737.1177197384353,
+     "usd": 163835687.36730826,
+     "liq": 738.9998309739635,
      "lev": 1.7,
-     "hf": 2.004,
-     "dist_pct": -49.61,
+     "hf": 1.983,
+     "dist_pct": -49.57,
      "addr": "0xbf7e…35ee"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 140658201.3941088,
-     "liq": 849.2198038800987,
-     "lev": 1.9,
-     "hf": 1.739,
-     "dist_pct": -41.95,
+     "usd": 139183882.97186217,
+     "liq": 851.3881497107793,
+     "lev": 2.0,
+     "hf": 1.721,
+     "dist_pct": -41.9,
      "addr": "0x3478…ddcf"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 80895319.35197423,
-     "liq": 1369.2314192503054,
-     "lev": 4.5,
-     "hf": 1.079,
-     "dist_pct": -6.4,
+     "usd": 80047409.60755791,
+     "liq": 1372.7275308878382,
+     "lev": 4.7,
+     "hf": 1.067,
+     "dist_pct": -6.32,
      "addr": "0xc70a…3810"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 37042791.70932162,
-     "liq": 1538.0583575017295,
-     "lev": 8.0,
-     "hf": 0.96,
-     "dist_pct": 5.14,
+     "usd": 36654525.190290295,
+     "liq": 1541.985541502379,
+     "lev": 8.6,
+     "hf": 0.95,
+     "dist_pct": 5.23,
      "addr": "0x9992…f242"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 34094226.58003464,
-     "liq": 921.9532747923687,
+     "usd": 33736865.645222485,
+     "liq": 924.3073338125946,
      "lev": 2.1,
-     "hf": 1.602,
-     "dist_pct": -36.98,
+     "hf": 1.585,
+     "dist_pct": -36.92,
      "addr": "0xdea6…1d5c"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 34060321.70250142,
-     "liq": 1035.7135315401238,
-     "lev": 2.4,
-     "hf": 1.426,
-     "dist_pct": -29.2,
+     "usd": 33703316.14394928,
+     "liq": 1038.358059031868,
+     "lev": 2.5,
+     "hf": 1.411,
+     "dist_pct": -29.14,
      "addr": "0x51ab…4eaf"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 32647614.105222974,
-     "liq": 1369.4268603657583,
-     "lev": 4.5,
-     "hf": 1.079,
-     "dist_pct": -6.39,
+     "usd": 32305415.93660808,
+     "liq": 1372.923471030664,
+     "lev": 4.7,
+     "hf": 1.067,
+     "dist_pct": -6.3,
      "addr": "0x2bd7…fb82"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28633398.6141383,
-     "liq": 1312.2109662335465,
-     "lev": 3.9,
-     "hf": 1.126,
-     "dist_pct": -10.3,
+     "usd": 28333275.715864677,
+     "liq": 1315.561485338972,
+     "lev": 4.1,
+     "hf": 1.114,
+     "dist_pct": -10.22,
      "addr": "0xf42b…2b51"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28433327.4985383,
-     "liq": 937.8692876065644,
-     "lev": 2.1,
-     "hf": 1.575,
-     "dist_pct": -35.89,
+     "usd": 28135301.659153283,
+     "liq": 940.26398559902,
+     "lev": 2.2,
+     "hf": 1.558,
+     "dist_pct": -35.83,
      "addr": "0x6b9e…84af"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28320275.594683852,
-     "liq": 508.07875363844767,
+     "usd": 28023434.716451973,
+     "liq": 509.3760508070673,
      "lev": 1.4,
-     "hf": 2.907,
-     "dist_pct": -65.27,
+     "hf": 2.877,
+     "dist_pct": -65.24,
      "addr": "0x3289…9d97"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28127043.945588447,
-     "liq": 1000.8924948165477,
-     "lev": 2.2,
-     "hf": 1.522,
-     "dist_pct": -31.58,
+     "usd": 27832228.43791583,
+     "liq": 1003.4481124059857,
+     "lev": 2.3,
+     "hf": 1.506,
+     "dist_pct": -31.52,
      "addr": "0x7f0b…8809"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 25757193.98347963,
-     "liq": 1502.288718495016,
-     "lev": 6.9,
-     "hf": 0.983,
-     "dist_pct": 2.7,
+     "usd": 25487218.21797966,
+     "liq": 1506.1245704903931,
+     "lev": 7.3,
+     "hf": 0.973,
+     "dist_pct": 2.79,
      "addr": "0x9d6c…6f75"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 22860451.64758444,
-     "liq": 1534.3894023898729,
-     "lev": 7.8,
-     "hf": 0.963,
-     "dist_pct": 4.89,
+     "usd": 22620838.282200374,
+     "liq": 1538.3072183052711,
+     "lev": 8.5,
+     "hf": 0.953,
+     "dist_pct": 4.98,
      "addr": "0x989b…ae18"
     }
    ]
   }
  },
  "fuel5": {
-  "ex_long": 0,
-  "ex_short": 0,
+  "ex_long": null,
+  "ex_short": null,
   "oc_long": 0,
   "oc_short": 0,
   "has_exmap": false
  },
- "okx_top_pos": 0.877474561418893,
+ "okx_top_pos": 0.8772251301987357,
  "whale_entry": {},
  "whale_news": [],
  "ma": {
   "d_ema200": 69001,
   "d_sma200": 68771,
-  "d_sma50": 58996,
+  "d_sma50": 58997,
   "d_sma365": 72380,
-  "w_ema200": 68276,
+  "w_ema200": 68277,
   "n_d": 1000,
   "n_w": 468
  },
  "reversal": {
-  "oi_yi": 21.47,
+  "oi_yi": 21.48,
   "oi_target_yi": 36.3,
   "retail_ls": 2.78,
   "retail_ls_bn": null,
   "retail_ls_bn_24h_high": null,
   "bn_ok": true,
   "wick": null,
-  "spot_buy_15m": 40.7,
+  "spot_buy_15m": 51.6,
   "conds": {
    "oi": true,
    "ls": false,
@@ -7039,8 +6869,29 @@
   },
   "n_ok": 1
  },
- "jin10": [],
+ "jin10": [
+  {
+   "id": "20261222044148046800",
+   "time": "2026-12-22 04:41:48",
+   "text": "【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】金十数据12月22日讯，当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。",
+   "imp": 1
+  }
+ ],
  "jin10_all": [
+  {
+   "id": "20261222044851307800",
+   "time": "2026-12-22 04:48:51",
+   "text": "据伊朗迈赫尔通讯社：关于伊拉克巴士拉至巴格达公路上发生一起针对车辆的恐怖袭击事件，伊朗方面已要求伊拉克相关当局就事件的规模和具体情况作出正式说明，并就伊拉克政府未能保障其公民安全一事向伊拉克政府表达了强烈不满。",
+   "imp": 0,
+   "kw": true
+  },
+  {
+   "id": "20261222044148046800",
+   "time": "2026-12-22 04:41:48",
+   "text": "【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】金十数据12月22日讯，当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。",
+   "imp": 1,
+   "kw": true
+  },
   {
    "id": "20261222043901600800",
    "time": "2026-12-22 04:39:01",
@@ -9126,20 +8977,6 @@
    "text": "【港媒：香港金管局防黑客拟今公布设后量子专家小组】金十数据12月21日讯，据星岛日报报道，消息人士指，香港金管局拟本周初、最快今日公布成立“后量子专家小组”，由该局助理总裁统领小组，并邀请了业界组织如银行公会、主要大银行、4间院校科研团队、两间电信公司加入为小组成员，目的是研究讨论有关科技发展带来的挑战、风险和机遇，以及银行如何应对相关风险，预计首次会议或于今年底至下月期间召开。此外，消息指，金管",
    "imp": 0,
    "kw": false
-  },
-  {
-   "id": "20261221083328971800",
-   "time": "2026-12-21 08:33:28",
-   "text": "【期货盯盘神器专属文章】农产品市场分析：今年美豆价格明显抬升，这会吸引农民在2027年增加大豆种植面积吗？点击阅读。",
-   "imp": 1,
-   "kw": false
-  },
-  {
-   "id": "20261221083251079800",
-   "time": "2026-12-21 08:32:51",
-   "text": "【中信证券：预计2027年上市银行净息差降幅在4bps左右】金十数据12月21日讯，中信证券研报指出，2027年，虽政策利率调整预计存在空间，但考虑存贷两端对称方式、存款自律约束推进等因素，料银行业经营的利率条件变化总体温和。结合存贷收付息率以及投资与同业业务变化，预计2027年上市银行净息差降幅在4bps左右，延续平稳运行态势，为银行业绩稳定打下坚实基础。",
-   "imp": 0,
-   "kw": true
   }
  ],
  "stablecoins": {
@@ -9158,81 +8995,81 @@
  },
  "macro_mkt": {
   "NQ": {
-   "last": 27847.0,
-   "chg24h": -0.02,
-   "chg1h": 0.08
+   "last": 27829.0,
+   "chg24h": -0.06,
+   "chg1h": 0.04
   },
   "NVDA": {
-   "last": 141.45,
-   "chg24h": 0.53,
-   "chg1h": 0.41
+   "last": 140.54,
+   "chg24h": -0.01,
+   "chg1h": -0.22
   },
   "GOLD": {
-   "last": 3623.9,
-   "chg24h": -1.09,
-   "chg1h": -0.05
+   "last": 3624.3,
+   "chg24h": -1.08,
+   "chg1h": -0.04
   },
   "OIL": {
-   "last": 81.82,
-   "chg24h": 1.11,
-   "chg1h": 0.13
+   "last": 81.78,
+   "chg24h": 1.08,
+   "chg1h": 0.15
   },
   "DXY": {
-   "last": 106.201,
-   "chg24h": -0.08,
-   "chg1h": 0.0
+   "last": 106.176,
+   "chg24h": -0.11,
+   "chg1h": -0.0
   },
   "US10Y": {
    "last": 5.01,
    "chg24h": 0.62,
-   "chg1h": -0.06
+   "chg1h": -0.02
   }
  },
  "gold": {
   "GC": {
-   "last": 3631.6,
+   "last": 3635.0,
    "prev": 3677.9,
-   "chg1d": -1.26,
-   "chg5d": -1.57,
+   "chg1d": -1.17,
+   "chg5d": -1.48,
    "hi1m": 3801.8,
    "lo1m": 3535.8,
-   "t": 1797885079
+   "t": 1797885659
   },
   "GVZ": {
-   "last": 27.84,
+   "last": 27.82,
    "prev": 27.12,
-   "chg1d": 2.65,
-   "chg5d": -8.96,
+   "chg1d": 2.58,
+   "chg5d": -9.03,
    "hi1m": 35.84,
    "lo1m": 27.12,
-   "t": 1797884776
+   "t": 1797885346
   },
   "GLD": {
-   "last": 331.309,
+   "last": 331.33,
    "prev": 333.99,
    "chg1d": -0.8,
-   "chg5d": -1.21,
+   "chg5d": -1.2,
    "hi1m": 352.71,
    "lo1m": 325.45,
-   "t": 1797885680
+   "t": 1797886261
   },
   "SI": {
-   "last": 42.185,
+   "last": 42.21,
    "prev": 42.746,
-   "chg1d": -1.31,
-   "chg5d": 1.09,
+   "chg1d": -1.25,
+   "chg5d": 1.15,
    "hi1m": 45.926,
    "lo1m": 40.052,
-   "t": 1797885072
+   "t": 1797885661
   },
   "VIX": {
-   "last": 16.94,
+   "last": 17.01,
    "prev": 17.39,
-   "chg1d": -2.59,
-   "chg5d": -31.17,
+   "chg1d": -2.19,
+   "chg5d": -30.88,
    "hi1m": 28.29,
-   "lo1m": 16.94,
-   "t": 1797884776
+   "lo1m": 17.01,
+   "t": 1797885346
   },
   "cot": [
    {
@@ -9373,8 +9210,8 @@
   "dvol": 66.8,
   "dvol_24h": -5.0,
   "skew_exp": "1JAN27",
-  "put10_iv": 74.6,
-  "call10_iv": 61.39,
+  "put10_iv": 74.68,
+  "call10_iv": 61.52,
   "skew10": 13.2,
   "key_exp": "25DEC26",
   "key_puts": [
@@ -9387,8 +9224,8 @@
    60000,
    100000
   ],
-  "buy_puts_1h": 393,
-  "buy_calls_1h": 151,
+  "buy_puts_1h": 369,
+  "buy_calls_1h": 125,
   "big_1h": [
    {
     "inst": "BTC-25DEC26-75000-P",
@@ -9422,50 +9259,50 @@
  },
  "alts": {
   "ETH": {
-   "oi_m": 1248.4,
-   "oi_chg24": -7.0,
+   "oi_m": 1252.8,
+   "oi_chg24": -6.6,
    "ls": 2.55,
-   "fund": -0.0006
+   "fund": -0.0004
   },
   "SOL": {
-   "oi_m": 188.1,
-   "oi_chg24": -3.4,
-   "ls": 3.21,
-   "fund": 0.0064
+   "oi_m": 187.9,
+   "oi_chg24": -3.5,
+   "ls": 3.2,
+   "fund": 0.0065
   },
   "XRP": {
    "oi_m": 73.2,
-   "oi_chg24": -4.2,
-   "ls": 2.34,
-   "fund": -0.0031
+   "oi_chg24": -4.3,
+   "ls": 2.32,
+   "fund": -0.0028
   },
   "ADA": {
-   "oi_m": 23.6,
-   "oi_chg24": -3.8,
-   "ls": 2.19,
-   "fund": 0.0025
+   "oi_m": 23.7,
+   "oi_chg24": -3.5,
+   "ls": 2.24,
+   "fund": 0.0024
   },
   "DOGE": {
    "oi_m": 53.8,
    "oi_chg24": -4.8,
-   "ls": 2.82,
-   "fund": -0.0016
+   "ls": 2.81,
+   "fund": -0.0017
   },
   "UNI": {
    "oi_m": 24.6,
    "oi_chg24": -6.0,
    "ls": 1.66,
-   "fund": 0.0062
+   "fund": 0.0073
   },
   "SUI": {
-   "oi_m": 18.9,
-   "oi_chg24": -4.5,
-   "ls": 2.52,
-   "fund": 0.0036
+   "oi_m": 19.0,
+   "oi_chg24": -4.3,
+   "ls": 2.49,
+   "fund": 0.0037
   },
   "LTC": {
-   "oi_m": 20.7,
-   "oi_chg24": -5.5,
+   "oi_m": 20.6,
+   "oi_chg24": -5.7,
    "ls": 1.8,
    "fund": 0.01
   }
@@ -9476,6 +9313,7 @@
   "prev": 13
  },
  "alerts_sent": [
-  "📊 20:41Z\n━━━━━━━━━━\n━━━ 机构/大户 ━━━\nCoinbase 溢价 修正 -0.045%（原始 -0.125%，USDT -0.080%） | OKX大户持仓比 0.88(<1偏空)\n期权(25DEC26) 防守位 40k/35k/45k · 押注位 80k/60k/100k · 看跌溢价 13.2\n交易所净流 12-21 +2,892 | 矿工 578 | USDT 7天 -2.3B\n━━━ 散户/高杠杆 ━━━\nOKX OI 21.47亿\n燃料±5%: 下方多单≈0.0亿 | 上方空单≈0.0亿\n链上强平(近): ETH 1536 0.6亿(+5.0%) · 1499 0.3亿(+2.5%)\n山寨 OI24h/散户/费率: ETH -7%/2.5/-0.001% · SOL -3%/3.2/0.006% · XRP -4%/2.3/-0.003% · ADA -4%/2.2/0.003%\n反转: OI 21.47/36.3✅ · 散户 OKX 2.78/2.3❌ · 长下影❌\n━━━ 宏观/技术 ━━━\n均线: 日EMA200 69,001 · 365日 72,380 · 日SMA200 68,771 · 周EMA200 68,276\n外部24h: 纳指 -0.0% · 英伟达 +0.5% · 美元 -0.1% · 黄金 -1.1% · 原油 +1.1% · 10Y 5.01%\n恐慌贪婪 14（Extreme Fear）"
+  "⚡ 金十｜【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】金十数据12月22日讯，当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。",
+  "📊 20:51Z\n━━━━━━━━━━\nBTC 44618 · ETH 1465 · SOL 56.92（支撑/起飞位: CoinGlass 没读到）\n━━━ 机构/大户 ━━━\nCoinbase 溢价 修正 -0.041%（原始 -0.121%，USDT -0.080%） | OKX大户持仓比 0.88(<1偏空)\n期权(25DEC26) 防守位 40k/35k/45k · 押注位 80k/60k/100k · 看跌溢价 13.2\n交易所净流 12-21 +2,892 | 矿工 578 | USDT 7天 -2.3B\n━━━ 散户/高杠杆 ━━━\nOKX OI 21.48亿\n燃料±5%: 交易所部分没读到\n链上强平(近): ETH 1539 0.6亿(+5.0%) · 1509 0.3亿(+3.0%)\n山寨 OI24h/散户/费率: ETH -7%/2.5/-0.000% · SOL -4%/3.2/0.006% · XRP -4%/2.3/-0.003% · ADA -4%/2.2/0.002%\n反转: OI 21.48/36.3✅ · 散户 OKX 2.78/2.3❌ · 长下影❌\n━━━ 宏观/技术 ━━━\n均线: 日EMA200 69,001 · 365日 72,380 · 日SMA200 68,771 · 周EMA200 68,277\n外部24h: 纳指 -0.1% · 英伟达 -0.0% · 美元 -0.1% · 黄金 -1.1% · 原油 +1.1% · 10Y 5.01%\n恐慌贪婪 14（Extreme Fear）"
  ]
 }
