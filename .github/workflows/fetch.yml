@@ -15,7 +15,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 140
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,8 +45,8 @@ jobs:
         run: |
           git config user.name "btc-data-bot"
           git config user.email "bot@users.noreply.github.com"
-          # scheduled runs loop for ~110 min (one pass every 10 min) so GitHub cron delays don't leave gaps; manual runs do one pass
-          if [ "${{ github.event_name }}" = "schedule" ]; then LOOP_MIN=110; else LOOP_MIN=0; fi
+          # scheduled runs loop for ~320 min (one pass every 10 min) so GitHub cron delays don't leave gaps; manual runs do one pass
+          if [ "${{ github.event_name }}" = "schedule" ]; then LOOP_MIN=320; else LOOP_MIN=0; fi
           end=$((SECONDS + LOOP_MIN*60)); first=1
           while :; do
             [ $first = 0 ] && export FORCE_BRIEF=""; first=0
