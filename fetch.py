@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """btc-data collector for GitHub Actions. Keys come from env (repo Secrets).
 Writes summary.json (same schema as upload.ps1) into the repo root."""
-import os, json, time, datetime as dt, urllib.request, urllib.parse
+import os, json, time, datetime as dt, urllib.request, urllib.parse, urllib.error
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36"
 CG = os.environ.get("COINGLASS_KEY", "").strip()
@@ -23,6 +23,24 @@ def cb_price(sym):
         return float(get(f"https://api.exchange.coinbase.com/products/{sym}-USD/ticker")["price"])
     except Exception:
         return None
+
+# 0) CoinGlass probe: when the plan does not cover the API every call answers 401. Two probes per pass replace ~100 failing calls;
+#    as soon as either endpoint answers again, everything below resumes by itself.
+CG_DOWN = None
+if CG:
+    for _u in ("https://open-api-v4.coinglass.com/api/futures/open-interest/aggregated-history?symbol=BTC&interval=1h&limit=2",
+               "https://open-api-v4.coinglass.com/api/futures/liquidation/aggregated-heatmap/model1?symbol=BTC&range=24h"):
+        try:
+            _r = get(_u, {"CG-API-KEY": CG})
+            if str(_r.get("code")) in ("401", "403"): CG_DOWN = f"code={_r.get('code')} msg={str(_r.get('msg'))[:60]}"
+            else: CG_DOWN = None; break          # works, or a temporary problem: keep the normal calls
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403): CG_DOWN = f"HTTP {e.code}"
+            else: CG_DOWN = None; break
+        except Exception:
+            CG_DOWN = None; break
+    if CG_DOWN: CG = ""
+summary["coinglass_status"] = CG_DOWN or ("ok" if CG else "no key")
 
 # 1) Coinglass heatmap
 if CG:
@@ -58,7 +76,7 @@ if CG:
         except Exception as e:
             summary["errors"].append(f"heatmap parse {sym} -> {e}")
 else:
-    summary["errors"].append("coinglass key empty, skipped")
+    summary["errors"].append(f"coinglass skipped this pass -> {CG_DOWN or 'key empty'}")
 
 # 2) Coinbase spot
 try:
@@ -119,6 +137,53 @@ try:
     summary["coinbase_flow"] = _cfl[-200:]
 except Exception as e:
     summary["errors"].append(f"coinbase flow -> {str(e)[:100]}")
+# 2b-2) Coinbase taker flow without gaps: walk back through the public trades until the last trade seen on the previous pass.
+#       "covered_min" says how much of each hour was really read, so a gap is visible instead of looking like low volume.
+#       Coinbase "side" is the maker side: side == "sell" means the taker bought.
+def cb_taker_merge(prev, pages, now, max_pages=80):
+    """pages(after) -> (list of trades newest first, next cursor or None). Returns the new coinbase_taker record."""
+    last_id = int((prev or {}).get("last_id") or 0); last_t = (prev or {}).get("last_t")
+    first_run = last_id == 0
+    rows, after, complete = [], None, False
+    for _ in range(5 if first_run else max_pages):
+        tr, nxt = pages(after)
+        if not tr: break
+        new = [t for t in tr if int(t["trade_id"]) > last_id]; rows += new
+        if len(new) < len(tr): complete = True; break
+        if not nxt or nxt == after: break
+        after = nxt
+    rows = list({int(t["trade_id"]): t for t in rows}.values())
+    p = lambda x: dt.datetime.strptime(x[:19], "%Y-%m-%dT%H:%M:%S")
+    hours = {k: list(v) for k, v in ((prev or {}).get("hours") or {}).items()}
+    out = {"last_id": last_id, "last_t": last_t, "complete": complete or not rows, "new_trades": len(rows)}
+    if rows:
+        rows.sort(key=lambda t: int(t["trade_id"]))
+        for t in rows:
+            h = hours.setdefault(t["time"][:13], [0.0, 0.0, 0.0]); h[0 if t["side"] == "sell" else 1] += float(t["size"])
+        a = p(last_t) if (complete and last_t) else p(rows[0]["time"]); b = p(rows[-1]["time"])
+        while a < b:                                # spread the covered minutes over the hours they belong to
+            e = min(b, a.replace(minute=0, second=0) + dt.timedelta(hours=1))
+            hours.setdefault(a.strftime("%Y-%m-%dT%H"), [0.0, 0.0, 0.0])[2] += (e - a).total_seconds() / 60; a = e
+        out["last_id"] = int(rows[-1]["trade_id"]); out["last_t"] = rows[-1]["time"]
+    out["hours"] = {k: [round(v[0], 3), round(v[1], 3), round(v[2], 2)] for k, v in sorted(hours.items())[-240:]}
+    day = now.strftime("%Y-%m-%d"); td = [v for k, v in out["hours"].items() if k.startswith(day)]
+    el = now.hour * 60 + now.minute + now.second / 60
+    out["today"] = {"date": day, "buy": round(sum(v[0] for v in td), 1), "sell": round(sum(v[1] for v in td), 1),
+                    "net": round(sum(v[0] - v[1] for v in td), 1), "covered_pct": round(min(100.0, sum(v[2] for v in td) / el * 100), 1) if el else None}
+    return out
+try: _cbt_prev = (json.load(open("summary.json", encoding="utf-8")).get("coinbase_taker") or {}) if os.path.exists("summary.json") else {}
+except Exception: _cbt_prev = {}
+def _cb_pages(after):
+    time.sleep(0.15)
+    u = "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000" + (f"&after={after}" if after else "")
+    req = urllib.request.Request(u, headers={"User-Agent": UA, "accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode("utf-8")), r.headers.get("cb-after")
+try:
+    summary["coinbase_taker"] = cb_taker_merge(_cbt_prev, _cb_pages, dt.datetime.utcnow())
+except Exception as e:
+    summary["coinbase_taker"] = _cbt_prev           # keep the bookmark, so the next pass fills this gap
+    summary["errors"].append(f"coinbase taker -> {str(e)[:100]}")
 # 2c) Binance public market data, read-only. Binance often blocks cloud runners, so every call is a probe:
 #     data lands in summary["binance"], and what worked or failed in summary["binance"]["probe"] (never in errors).
 try:
@@ -220,7 +285,7 @@ if CQ:
     summary["cryptoquant"] = dict(_p3)
     summary["cryptoquant_try"] = _p3_try
     summary["cryptoquant_ts"] = _cq_prev.get("cryptoquant_ts")
-    if _cq_now - _p3_try >= 3600 or len(_p3) < len(_cq3_specs) and _cq_now - _p3_try >= 900:
+    if _cq_now - _p3_try >= 7200 or len(_p3) < len(_cq3_specs) and _cq_now - _p3_try >= 900:
         summary["cryptoquant_try"] = _cq_now; _ok = 0
         for k, u in _cq3_specs:
             d = _cq_get(k, u, "cq")
@@ -420,6 +485,14 @@ for _s in ("BTC", "ETH", "SOL"):
         _px_now[_s] = float(get(f"https://www.okx.com/api/v5/market/ticker?instId={_s}-USDT-SWAP")["data"][0]["last"])
     except Exception:
         h_ = summary["heatmap"].get(_s); _px_now[_s] = h_["price"] if h_ else None
+def px_of(sym):
+    """Price for alerts/history: heatmap price when present, otherwise OKX. Never None just because CoinGlass is down."""
+    h_ = summary["heatmap"].get(sym)
+    if h_ and h_.get("price"): return h_["price"]
+    if not _px_now.get(sym):
+        try: _px_now[sym] = float(get(f"https://www.okx.com/api/v5/market/ticker?instId={sym}-USDT")["data"][0]["last"])
+        except Exception as e: summary["errors"].append(f"price {sym} -> {str(e)[:80]}")
+    return _px_now.get(sym)
 _whales = []   # {src, addr, sym, side, usd, liq, entry, lev, hf}
 def _f(v):
     try: return float(v)
@@ -576,7 +649,8 @@ try:
             dpc = (w["liq"] / pxb - 1) * 100
             if w["side"] == "long" and -5 <= dpc < 0: fuel["oc_long"] += w["usd"]
             elif w["side"] == "short" and 0 <= dpc <= 5: fuel["oc_short"] += w["usd"]
-    summary["fuel5"] = {k: round(v) for k, v in fuel.items()}; summary["fuel5"]["has_exmap"] = bool(lm)
+    summary["fuel5"] = {k: round(v) for k, v in fuel.items()}; summary["fuel5"]["has_exmap"] = bool(lm and pxb)
+    if not (lm and pxb): summary["fuel5"]["ex_long"] = summary["fuel5"]["ex_short"] = None   # not read, which is different from zero
     if lm and pxb:
         try:
             _bk = {}
@@ -1097,7 +1171,7 @@ try:
         # 2) ladder feet proximity (main account): coin -> (减仓脚/止盈, 补仓脚)
         FEET = {"BTC": (82474.08, 76441.91), "SOL": (106.31, 93.89), "UNI": (8.0167, 6.9749), "SUI": (0.9645, 0.8792), "ADA": (0.2209, 0.1994)}
         for sym, (tp, foot) in FEET.items():
-            h = summary["heatmap"].get(sym); px = h["price"] if h else None
+            px = px_of(sym)
             if not px: continue
             for name, lvl in (("减仓脚", tp), ("补仓脚", foot)):
                 if lvl and abs(px/lvl-1) <= 0.005:
@@ -1231,7 +1305,7 @@ try:
                 fire("rev_all", f"🟢 反转三条件同时满足：OI {rv['oi_yi']}亿≤{rv['oi_target_yi']} · 散户多空 {rv['retail_ls']:.2f}<2.3 · 放量长下影 {rv['wick']['ts']} 低点 {rv['wick']['low']:,.0f} + 现货买 {rv['spot_buy_15m']}% → 洗盘完成信号（现货第三批/新一轮机器人可开始考虑）", 12)
             elif rv.get("n_ok") == 2:
                 fire("rev_two", "🟡 反转条件 2/3：" + " · ".join(f"{n}{'✅' if ok else '❌'}" for n, ok in (("OI", rv['conds']['oi']), ("散户<2.3", rv['conds']['ls']), ("长下影+现货买", rv['conds']['wick']))), 6)
-            ma = summary.get("ma") or {}; bpx = (summary["heatmap"].get("BTC") or {}).get("price")
+            ma = summary.get("ma") or {}; bpx = px_of("BTC")
             if bpx:
                 for nm, key in (("日线EMA200", "d_ema200"), ("日线SMA200", "d_sma200"), ("周线EMA200", "w_ema200")):
                     lv = ma.get(key)
@@ -1273,6 +1347,8 @@ try:
             try:
                 L = [f"📊 {dt.datetime.utcnow().strftime('%H:%M')}Z", "━━━━━━━━━━"]
                 small = []
+                if not summary["heatmap"]:
+                    L.append(" · ".join(f"{c} {fp(px_of(c))}" for c in ("BTC", "ETH", "SOL") if px_of(c)) + "（支撑/起飞位: CoinGlass 没读到）")
                 for sym, h in summary["heatmap"].items():
                     b = max(h["below"], key=lambda x: x["strength"]) if h["below"] else None
                     a = max(h["above"], key=lambda x: x["strength"]) if h["above"] else None
@@ -1322,7 +1398,9 @@ try:
                     except Exception: pass
                     if row: L.append(" | ".join(row))
                     fu5 = summary.get("fuel5")
-                    if fu5:
+                    if fu5 and not fu5.get("has_exmap"):
+                        L.append("燃料±5%: 交易所部分没读到")
+                    elif fu5:
                         dl = fu5["ex_long"] + fu5["oc_long"]; up = fu5["ex_short"] + fu5["oc_short"]
                         L.append(f"燃料±5%: 下方多单≈{dl/1e8:.1f}亿 | 上方空单≈{up/1e8:.1f}亿")
                     ocl = []
@@ -1370,7 +1448,7 @@ try:
                             if not macro_soon:
                                 for c, v in iso:
                                     dist = -v["liq_dist_pct"]; pp = (_priv_pos.get(label) or {}).get(c) or {}
-                                    h = summary["heatmap"].get(c); near = False
+                                    h = summary["heatmap"].get(c); near = not h   # no support data -> no "reduce margin" suggestion
                                     if h and h["below"]:
                                         b = max(h["below"], key=lambda x: x["strength"]); near = (-b["dist_pct"]) <= 3.0 and b["strength"] >= 0.6
                                     if dist > 30 and not near:
@@ -1453,7 +1531,7 @@ try:
             except Exception: _prev_hk = None
     if _prev_hk != _hk:
         _lm = summary.get("liq_map_btc") or {}
-        _px = _lm.get("px")
+        _px = _lm.get("px") or px_of("BTC")
         def _band(side, pct):
             if not _px: return None
             return round(sum(v for p, v in (_lm.get(side) or []) if abs(p - _px) / _px <= pct) / 1e6, 1)
@@ -1470,7 +1548,8 @@ try:
                 "usdt_disc": (summary.get("coinbase") or {}).get("usdt_disc_pct"),
                 "okx_ls": (summary.get("reversal") or {}).get("retail_ls"), "okx_top": summary.get("okx_top_pos"),
                 "fuel5": summary.get("fuel5"),
-                "liqmap": {"b5": _band("below", 0.05), "a5": _band("above", 0.05), "b10": _band("below", 0.10), "a10": _band("above", 0.10),
+                "cb_taker": (summary.get("coinbase_taker") or {}).get("today"),
+                "liqmap": None if not _lm else {"b5": _band("below", 0.05), "a5": _band("above", 0.05), "b10": _band("below", 0.10), "a10": _band("above", 0.10),
                            "below": [[p, round(v / 1e6, 1)] for p, v in (_lm.get("below") or [])[:24]],
                            "above": [[p, round(v / 1e6, 1)] for p, v in (_lm.get("above") or [])[:24]]},
                 "heat": {k: {"px": v.get("price"), "b": [[x.get("price"), x.get("strength")] for x in (v.get("below") or [])[:3]],
