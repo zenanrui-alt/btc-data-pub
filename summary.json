@@ -1,19 +1,19 @@
 {
- "ts_utc": "2026-12-21T20:50:10Z",
+ "ts_utc": "2026-12-22T01:01:53Z",
  "heatmap": {},
  "heatmap_extra": {},
  "coinbase": {
-  "price": 44593.71,
+  "price": 44879.3,
   "ref": "okx",
-  "binance_price": 44647.6,
-  "premium_pct": -0.121,
-  "usdc_usdt": 1.0008,
-  "usdt_disc_pct": -0.08,
-  "premium_adj_pct": -0.041,
-  "last1000_taker_buy_btc": 6.036,
-  "last1000_taker_sell_btc": 6.054,
-  "buy_ratio": 49.9,
-  "span_min": 1.2
+  "binance_price": 44935.6,
+  "premium_pct": -0.125,
+  "usdc_usdt": 1.00089,
+  "usdt_disc_pct": -0.089,
+  "premium_adj_pct": -0.036,
+  "last1000_taker_buy_btc": 8.857,
+  "last1000_taker_sell_btc": 1.571,
+  "buy_ratio": 84.9,
+  "span_min": 0.9
  },
  "etf": null,
  "errors": [
@@ -34,75 +34,79 @@
  "source": "github-actions",
  "coinglass_status": "code=401 msg=Upgrade plan",
  "coinbase_book": {
-  "best_bid": 44587.82,
-  "best_ask": 44587.83,
+  "best_bid": 44879.3,
+  "best_ask": 44879.31,
   "bin_usd": 250,
   "asks": [
    [
-    44500,
-    116.0
-   ],
-   [
     44750,
-    21.7
+    82.1
    ],
    [
     45000,
-    53.6
+    179.4
    ],
    [
     45250,
-    20.0
+    25.5
    ],
    [
     45500,
-    14.0
+    20.6
    ],
    [
     45750,
-    7.2
+    8.9
    ],
    [
     46000,
-    12.5
+    13.8
    ],
    [
     46250,
-    12.8
+    18.0
    ],
    [
     46500,
-    16.2
+    12.6
    ],
    [
     46750,
-    11.4
+    13.4
    ],
    [
     47000,
-    17.6
+    19.1
    ],
    [
     47250,
-    29.7
+    28.6
+   ],
+   [
+    47500,
+    22.5
    ]
   ],
   "bids": [
    [
+    44750,
+    72.1
+   ],
+   [
     44500,
-    76.7
+    210.7
    ],
    [
     44250,
-    193.0
+    56.6
    ],
    [
     44000,
-    190.3
+    223.2
    ],
    [
     43750,
-    77.2
+    46.4
    ],
    [
     43500,
@@ -110,39 +114,55 @@
    ],
    [
     43250,
-    17.0
+    21.3
    ],
    [
     43000,
-    139.1
+    139.9
    ],
    [
     42750,
-    19.1
+    19.8
    ],
    [
     42500,
-    126.4
+    133.1
    ],
    [
     42250,
-    86.1
+    84.5
    ],
    [
     42000,
-    276.3
-   ],
-   [
-    41750,
-    36.7
+    278.6
    ]
   ]
  },
  "coinbase_h1": [
   [
+   "12-22 00:00",
+   45004.14,
+   253.9
+  ],
+  [
+   "12-21 23:00",
+   44995.99,
+   342.3
+  ],
+  [
+   "12-21 22:00",
+   45073.14,
+   516.4
+  ],
+  [
+   "12-21 21:00",
+   44871.74,
+   489.4
+  ],
+  [
    "12-21 20:00",
-   44639.85,
-   684.4
+   44637.84,
+   790.7
   ],
   [
    "12-21 19:00",
@@ -358,36 +378,9 @@
    "12-20 01:00",
    46973.22,
    176.3
-  ],
-  [
-   "12-20 00:00",
-   46949.02,
-   210.5
-  ],
-  [
-   "12-19 23:00",
-   47045.29,
-   208.5
-  ],
-  [
-   "12-19 22:00",
-   47132.96,
-   166.0
-  ],
-  [
-   "12-19 21:00",
-   47186.68,
-   242.9
   ]
  ],
  "coinbase_flow": [
-  {
-   "t": "2026-12-17T22:58:10Z",
-   "px": 45659.61,
-   "buy": 1.252,
-   "sell": 7.515,
-   "span_min": 1.0
-  },
   {
    "t": "2026-12-17T23:11:20Z",
    "px": 45496.57,
@@ -1780,26 +1773,53 @@
    "buy": 6.036,
    "sell": 6.054,
    "span_min": 1.2
+  },
+  {
+   "t": "2026-12-22T01:01:53Z",
+   "px": 44879.3,
+   "buy": 8.857,
+   "sell": 1.571,
+   "span_min": 0.9
   }
  ],
  "coinbase_taker": {
-  "last_id": 1196711779,
-  "last_t": "2026-12-21T20:50:07.978549Z",
+  "last_id": 1196862600,
+  "last_t": "2026-12-22T01:01:53.719546Z",
   "complete": false,
-  "new_trades": 5000,
+  "new_trades": 80000,
   "hours": {
    "2026-12-21T20": [
     28.161,
     47.893,
     5.93
+   ],
+   "2026-12-21T22": [
+    26.705,
+    92.769,
+    13.13
+   ],
+   "2026-12-21T23": [
+    144.835,
+    197.476,
+    60.0
+   ],
+   "2026-12-22T00": [
+    130.199,
+    125.441,
+    60.0
+   ],
+   "2026-12-22T01": [
+    11.503,
+    5.922,
+    1.88
    ]
   },
   "today": {
-   "date": "2026-12-21",
-   "buy": 28.2,
-   "sell": 47.9,
-   "net": -19.7,
-   "covered_pct": 0.5
+   "date": "2026-12-22",
+   "buy": 141.7,
+   "sell": 131.4,
+   "net": 10.3,
+   "covered_pct": 100.0
   }
  },
  "binance": {
@@ -1814,10 +1834,40 @@
   },
   "spot_h1": [
    [
+    "12-22 01:00",
+    44921.92,
+    32.3,
+    4.0
+   ],
+   [
+    "12-22 00:00",
+    45025.52,
+    878.0,
+    -340.3
+   ],
+   [
+    "12-21 23:00",
+    45047.52,
+    632.6,
+    -123.1
+   ],
+   [
+    "12-21 22:00",
+    45127.27,
+    486.9,
+    58.8
+   ],
+   [
+    "12-21 21:00",
+    44924.29,
+    599.0,
+    11.4
+   ],
+   [
     "12-21 20:00",
-    44645.92,
-    1297.7,
-    -299.5
+    44716.56,
+    1461.6,
+    -258.0
    ],
    [
     "12-21 19:00",
@@ -2070,94 +2120,64 @@
     46670.94,
     569.6,
     -91.9
-   ],
-   [
-    "12-20 01:00",
-    47002.31,
-    280.2,
-    -38.8
-   ],
-   [
-    "12-20 00:00",
-    46979.92,
-    315.6,
-    5.8
-   ],
-   [
-    "12-19 23:00",
-    47076.66,
-    306.1,
-    -23.6
-   ],
-   [
-    "12-19 22:00",
-    47166.0,
-    355.6,
-    -14.5
-   ],
-   [
-    "12-19 21:00",
-    47217.0,
-    495.4,
-    -12.8
    ]
   ],
   "spot_book": {
    "bin_usd": 250,
    "asks": [
     [
-     44500,
-     135.7
-    ],
-    [
      44750,
-     142.7
+     144.0
     ],
     [
      45000,
-     26.5
+     178.2
     ],
     [
      45250,
-     25.6
+     134.4
     ],
     [
      45500,
-     20.0
+     72.8
     ],
     [
      45750,
-     21.4
+     21.3
     ],
     [
      46000,
-     315.6
+     469.1
+    ],
+    [
+     46250,
+     165.5
     ]
    ],
    "bids": [
     [
+     44750,
+     220.1
+    ],
+    [
      44500,
-     225.0
+     375.1
     ],
     [
      44250,
-     183.3
+     143.6
     ],
     [
      44000,
-     174.7
+     170.6
     ],
     [
      43750,
-     88.8
+     79.3
     ],
     [
      43500,
-     107.1
-    ],
-    [
-     43250,
-     1.9
+     4.4
     ]
    ]
   }
@@ -2165,36 +2185,44 @@
  "cryptoquant": {
   "exch_netflow_day": [
    {
+    "date": "2026-12-22",
+    "netflow_total": 61.957287
+   },
+   {
     "date": "2026-12-21",
-    "netflow_total": 2891.964448
+    "netflow_total": -2057.656584
    },
    {
     "date": "2026-12-20",
     "netflow_total": -245.643896
-   },
-   {
-    "date": "2026-12-19",
-    "netflow_total": -1445.949668
    }
   ],
   "exch_reserve_day": [
    {
+    "date": "2026-12-22",
+    "reserve": 3009689.86723117,
+    "reserve_usd": 135451400226.87427
+   },
+   {
     "date": "2026-12-21",
-    "reserve": 3014577.53097617,
-    "reserve_usd": 139922802069.4258
+    "reserve": 3009627.90994417,
+    "reserve_usd": 135448611832.83746
    },
    {
     "date": "2026-12-20",
     "reserve": 3011685.56652817,
     "reserve_usd": 139788570401.8401
-   },
-   {
-    "date": "2026-12-19",
-    "reserve": 3011931.21042417,
-    "reserve_usd": 141732715949.718
    }
   ],
   "taker_buy_sell": [
+   {
+    "date": "2026-12-21",
+    "taker_buy_volume": 7146633317.1359,
+    "taker_sell_volume": 7368181113.172,
+    "taker_buy_ratio": 0.49236822,
+    "taker_sell_ratio": 0.50763178,
+    "taker_buy_sell_ratio": 0.96993182
+   },
    {
     "date": "2026-12-20",
     "taker_buy_volume": 5403694243.342899,
@@ -2210,17 +2238,13 @@
     "taker_buy_ratio": 0.50500047,
     "taker_sell_ratio": 0.49499953,
     "taker_buy_sell_ratio": 1.02020396
-   },
-   {
-    "date": "2026-12-18",
-    "taker_buy_volume": 8496565218.7532,
-    "taker_sell_volume": 8405689858.9186,
-    "taker_buy_ratio": 0.50268826,
-    "taker_sell_ratio": 0.49731174,
-    "taker_buy_sell_ratio": 1.01081117
    }
   ],
   "lth_sopr": [
+   {
+    "date": "2026-12-21",
+    "sopr_ratio": 0.56469314
+   },
    {
     "date": "2026-12-20",
     "sopr_ratio": 3.13368692
@@ -2228,1402 +2252,1410 @@
    {
     "date": "2026-12-19",
     "sopr_ratio": 0.77767102
-   },
-   {
-    "date": "2026-12-18",
-    "sopr_ratio": 0.96613846
    }
   ],
   "miner_outflow": [
    {
+    "date": "2026-12-22",
+    "outflow_total": 1.411533,
+    "outflow_top10": 1.401582,
+    "outflow_mean": 0.04867355
+   },
+   {
     "date": "2026-12-21",
-    "outflow_total": 578.28691,
-    "outflow_top10": 407.551033,
-    "outflow_mean": 0.00345227
+    "outflow_total": 889.448754,
+    "outflow_top10": 603.373289,
+    "outflow_mean": 0.00528336
    },
    {
     "date": "2026-12-20",
     "outflow_total": 356.836373,
     "outflow_top10": 258.677307,
     "outflow_mean": 0.00156735
-   },
-   {
-    "date": "2026-12-19",
-    "outflow_total": 497.845915,
-    "outflow_top10": 368.998494,
-    "outflow_mean": 0.00491365
    }
   ]
  },
- "cryptoquant_try": 1797882383.8796668,
- "cryptoquant_ts": "2026-12-21T19:46:16Z",
+ "cryptoquant_try": 1797901340.5990338,
+ "cryptoquant_ts": "2026-12-22T01:01:53Z",
  "cryptoquant_hist": {
   "btc_netflow": [
    {
+    "date": "2026-12-22",
+    "netflow_total": 61.957287
+   },
+   {
+    "date": "2026-12-21",
+    "netflow_total": -2057.656584
+   },
+   {
     "date": "2026-12-20",
-    "netflow_total": -23958.121523
+    "netflow_total": -245.643896
    },
    {
     "date": "2026-12-19",
-    "netflow_total": -1203.673814
+    "netflow_total": -1445.949668
    },
    {
     "date": "2026-12-18",
-    "netflow_total": -13043.161851
+    "netflow_total": -2336.46577
    },
    {
     "date": "2026-12-17",
-    "netflow_total": -57972.557949
+    "netflow_total": -2390.16442
    },
    {
     "date": "2026-12-16",
-    "netflow_total": 4379.438009
+    "netflow_total": 3464.271219
    },
    {
     "date": "2026-12-15",
-    "netflow_total": -10801.852491
+    "netflow_total": 8960.667884
    },
    {
     "date": "2026-12-14",
-    "netflow_total": -8201.097266
+    "netflow_total": 604.68206
    },
    {
     "date": "2026-12-13",
-    "netflow_total": -1912.926549
+    "netflow_total": -1719.486327
    },
    {
     "date": "2026-12-12",
-    "netflow_total": 3.050994
+    "netflow_total": 207.046322
    },
    {
     "date": "2026-12-11",
-    "netflow_total": 3120.474564
+    "netflow_total": 3214.516711
    },
    {
     "date": "2026-12-10",
-    "netflow_total": -7889.044323
+    "netflow_total": -7826.312005
    },
    {
     "date": "2026-12-09",
-    "netflow_total": -5375.151151
+    "netflow_total": -5981.673641
    },
    {
     "date": "2026-12-08",
-    "netflow_total": -1404.328004
+    "netflow_total": -1995.784254
    },
    {
     "date": "2026-12-07",
-    "netflow_total": -10593.879797
+    "netflow_total": -12103.752107
    },
    {
     "date": "2026-12-06",
-    "netflow_total": -4508.371708
+    "netflow_total": -3986.944844
    },
    {
     "date": "2026-12-05",
-    "netflow_total": -2428.965771
+    "netflow_total": 7719.485851
    },
    {
     "date": "2026-12-04",
-    "netflow_total": 23217.432831
+    "netflow_total": 23222.622079
    },
    {
     "date": "2026-12-03",
-    "netflow_total": 19271.389824
+    "netflow_total": 19274.175817
    },
    {
     "date": "2026-12-02",
-    "netflow_total": 7427.432072
+    "netflow_total": 7427.907114
    },
    {
     "date": "2026-12-01",
-    "netflow_total": 5681.390725
+    "netflow_total": 5681.464055
    },
    {
     "date": "2026-11-30",
-    "netflow_total": 10858.327684
+    "netflow_total": 10916.048457
    },
    {
     "date": "2026-11-29",
-    "netflow_total": 7023.783331
+    "netflow_total": 7024.099038
    },
    {
     "date": "2026-11-28",
-    "netflow_total": -10098.020531
+    "netflow_total": -10097.974351
    },
    {
     "date": "2026-11-27",
-    "netflow_total": 2377.577648
+    "netflow_total": 2378.583719
    },
    {
     "date": "2026-11-26",
-    "netflow_total": -2796.776642
+    "netflow_total": -2796.659474
    },
    {
     "date": "2026-11-25",
-    "netflow_total": 6358.667926
+    "netflow_total": 6368.705716
    },
    {
     "date": "2026-11-24",
-    "netflow_total": -155.590924
+    "netflow_total": -155.562179
    },
    {
     "date": "2026-11-23",
-    "netflow_total": 2738.379678
+    "netflow_total": 2738.419485
    },
    {
     "date": "2026-11-22",
-    "netflow_total": 373.661551
+    "netflow_total": 373.687148
    },
    {
     "date": "2026-11-21",
-    "netflow_total": -9524.795348
+    "netflow_total": -9524.774014
    },
    {
     "date": "2026-11-20",
-    "netflow_total": -488.820046
+    "netflow_total": -488.779365
    },
    {
     "date": "2026-11-19",
-    "netflow_total": 618.372986
+    "netflow_total": 618.401106
    },
    {
     "date": "2026-11-18",
-    "netflow_total": -3982.598559
+    "netflow_total": -3982.578286
    },
    {
     "date": "2026-11-17",
-    "netflow_total": -1141.764337
+    "netflow_total": -1141.7136
    },
    {
     "date": "2026-11-16",
-    "netflow_total": 3583.939168
+    "netflow_total": 3581.971847
    },
    {
     "date": "2026-11-15",
-    "netflow_total": -4125.525676
+    "netflow_total": -4123.841333
    },
    {
     "date": "2026-11-14",
-    "netflow_total": -3190.846109
+    "netflow_total": -3190.820237
    },
    {
     "date": "2026-11-13",
-    "netflow_total": -2921.416118
+    "netflow_total": -2861.312262
    },
    {
     "date": "2026-11-12",
-    "netflow_total": -1612.209398
+    "netflow_total": -1612.266117
    },
    {
     "date": "2026-11-11",
-    "netflow_total": 2796.030075
+    "netflow_total": 2796.478689
    },
    {
     "date": "2026-11-10",
-    "netflow_total": 6253.316988
+    "netflow_total": 6253.355098
    },
    {
     "date": "2026-11-09",
-    "netflow_total": 4681.820164
+    "netflow_total": 4681.789277
    },
    {
     "date": "2026-11-08",
-    "netflow_total": -1460.886246
+    "netflow_total": -1461.706538
    },
    {
     "date": "2026-11-07",
-    "netflow_total": -2889.861301
+    "netflow_total": -2888.449137
    },
    {
     "date": "2026-11-06",
-    "netflow_total": 182.022337
+    "netflow_total": 182.044576
    },
    {
     "date": "2026-11-05",
-    "netflow_total": -719.525366
+    "netflow_total": -719.510306
    },
    {
     "date": "2026-11-04",
-    "netflow_total": -3037.95811
+    "netflow_total": -3037.924414
    },
    {
     "date": "2026-11-03",
-    "netflow_total": 2874.346418
+    "netflow_total": 2874.374832
    },
    {
     "date": "2026-11-02",
-    "netflow_total": 4100.061014
+    "netflow_total": 4100.080566
    },
    {
     "date": "2026-11-01",
-    "netflow_total": -7139.414328
+    "netflow_total": -7224.049299
    },
    {
     "date": "2026-10-31",
-    "netflow_total": -296.014439
+    "netflow_total": -295.99667
    },
    {
     "date": "2026-10-30",
-    "netflow_total": 3141.649673
+    "netflow_total": 3140.677401
    },
    {
     "date": "2026-10-29",
-    "netflow_total": -18917.681897
+    "netflow_total": -18917.663756
    },
    {
     "date": "2026-10-28",
-    "netflow_total": 3185.866745
+    "netflow_total": 3185.894002
    },
    {
     "date": "2026-10-27",
-    "netflow_total": -1002.305935
+    "netflow_total": -1002.28459
    },
    {
     "date": "2026-10-26",
-    "netflow_total": 5896.079365
+    "netflow_total": 5896.097811
    },
    {
     "date": "2026-10-25",
-    "netflow_total": 538.8485
+    "netflow_total": 538.868623
    },
    {
     "date": "2026-10-24",
-    "netflow_total": 953.684078
+    "netflow_total": 954.269603
    },
    {
     "date": "2026-10-23",
-    "netflow_total": 6819.928932
+    "netflow_total": 6819.949445
    },
    {
     "date": "2026-10-22",
-    "netflow_total": -4154.424262
+    "netflow_total": -4152.852688
    },
    {
     "date": "2026-10-21",
-    "netflow_total": -2499.589011
+    "netflow_total": -2499.574372
    },
    {
     "date": "2026-10-20",
-    "netflow_total": 4910.544034
+    "netflow_total": 4910.557263
    },
    {
     "date": "2026-10-19",
-    "netflow_total": 2680.214474
+    "netflow_total": 2680.221248
    },
    {
     "date": "2026-10-18",
-    "netflow_total": -526.750263
+    "netflow_total": -526.742446
    },
    {
     "date": "2026-10-17",
-    "netflow_total": 1882.70752
+    "netflow_total": 1882.624591
    },
    {
     "date": "2026-10-16",
-    "netflow_total": -54.358831
+    "netflow_total": -54.248049
    },
    {
     "date": "2026-10-15",
-    "netflow_total": 6456.58296
+    "netflow_total": 6456.595049
    },
    {
     "date": "2026-10-14",
-    "netflow_total": -1716.426656
+    "netflow_total": -1716.407584
    },
    {
     "date": "2026-10-13",
-    "netflow_total": 26.060685
+    "netflow_total": 26.069254
    },
    {
     "date": "2026-10-12",
-    "netflow_total": -314.989133
+    "netflow_total": -314.44049
    },
    {
     "date": "2026-10-11",
-    "netflow_total": 1022.482926
+    "netflow_total": 1022.490052
    },
    {
     "date": "2026-10-10",
-    "netflow_total": 1809.419413
+    "netflow_total": 1809.424964
    },
    {
     "date": "2026-10-09",
-    "netflow_total": 5548.051636
+    "netflow_total": 5549.313403
    },
    {
     "date": "2026-10-08",
-    "netflow_total": 3762.33333
+    "netflow_total": 3762.346929
    },
    {
     "date": "2026-10-07",
-    "netflow_total": 4174.675604
+    "netflow_total": 4174.687551
    },
    {
     "date": "2026-10-06",
-    "netflow_total": -1100.798723
+    "netflow_total": -1100.788429
    },
    {
     "date": "2026-10-05",
-    "netflow_total": -2790.217865
+    "netflow_total": -2790.21085
    },
    {
     "date": "2026-10-04",
-    "netflow_total": -663.083332
+    "netflow_total": -663.067982
    },
    {
     "date": "2026-10-03",
-    "netflow_total": -99.676705
+    "netflow_total": -99.671448
    },
    {
     "date": "2026-10-02",
-    "netflow_total": -4890.994305
+    "netflow_total": -4890.981442
    },
    {
     "date": "2026-10-01",
-    "netflow_total": 1303.282739
+    "netflow_total": 1303.290687
    },
    {
     "date": "2026-09-30",
-    "netflow_total": -5805.600828
+    "netflow_total": -5718.933468
    },
    {
     "date": "2026-09-29",
-    "netflow_total": 138.177353
+    "netflow_total": 138.043764
    },
    {
     "date": "2026-09-28",
-    "netflow_total": -964.288319
+    "netflow_total": -964.111415
    },
    {
     "date": "2026-09-27",
-    "netflow_total": -1622.264699
+    "netflow_total": -1622.254688
    },
    {
     "date": "2026-09-26",
-    "netflow_total": -1131.422269
+    "netflow_total": -1131.410002
    },
    {
     "date": "2026-09-25",
-    "netflow_total": -4586.74303
+    "netflow_total": -4586.718762
    },
    {
     "date": "2026-09-24",
-    "netflow_total": -6792.259134
+    "netflow_total": -6792.250946
    },
    {
     "date": "2026-09-23",
-    "netflow_total": -6869.298342
+    "netflow_total": -6869.29182
    },
    {
     "date": "2026-09-22",
-    "netflow_total": -8706.724552
+    "netflow_total": -8706.714762
    },
    {
     "date": "2026-09-21",
-    "netflow_total": -137.85763
+    "netflow_total": -137.844891
    },
    {
     "date": "2026-09-20",
-    "netflow_total": 1912.573669
+    "netflow_total": 1912.577973
    },
    {
     "date": "2026-09-19",
-    "netflow_total": 1774.999428
+    "netflow_total": 1775.007051
    },
    {
     "date": "2026-09-18",
-    "netflow_total": 3265.627838
+    "netflow_total": 3265.444059
    },
    {
     "date": "2026-09-17",
-    "netflow_total": 5100.008452
+    "netflow_total": 5100.018342
    },
    {
     "date": "2026-09-16",
-    "netflow_total": 2496.972098
+    "netflow_total": 2497.170305
    },
    {
     "date": "2026-09-15",
-    "netflow_total": 2764.566622
+    "netflow_total": 2764.58576
    },
    {
     "date": "2026-09-14",
-    "netflow_total": 2328.876272
+    "netflow_total": 2328.892812
    },
    {
     "date": "2026-09-13",
-    "netflow_total": 393.616138
+    "netflow_total": 393.627679
    },
    {
     "date": "2026-09-12",
-    "netflow_total": 806.47715
+    "netflow_total": 806.490864
    },
    {
     "date": "2026-09-11",
-    "netflow_total": 1715.891759
+    "netflow_total": 1715.902839
    },
    {
     "date": "2026-09-10",
-    "netflow_total": -3185.196921
+    "netflow_total": -3185.186094
    },
    {
     "date": "2026-09-09",
-    "netflow_total": 2996.736866
+    "netflow_total": 2996.741131
    },
    {
     "date": "2026-09-08",
-    "netflow_total": 2110.186239
+    "netflow_total": 2110.197018
    },
    {
     "date": "2026-09-07",
-    "netflow_total": 683.439816
+    "netflow_total": 683.448081
    },
    {
     "date": "2026-09-06",
-    "netflow_total": 1321.567826
+    "netflow_total": 1321.573669
    },
    {
     "date": "2026-09-05",
-    "netflow_total": -2906.858957
+    "netflow_total": -2906.842418
    },
    {
     "date": "2026-09-04",
-    "netflow_total": -4714.786818
+    "netflow_total": -4714.77546
    },
    {
     "date": "2026-09-03",
-    "netflow_total": 2283.280288
+    "netflow_total": 2283.289896
    },
    {
     "date": "2026-09-02",
-    "netflow_total": 2776.829158
+    "netflow_total": 2776.446933
    },
    {
     "date": "2026-09-01",
-    "netflow_total": 1221.020857
+    "netflow_total": 1221.034704
    },
    {
     "date": "2026-08-31",
-    "netflow_total": -1618.360504
+    "netflow_total": -1646.813174
    },
    {
     "date": "2026-08-30",
-    "netflow_total": 604.395198
+    "netflow_total": 604.402687
    },
    {
     "date": "2026-08-29",
-    "netflow_total": 69.924076
+    "netflow_total": 69.933928
    },
    {
     "date": "2026-08-28",
-    "netflow_total": -2778.973283
+    "netflow_total": -2778.961654
    },
    {
     "date": "2026-08-27",
-    "netflow_total": -2378.926951
+    "netflow_total": -2378.919291
    },
    {
     "date": "2026-08-26",
-    "netflow_total": -8618.239683
+    "netflow_total": -8618.232895
    },
    {
     "date": "2026-08-25",
-    "netflow_total": -1481.964646
-   },
-   {
-    "date": "2026-08-24",
-    "netflow_total": -4994.598789
-   },
-   {
-    "date": "2026-08-23",
-    "netflow_total": 196.675056
+    "netflow_total": -1481.948061
    }
   ],
   "btc_inflow": [
    {
+    "date": "2026-12-22",
+    "inflow_total": 95.856594,
+    "inflow_top10": 84.728453,
+    "inflow_mean": 0.27078134
+   },
+   {
+    "date": "2026-12-21",
+    "inflow_total": 29333.175991,
+    "inflow_top10": 5420.599014,
+    "inflow_mean": 0.92248494
+   },
+   {
     "date": "2026-12-20",
-    "inflow_total": 4722.636382,
-    "inflow_top10": 1055.297782,
-    "inflow_mean": 0.18473777
+    "inflow_total": 6960.962361,
+    "inflow_top10": 1093.96878,
+    "inflow_mean": 0.24998069
    },
    {
     "date": "2026-12-19",
-    "inflow_total": 9452.475913,
-    "inflow_top10": 2093.972614,
-    "inflow_mean": 0.29954607
+    "inflow_total": 9927.413845,
+    "inflow_top10": 2093.972152,
+    "inflow_mean": 0.27616039
    },
    {
     "date": "2026-12-18",
-    "inflow_total": 36665.702138,
-    "inflow_top10": 11643.572902,
-    "inflow_mean": 1.01015792
+    "inflow_total": 37744.838606,
+    "inflow_top10": 11810.406725,
+    "inflow_mean": 0.90571672
    },
    {
     "date": "2026-12-17",
-    "inflow_total": 47757.952493,
-    "inflow_top10": 13791.836814,
-    "inflow_mean": 1.29337718
+    "inflow_total": 52794.794522,
+    "inflow_top10": 13884.967924,
+    "inflow_mean": 1.25035038
    },
    {
     "date": "2026-12-16",
-    "inflow_total": 56052.918464,
-    "inflow_top10": 9392.121492,
-    "inflow_mean": 1.49311202
+    "inflow_total": 59875.282617,
+    "inflow_top10": 8942.119065,
+    "inflow_mean": 1.38571322
    },
    {
     "date": "2026-12-15",
-    "inflow_total": 74310.727523,
-    "inflow_top10": 15283.576326,
-    "inflow_mean": 2.02580905
+    "inflow_total": 77045.222639,
+    "inflow_top10": 15823.36657,
+    "inflow_mean": 1.8135115
    },
    {
     "date": "2026-12-14",
-    "inflow_total": 35073.966667,
-    "inflow_top10": 10454.515433,
-    "inflow_mean": 1.0463906
+    "inflow_total": 41184.060522,
+    "inflow_top10": 12413.631922,
+    "inflow_mean": 1.05762867
    },
    {
     "date": "2026-12-13",
-    "inflow_total": 9273.794691,
-    "inflow_top10": 1487.14849,
-    "inflow_mean": 0.3254534
+    "inflow_total": 9830.342323,
+    "inflow_top10": 1643.956384,
+    "inflow_mean": 0.29933139
    },
    {
     "date": "2026-12-12",
-    "inflow_total": 14836.556682,
+    "inflow_total": 14990.338057,
     "inflow_top10": 4790.549606,
-    "inflow_mean": 0.39037406
+    "inflow_mean": 0.38800896
    },
    {
     "date": "2026-12-11",
-    "inflow_total": 40629.669344,
+    "inflow_total": 40662.39137,
     "inflow_top10": 9727.054076,
-    "inflow_mean": 0.92575805
+    "inflow_mean": 0.92232158
    },
    {
     "date": "2026-12-10",
-    "inflow_total": 37407.412286,
+    "inflow_total": 37443.088807,
     "inflow_top10": 7627.313753,
-    "inflow_mean": 0.89945448
+    "inflow_mean": 0.89759292
    },
    {
     "date": "2026-12-09",
-    "inflow_total": 47417.968894,
+    "inflow_total": 46827.342587,
     "inflow_top10": 13601.187797,
-    "inflow_mean": 1.11797918
+    "inflow_mean": 1.10161246
    },
    {
     "date": "2026-12-08",
-    "inflow_total": 86155.997425,
+    "inflow_total": 85554.402562,
     "inflow_top10": 25489.610437,
-    "inflow_mean": 2.16826469
+    "inflow_mean": 2.14696486
    },
    {
     "date": "2026-12-07",
-    "inflow_total": 80440.213019,
+    "inflow_total": 78928.623858,
     "inflow_top10": 16324.050816,
-    "inflow_mean": 1.8959675
+    "inflow_mean": 1.85710039
    },
    {
     "date": "2026-12-06",
-    "inflow_total": 34131.071348,
+    "inflow_total": 34652.947389,
     "inflow_top10": 4056.707287,
-    "inflow_mean": 0.85633819
+    "inflow_mean": 0.86784241
    },
    {
     "date": "2026-12-05",
-    "inflow_total": 115958.99495,
+    "inflow_total": 113980.895348,
     "inflow_top10": 18612.005252,
-    "inflow_mean": 1.86013563
+    "inflow_mean": 1.82597314
    },
    {
     "date": "2026-12-04",
-    "inflow_total": 137754.719212,
+    "inflow_total": 137759.923924,
     "inflow_top10": 23826.642234,
-    "inflow_mean": 2.30667648
+    "inflow_mean": 2.30417857
    },
    {
     "date": "2026-12-03",
-    "inflow_total": 153149.40841,
+    "inflow_total": 153153.001253,
     "inflow_top10": 28522.216304,
-    "inflow_mean": 2.57108767
+    "inflow_mean": 2.56838842
    },
    {
     "date": "2026-12-02",
-    "inflow_total": 42879.839987,
+    "inflow_total": 42880.325838,
     "inflow_top10": 10704.527999,
-    "inflow_mean": 0.80943539
+    "inflow_mean": 0.80852882
    },
    {
     "date": "2026-12-01",
-    "inflow_total": 41709.446127,
+    "inflow_total": 41709.526863,
     "inflow_top10": 9403.57449,
-    "inflow_mean": 0.68744658
+    "inflow_mean": 0.68699499
    },
    {
     "date": "2026-11-30",
-    "inflow_total": 52023.738267,
+    "inflow_total": 51961.733311,
     "inflow_top10": 16617.282385,
-    "inflow_mean": 0.96217312
+    "inflow_mean": 0.96013846
    },
    {
     "date": "2026-11-29",
-    "inflow_total": 16874.392085,
+    "inflow_total": 16874.712392,
     "inflow_top10": 10367.85912,
-    "inflow_mean": 0.50597877
+    "inflow_mean": 0.50542763
    },
    {
     "date": "2026-11-28",
-    "inflow_total": 8097.650347,
+    "inflow_total": 8097.798708,
     "inflow_top10": 2005.552325,
-    "inflow_mean": 0.2133712
+    "inflow_mean": 0.2130383
    },
    {
     "date": "2026-11-27",
-    "inflow_total": 53661.891652,
+    "inflow_total": 53662.932976,
     "inflow_top10": 13639.040338,
-    "inflow_mean": 0.96620198
+    "inflow_mean": 0.96536902
    },
    {
     "date": "2026-11-26",
-    "inflow_total": 14475.960977,
+    "inflow_total": 14477.084058,
     "inflow_top10": 2552.727431,
-    "inflow_mean": 0.31748313
+    "inflow_mean": 0.31730595
    },
    {
     "date": "2026-11-25",
-    "inflow_total": 51297.007961,
+    "inflow_total": 51307.0445,
     "inflow_top10": 10512.321166,
-    "inflow_mean": 1.00770078
+    "inflow_mean": 1.00756146
    },
    {
     "date": "2026-11-24",
-    "inflow_total": 48926.880218,
+    "inflow_total": 48926.92364,
     "inflow_top10": 11341.300936,
-    "inflow_mean": 1.05632541
+    "inflow_mean": 1.05582485
    },
    {
     "date": "2026-11-23",
-    "inflow_total": 61668.488366,
+    "inflow_total": 61668.528173,
     "inflow_top10": 15079.91121,
-    "inflow_mean": 1.25910589
+    "inflow_mean": 1.25856708
    },
    {
     "date": "2026-11-22",
-    "inflow_total": 17183.428654,
+    "inflow_total": 17184.374532,
     "inflow_top10": 4280.042369,
-    "inflow_mean": 0.47864704
+    "inflow_mean": 0.47850011
    },
    {
     "date": "2026-11-21",
-    "inflow_total": 66605.330824,
+    "inflow_total": 66605.341797,
     "inflow_top10": 20834.565015,
-    "inflow_mean": 1.03983094
+    "inflow_mean": 1.03973372
    },
    {
     "date": "2026-11-20",
-    "inflow_total": 73217.702604,
+    "inflow_total": 73217.785617,
     "inflow_top10": 12047.716251,
-    "inflow_mean": 1.09463136
+    "inflow_mean": 1.09432175
    },
    {
     "date": "2026-11-19",
-    "inflow_total": 36006.19685,
+    "inflow_total": 36006.306738,
     "inflow_top10": 6615.741779,
-    "inflow_mean": 0.56514883
+    "inflow_mean": 0.5649466
    },
    {
     "date": "2026-11-18",
-    "inflow_total": 40482.700043,
+    "inflow_total": 40482.729046,
     "inflow_top10": 8463.809065,
-    "inflow_mean": 0.65208434
+    "inflow_mean": 0.65194829
    },
    {
     "date": "2026-11-17",
-    "inflow_total": 32566.801811,
+    "inflow_total": 32566.98264,
     "inflow_top10": 6621.028009,
-    "inflow_mean": 0.62489066
+    "inflow_mean": 0.62460649
    },
    {
     "date": "2026-11-16",
-    "inflow_total": 31528.521396,
+    "inflow_total": 31527.494654,
     "inflow_top10": 5547.384664,
-    "inflow_mean": 0.7353934
+    "inflow_mean": 0.73502657
    },
    {
     "date": "2026-11-15",
-    "inflow_total": 24775.060729,
+    "inflow_total": 24777.093618,
     "inflow_top10": 6018.682641,
-    "inflow_mean": 0.62298986
+    "inflow_mean": 0.6227278
    },
    {
     "date": "2026-11-14",
-    "inflow_total": 18434.120755,
+    "inflow_total": 18434.151992,
     "inflow_top10": 1983.521416,
-    "inflow_mean": 0.37914687
+    "inflow_mean": 0.37901499
    },
    {
     "date": "2026-11-13",
-    "inflow_total": 37158.390741,
+    "inflow_total": 37156.435253,
     "inflow_top10": 6204.676049,
-    "inflow_mean": 0.72309471
+    "inflow_mean": 0.72281753
    },
    {
     "date": "2026-11-12",
-    "inflow_total": 47880.179878,
+    "inflow_total": 47880.424236,
     "inflow_top10": 13989.345278,
-    "inflow_mean": 1.11062559
+    "inflow_mean": 1.11011626
    },
    {
     "date": "2026-11-11",
-    "inflow_total": 19489.631446,
+    "inflow_total": 19490.08006,
     "inflow_top10": 6965.463419,
-    "inflow_mean": 0.44608907
+    "inflow_mean": 0.44590542
    },
    {
     "date": "2026-11-10",
-    "inflow_total": 46436.087553,
+    "inflow_total": 46436.245707,
     "inflow_top10": 11796.429022,
-    "inflow_mean": 0.99381675
+    "inflow_mean": 0.99343743
    },
    {
     "date": "2026-11-09",
-    "inflow_total": 36159.043871,
+    "inflow_total": 36159.574493,
     "inflow_top10": 7225.041944,
-    "inflow_mean": 0.84938206
+    "inflow_mean": 0.84903554
    },
    {
     "date": "2026-11-08",
-    "inflow_total": 8022.907171,
+    "inflow_total": 8022.69166,
     "inflow_top10": 1768.082438,
-    "inflow_mean": 0.22132158
+    "inflow_mean": 0.22123019
    },
    {
     "date": "2026-11-07",
-    "inflow_total": 7987.798901,
+    "inflow_total": 7989.211936,
     "inflow_top10": 1475.425361,
-    "inflow_mean": 0.1906123
+    "inflow_mean": 0.19047784
    },
    {
     "date": "2026-11-06",
-    "inflow_total": 38029.032041,
+    "inflow_total": 38029.05575,
     "inflow_top10": 6676.619953,
-    "inflow_mean": 0.80713626
+    "inflow_mean": 0.80687988
    },
    {
     "date": "2026-11-05",
-    "inflow_total": 40150.899873,
+    "inflow_total": 40150.914933,
     "inflow_top10": 7890.591233,
-    "inflow_mean": 0.84457089
+    "inflow_mean": 0.84434031
    },
    {
     "date": "2026-11-04",
-    "inflow_total": 34039.538887,
+    "inflow_total": 34039.63846,
     "inflow_top10": 6733.877556,
-    "inflow_mean": 0.7516902
+    "inflow_mean": 0.75124448
    },
    {
     "date": "2026-11-03",
-    "inflow_total": 49524.016813,
+    "inflow_total": 49524.045227,
     "inflow_top10": 10888.604567,
-    "inflow_mean": 1.07621133
+    "inflow_mean": 1.07572104
    },
    {
     "date": "2026-11-02",
-    "inflow_total": 45268.315358,
+    "inflow_total": 45268.353733,
     "inflow_top10": 7914.44673,
-    "inflow_mean": 0.96865845
+    "inflow_mean": 0.96830703
    },
    {
     "date": "2026-11-01",
-    "inflow_total": 20378.521351,
-    "inflow_top10": 4499.660175,
-    "inflow_mean": 0.52260659
+    "inflow_total": 20291.906362,
+    "inflow_top10": 4499.661434,
+    "inflow_mean": 0.52014525
    },
    {
     "date": "2026-10-31",
-    "inflow_total": 8765.23591,
+    "inflow_total": 8765.253679,
     "inflow_top10": 2027.854565,
-    "inflow_mean": 0.22635151
+    "inflow_mean": 0.22622929
    },
    {
     "date": "2026-10-30",
-    "inflow_total": 43578.930797,
+    "inflow_total": 43578.947443,
     "inflow_top10": 6820.053555,
-    "inflow_mean": 0.84952495
+    "inflow_mean": 0.8491611
    },
    {
     "date": "2026-10-29",
-    "inflow_total": 24831.063611,
+    "inflow_total": 24831.104404,
     "inflow_top10": 5643.573056,
-    "inflow_mean": 0.55203449
+    "inflow_mean": 0.55183911
    },
    {
     "date": "2026-10-28",
-    "inflow_total": 34819.898153,
+    "inflow_total": 34819.930477,
     "inflow_top10": 12534.718285,
-    "inflow_mean": 0.79672108
+    "inflow_mean": 0.79632096
    },
    {
     "date": "2026-10-27",
-    "inflow_total": 31222.151242,
+    "inflow_total": 31222.172587,
     "inflow_top10": 11072.330839,
-    "inflow_mean": 0.74423511
+    "inflow_mean": 0.74393416
    },
    {
     "date": "2026-10-26",
-    "inflow_total": 31694.084721,
+    "inflow_total": 31694.102997,
     "inflow_top10": 8925.73903,
-    "inflow_mean": 0.75184639
+    "inflow_mean": 0.75152593
    },
    {
     "date": "2026-10-25",
-    "inflow_total": 6481.846672,
+    "inflow_total": 6481.866795,
     "inflow_top10": 1455.611536,
-    "inflow_mean": 0.1912952
+    "inflow_mean": 0.19121115
    },
    {
     "date": "2026-10-24",
-    "inflow_total": 9037.011899,
+    "inflow_total": 9037.623395,
     "inflow_top10": 1844.101722,
-    "inflow_mean": 0.22515414
+    "inflow_mean": 0.22507405
    },
    {
     "date": "2026-10-23",
-    "inflow_total": 34595.546592,
+    "inflow_total": 34595.567105,
     "inflow_top10": 9754.713899,
-    "inflow_mean": 0.73979015
+    "inflow_mean": 0.73953756
    },
    {
     "date": "2026-10-22",
-    "inflow_total": 28784.281332,
+    "inflow_total": 28785.852017,
     "inflow_top10": 8594.0859,
-    "inflow_mean": 0.63516222
+    "inflow_mean": 0.63490267
    },
    {
     "date": "2026-10-21",
-    "inflow_total": 23442.39962,
+    "inflow_total": 23442.414259,
     "inflow_top10": 3482.340198,
-    "inflow_mean": 0.53423882
+    "inflow_mean": 0.5340931
    },
    {
     "date": "2026-10-20",
-    "inflow_total": 42950.421063,
+    "inflow_total": 42950.434292,
     "inflow_top10": 18266.851667,
-    "inflow_mean": 0.95579191
+    "inflow_mean": 0.95562208
    },
    {
     "date": "2026-10-19",
-    "inflow_total": 20352.492519,
+    "inflow_total": 20352.66798,
     "inflow_top10": 4353.256049,
-    "inflow_mean": 0.46249358
+    "inflow_mean": 0.46242401
    },
    {
     "date": "2026-10-18",
-    "inflow_total": 8272.853293,
+    "inflow_total": 8272.861123,
     "inflow_top10": 833.285515,
-    "inflow_mean": 0.21957304
+    "inflow_mean": 0.21955576
    },
    {
     "date": "2026-10-17",
-    "inflow_total": 14042.961388,
+    "inflow_total": 14042.878482,
     "inflow_top10": 2816.743496,
-    "inflow_mean": 0.32133452
+    "inflow_mean": 0.32125177
    },
    {
     "date": "2026-10-16",
-    "inflow_total": 24538.604493,
+    "inflow_total": 24542.902354,
     "inflow_top10": 2937.658597,
-    "inflow_mean": 0.49352596
+    "inflow_mean": 0.493533
    },
    {
     "date": "2026-10-15",
-    "inflow_total": 31805.525248,
+    "inflow_total": 31805.537337,
     "inflow_top10": 5578.716773,
-    "inflow_mean": 0.62646298
+    "inflow_mean": 0.62635218
    },
    {
     "date": "2026-10-14",
-    "inflow_total": 26657.824542,
+    "inflow_total": 26657.843614,
     "inflow_top10": 2993.326621,
-    "inflow_mean": 0.57545223
+    "inflow_mean": 0.57531603
    },
    {
     "date": "2026-10-13",
-    "inflow_total": 26940.317172,
+    "inflow_total": 26940.326801,
     "inflow_top10": 3303.094231,
-    "inflow_mean": 0.58111124
+    "inflow_mean": 0.58106131
    },
    {
     "date": "2026-10-12",
-    "inflow_total": 31925.493324,
+    "inflow_total": 31926.041967,
     "inflow_top10": 4691.305962,
-    "inflow_mean": 0.72584334
+    "inflow_mean": 0.72569082
    },
    {
     "date": "2026-10-11",
-    "inflow_total": 23462.908648,
+    "inflow_total": 23463.042968,
     "inflow_top10": 4667.574667,
-    "inflow_mean": 0.62268866
+    "inflow_mean": 0.62260961
    },
    {
     "date": "2026-10-10",
-    "inflow_total": 14494.185324,
+    "inflow_total": 14494.790605,
     "inflow_top10": 1632.137951,
-    "inflow_mean": 0.33978445
+    "inflow_mean": 0.33976678
    },
    {
     "date": "2026-10-09",
-    "inflow_total": 34841.170315,
+    "inflow_total": 34841.179713,
     "inflow_top10": 7480.256163,
-    "inflow_mean": 0.6911148
+    "inflow_mean": 0.69106015
    },
    {
     "date": "2026-10-08",
-    "inflow_total": 69726.806897,
+    "inflow_total": 69726.820496,
     "inflow_top10": 24296.792372,
-    "inflow_mean": 1.45960534
+    "inflow_mean": 1.45933069
    },
    {
     "date": "2026-10-07",
-    "inflow_total": 55077.308249,
+    "inflow_total": 55077.320196,
     "inflow_top10": 13930.871726,
-    "inflow_mean": 1.21369124
+    "inflow_mean": 1.21345084
    },
    {
     "date": "2026-10-06",
-    "inflow_total": 25932.119892,
+    "inflow_total": 25932.130186,
     "inflow_top10": 5412.002139,
-    "inflow_mean": 0.57077719
+    "inflow_mean": 0.57067693
    },
    {
     "date": "2026-10-05",
-    "inflow_total": 37250.036332,
+    "inflow_total": 37250.043347,
     "inflow_top10": 9171.201364,
-    "inflow_mean": 0.80702897
+    "inflow_mean": 0.80697668
    },
    {
     "date": "2026-10-04",
-    "inflow_total": 15499.224514,
+    "inflow_total": 15499.239864,
     "inflow_top10": 2779.151816,
-    "inflow_mean": 0.41614242
+    "inflow_mean": 0.41603113
    },
    {
     "date": "2026-10-03",
-    "inflow_total": 18747.978896,
+    "inflow_total": 18747.984153,
     "inflow_top10": 3575.005427,
-    "inflow_mean": 0.44668888
+    "inflow_mean": 0.44664644
    },
    {
     "date": "2026-10-02",
-    "inflow_total": 37011.278075,
+    "inflow_total": 37011.290938,
     "inflow_top10": 7678.457146,
-    "inflow_mean": 0.69589693
+    "inflow_mean": 0.69577943
    },
    {
     "date": "2026-10-01",
-    "inflow_total": 29790.994398,
+    "inflow_total": 29791.05824,
     "inflow_top10": 7038.099331,
-    "inflow_mean": 0.57552681
+    "inflow_mean": 0.57547246
    },
    {
     "date": "2026-09-30",
-    "inflow_total": 28928.724959,
+    "inflow_total": 28928.764466,
     "inflow_top10": 5793.881029,
-    "inflow_mean": 0.56088421
+    "inflow_mean": 0.56077625
    },
    {
     "date": "2026-09-29",
-    "inflow_total": 46479.374621,
+    "inflow_total": 46480.473344,
     "inflow_top10": 13627.2622,
-    "inflow_mean": 0.91974621
+    "inflow_mean": 0.91958598
    },
    {
     "date": "2026-09-28",
-    "inflow_total": 47432.949723,
+    "inflow_total": 47433.12664,
     "inflow_top10": 14165.421264,
-    "inflow_mean": 0.94651986
+    "inflow_mean": 0.94646673
    },
    {
     "date": "2026-09-27",
-    "inflow_total": 12817.153387,
+    "inflow_total": 12817.163398,
     "inflow_top10": 1833.052308,
-    "inflow_mean": 0.33019433
+    "inflow_mean": 0.33011805
    },
    {
     "date": "2026-09-26",
-    "inflow_total": 14481.565257,
+    "inflow_total": 14481.638162,
     "inflow_top10": 3720.154065,
-    "inflow_mean": 0.33894828
+    "inflow_mean": 0.33889446
    },
    {
     "date": "2026-09-25",
-    "inflow_total": 37604.047633,
+    "inflow_total": 37604.149431,
     "inflow_top10": 9172.130565,
-    "inflow_mean": 0.75384495
+    "inflow_mean": 0.75363548
    },
    {
     "date": "2026-09-24",
-    "inflow_total": 28872.890853,
+    "inflow_total": 28872.899041,
     "inflow_top10": 5242.382647,
-    "inflow_mean": 0.61541672
+    "inflow_mean": 0.61531197
    },
    {
     "date": "2026-09-23",
-    "inflow_total": 36064.182898,
+    "inflow_total": 36064.18942,
     "inflow_top10": 8573.892184,
-    "inflow_mean": 0.74727384
+    "inflow_mean": 0.74719657
    },
    {
     "date": "2026-09-22",
-    "inflow_total": 35888.428874,
+    "inflow_total": 35888.438664,
     "inflow_top10": 9035.449965,
-    "inflow_mean": 0.73665645
+    "inflow_mean": 0.7365357
    },
    {
     "date": "2026-09-21",
-    "inflow_total": 53624.570114,
+    "inflow_total": 53624.581395,
     "inflow_top10": 10409.114535,
-    "inflow_mean": 0.96692277
+    "inflow_mean": 0.96681838
    },
    {
     "date": "2026-09-20",
-    "inflow_total": 13495.963536,
+    "inflow_total": 13496.043235,
     "inflow_top10": 2189.273621,
-    "inflow_mean": 0.34460125
+    "inflow_mean": 0.3445681
    },
    {
     "date": "2026-09-19",
-    "inflow_total": 17502.08884,
+    "inflow_total": 17502.096463,
     "inflow_top10": 5089.209374,
-    "inflow_mean": 0.38976681
+    "inflow_mean": 0.38972358
    },
    {
     "date": "2026-09-18",
-    "inflow_total": 46793.25617,
+    "inflow_total": 46793.261767,
     "inflow_top10": 10415.463054,
-    "inflow_mean": 0.836909
+    "inflow_mean": 0.8368193
    },
    {
     "date": "2026-09-17",
-    "inflow_total": 29905.886752,
+    "inflow_total": 29906.522172,
     "inflow_top10": 6941.141057,
-    "inflow_mean": 0.6191695
+    "inflow_mean": 0.61905449
    },
    {
     "date": "2026-09-16",
-    "inflow_total": 38180.085834,
+    "inflow_total": 38180.284041,
     "inflow_top10": 7606.369633,
-    "inflow_mean": 0.83016429
+    "inflow_mean": 0.83004226
    },
    {
     "date": "2026-09-15",
-    "inflow_total": 37754.286778,
+    "inflow_total": 37754.305916,
     "inflow_top10": 6880.818816,
-    "inflow_mean": 0.78108008
+    "inflow_mean": 0.78083816
    },
    {
     "date": "2026-09-14",
-    "inflow_total": 22732.340616,
+    "inflow_total": 22732.357156,
     "inflow_top10": 3615.730497,
-    "inflow_mean": 0.50295014
+    "inflow_mean": 0.50281701
    },
    {
     "date": "2026-09-13",
-    "inflow_total": 11566.841781,
+    "inflow_total": 11566.853322,
     "inflow_top10": 1478.713566,
-    "inflow_mean": 0.31476112
+    "inflow_mean": 0.31468437
    },
    {
     "date": "2026-09-12",
-    "inflow_total": 12516.747816,
+    "inflow_total": 12516.76153,
     "inflow_top10": 1302.787887,
-    "inflow_mean": 0.30200135
+    "inflow_mean": 0.30192155
    },
    {
     "date": "2026-09-11",
-    "inflow_total": 32288.31701,
+    "inflow_total": 32288.32809,
     "inflow_top10": 6786.494864,
-    "inflow_mean": 0.65359643
+    "inflow_mean": 0.65349082
    },
    {
     "date": "2026-09-10",
-    "inflow_total": 25823.30162,
+    "inflow_total": 25823.312447,
     "inflow_top10": 4842.271079,
-    "inflow_mean": 0.54093807
+    "inflow_mean": 0.54083633
    },
    {
     "date": "2026-09-09",
-    "inflow_total": 26297.284034,
+    "inflow_total": 26297.383961,
     "inflow_top10": 6946.11977,
-    "inflow_mean": 0.55773667
+    "inflow_mean": 0.55770331
    },
    {
     "date": "2026-09-08",
-    "inflow_total": 26558.031897,
+    "inflow_total": 26558.045149,
     "inflow_top10": 6573.974807,
-    "inflow_mean": 0.61979071
+    "inflow_mean": 0.61970425
    },
    {
     "date": "2026-09-07",
-    "inflow_total": 13657.225465,
+    "inflow_total": 13657.23373,
     "inflow_top10": 1883.662243,
-    "inflow_mean": 0.32152048
+    "inflow_mean": 0.32147527
    },
    {
     "date": "2026-09-06",
-    "inflow_total": 14416.454567,
+    "inflow_total": 14416.46041,
     "inflow_top10": 4675.218271,
-    "inflow_mean": 0.3795302
+    "inflow_mean": 0.37947041
    },
    {
     "date": "2026-09-05",
-    "inflow_total": 8685.63791,
+    "inflow_total": 8685.654449,
     "inflow_top10": 1496.883794,
-    "inflow_mean": 0.19642765
+    "inflow_mean": 0.19637473
    },
    {
     "date": "2026-09-04",
-    "inflow_total": 29690.988054,
+    "inflow_total": 29690.997962,
     "inflow_top10": 9549.390973,
-    "inflow_mean": 0.56496153
+    "inflow_mean": 0.56487573
    },
    {
     "date": "2026-09-03",
-    "inflow_total": 35940.178043,
+    "inflow_total": 35940.886469,
     "inflow_top10": 7839.931651,
-    "inflow_mean": 0.65325587
+    "inflow_mean": 0.65319751
    },
    {
     "date": "2026-09-02",
-    "inflow_total": 24232.864024,
+    "inflow_total": 24232.87179,
     "inflow_top10": 6376.956656,
-    "inflow_mean": 0.50490393
+    "inflow_mean": 0.50481994
    },
    {
     "date": "2026-09-01",
-    "inflow_total": 31224.790178,
+    "inflow_total": 31249.802538,
     "inflow_top10": 8000.905171,
-    "inflow_mean": 0.62093166
+    "inflow_mean": 0.62131785
    },
    {
     "date": "2026-08-31",
-    "inflow_total": 38671.624083,
+    "inflow_total": 38643.170187,
     "inflow_top10": 7617.292285,
-    "inflow_mean": 0.77835166
+    "inflow_mean": 0.77765375
    },
    {
     "date": "2026-08-30",
-    "inflow_total": 9589.728123,
+    "inflow_total": 9589.735612,
     "inflow_top10": 1651.331659,
-    "inflow_mean": 0.25153385
+    "inflow_mean": 0.25149447
    },
    {
     "date": "2026-08-29",
-    "inflow_total": 12166.234876,
+    "inflow_total": 12166.244728,
     "inflow_top10": 3528.503271,
-    "inflow_mean": 0.28403882
+    "inflow_mean": 0.28401253
    },
    {
     "date": "2026-08-28",
-    "inflow_total": 40462.747233,
+    "inflow_total": 40462.758862,
     "inflow_top10": 10317.316589,
-    "inflow_mean": 0.78131512
+    "inflow_mean": 0.78119466
    },
    {
     "date": "2026-08-27",
-    "inflow_total": 34095.395779,
+    "inflow_total": 34095.403439,
     "inflow_top10": 6994.722896,
-    "inflow_mean": 0.66690261
+    "inflow_mean": 0.66681146
    },
    {
     "date": "2026-08-26",
-    "inflow_total": 24983.39522,
+    "inflow_total": 24983.402008,
     "inflow_top10": 7248.77153,
-    "inflow_mean": 0.52576698
+    "inflow_mean": 0.52573393
    },
    {
     "date": "2026-08-25",
-    "inflow_total": 36059.993077,
+    "inflow_total": 36060.010188,
     "inflow_top10": 7782.865681,
-    "inflow_mean": 0.71752613
-   },
-   {
-    "date": "2026-08-24",
-    "inflow_total": 38454.287717,
-    "inflow_top10": 12811.975989,
-    "inflow_mean": 0.79492068
-   },
-   {
-    "date": "2026-08-23",
-    "inflow_total": 14855.302802,
-    "inflow_top10": 4130.351687,
-    "inflow_mean": 0.37684685
+    "inflow_mean": 0.71739799
    }
   ],
   "btc_outflow": [
    {
+    "date": "2026-12-22",
+    "outflow_total": 33.899307,
+    "outflow_top10": 26.220191,
+    "outflow_mean": 0.72126185
+   },
+   {
+    "date": "2026-12-21",
+    "outflow_total": 31390.832575,
+    "outflow_top10": 8349.731561,
+    "outflow_mean": 5.71469736
+   },
+   {
     "date": "2026-12-20",
-    "outflow_total": 28680.757905,
-    "outflow_top10": 10000.001198,
-    "outflow_mean": 6.759547
+    "outflow_total": 7206.606257,
+    "outflow_top10": 1409.517004,
+    "outflow_mean": 1.51462931
    },
    {
     "date": "2026-12-19",
-    "outflow_total": 10656.149727,
-    "outflow_top10": 3034.242086,
-    "outflow_mean": 2.24104095
+    "outflow_total": 11373.363513,
+    "outflow_top10": 3163.934427,
+    "outflow_mean": 2.29347923
    },
    {
     "date": "2026-12-18",
-    "outflow_total": 49708.863989,
-    "outflow_top10": 21076.697425,
-    "outflow_mean": 9.24816074
+    "outflow_total": 40081.304376,
+    "outflow_top10": 11919.058967,
+    "outflow_mean": 7.12429868
    },
    {
     "date": "2026-12-17",
-    "outflow_total": 105730.510442,
-    "outflow_top10": 63288.099931,
-    "outflow_mean": 16.79061624
+    "outflow_total": 55184.958942,
+    "outflow_top10": 13505.588852,
+    "outflow_mean": 8.46395076
    },
    {
     "date": "2026-12-16",
-    "outflow_total": 51673.480455,
-    "outflow_top10": 11960.164465,
-    "outflow_mean": 7.95343704
+    "outflow_total": 56411.011398,
+    "outflow_top10": 11290.408954,
+    "outflow_mean": 8.42081078
    },
    {
     "date": "2026-12-15",
-    "outflow_total": 85112.580014,
-    "outflow_top10": 12687.947351,
-    "outflow_mean": 13.81697728
+    "outflow_total": 68084.554755,
+    "outflow_top10": 12701.690434,
+    "outflow_mean": 10.69334926
    },
    {
     "date": "2026-12-14",
-    "outflow_total": 43275.063933,
-    "outflow_top10": 12117.894015,
-    "outflow_mean": 7.60278706
+    "outflow_total": 40579.378462,
+    "outflow_top10": 10457.857895,
+    "outflow_mean": 6.97599767
    },
    {
     "date": "2026-12-13",
-    "outflow_total": 11186.72124,
-    "outflow_top10": 2417.946702,
-    "outflow_mean": 2.14263958
+    "outflow_total": 11549.82865,
+    "outflow_top10": 2443.070009,
+    "outflow_mean": 2.18746755
    },
    {
     "date": "2026-12-12",
-    "outflow_total": 14833.505688,
+    "outflow_total": 14783.291735,
     "outflow_top10": 4104.947871,
-    "outflow_mean": 2.70931611
+    "outflow_mean": 2.68250621
    },
    {
     "date": "2026-12-11",
-    "outflow_total": 37509.19478,
+    "outflow_total": 37447.874659,
     "outflow_top10": 6469.12301,
-    "outflow_mean": 6.16927546
+    "outflow_mean": 6.14604869
    },
    {
     "date": "2026-12-10",
-    "outflow_total": 45296.456609,
+    "outflow_total": 45269.400812,
     "outflow_top10": 9044.977971,
-    "outflow_mean": 7.31177669
+    "outflow_mean": 7.29798498
    },
    {
     "date": "2026-12-09",
-    "outflow_total": 52793.120045,
+    "outflow_total": 52809.016228,
     "outflow_top10": 10552.170099,
-    "outflow_mean": 8.00016973
+    "outflow_mean": 7.99651972
    },
    {
     "date": "2026-12-08",
-    "outflow_total": 87560.325429,
+    "outflow_total": 87550.186816,
     "outflow_top10": 21192.725714,
-    "outflow_mean": 12.83499347
+    "outflow_mean": 12.82035244
    },
    {
     "date": "2026-12-07",
-    "outflow_total": 91034.092816,
+    "outflow_total": 91032.375965,
     "outflow_top10": 17327.190244,
-    "outflow_mean": 12.6278392
+    "outflow_mean": 12.60487067
    },
    {
     "date": "2026-12-06",
-    "outflow_total": 38639.443056,
+    "outflow_total": 38639.892233,
     "outflow_top10": 4729.2125,
-    "outflow_mean": 5.52149801
+    "outflow_mean": 5.51604457
    },
    {
     "date": "2026-12-05",
-    "outflow_total": 118387.960721,
-    "outflow_top10": 22321.528213,
-    "outflow_mean": 12.23016123
+    "outflow_total": 106261.409497,
+    "outflow_top10": 14840.858339,
+    "outflow_mean": 10.96495816
    },
    {
     "date": "2026-12-04",
-    "outflow_total": 114537.286381,
+    "outflow_total": 114537.301845,
     "outflow_top10": 19706.528741,
-    "outflow_mean": 13.50197883
+    "outflow_mean": 13.4987981
    },
    {
     "date": "2026-12-03",
-    "outflow_total": 133878.018586,
+    "outflow_total": 133878.825436,
     "outflow_top10": 21192.338959,
-    "outflow_mean": 14.46235482
+    "outflow_mean": 14.45307411
    },
    {
     "date": "2026-12-02",
-    "outflow_total": 35452.407915,
+    "outflow_total": 35452.418724,
     "outflow_top10": 12821.941241,
-    "outflow_mean": 5.94041688
+    "outflow_mean": 5.93147377
    },
    {
     "date": "2026-12-01",
-    "outflow_total": 36028.055402,
+    "outflow_total": 36028.062808,
     "outflow_top10": 12616.639765,
-    "outflow_mean": 5.79042999
+    "outflow_mean": 5.78671102
    },
    {
     "date": "2026-11-30",
-    "outflow_total": 41165.410583,
+    "outflow_total": 41045.684854,
     "outflow_top10": 14025.713699,
-    "outflow_mean": 6.24096583
+    "outflow_mean": 6.21715917
    },
    {
     "date": "2026-11-29",
-    "outflow_total": 9850.608754,
+    "outflow_total": 9850.613354,
     "outflow_top10": 2811.571623,
-    "outflow_mean": 1.69516585
+    "outflow_mean": 1.69429194
    },
    {
     "date": "2026-11-28",
-    "outflow_total": 18195.670878,
+    "outflow_total": 18195.773059,
     "outflow_top10": 10843.107986,
-    "outflow_mean": 3.13502255
+    "outflow_mean": 3.13234172
    },
    {
     "date": "2026-11-27",
-    "outflow_total": 51284.314004,
+    "outflow_total": 51284.349257,
     "outflow_top10": 14814.902372,
-    "outflow_mean": 7.52742023
+    "outflow_mean": 7.52411227
    },
    {
     "date": "2026-11-26",
-    "outflow_total": 17272.737619,
+    "outflow_total": 17273.743532,
     "outflow_top10": 4358.60542,
-    "outflow_mean": 2.97805821
+    "outflow_mean": 2.97669198
    },
    {
     "date": "2026-11-25",
-    "outflow_total": 44938.340035,
+    "outflow_total": 44938.338784,
     "outflow_top10": 13727.261638,
-    "outflow_mean": 7.22713735
+    "outflow_mean": 7.22713715
    },
    {
     "date": "2026-11-24",
-    "outflow_total": 49082.471142,
+    "outflow_total": 49082.485819,
     "outflow_top10": 13898.114753,
-    "outflow_mean": 8.05687314
+    "outflow_mean": 8.0529099
    },
    {
     "date": "2026-11-23",
@@ -3633,69 +3665,69 @@
    },
    {
     "date": "2026-11-22",
-    "outflow_total": 16809.767103,
+    "outflow_total": 16810.687384,
     "outflow_top10": 3366.322663,
-    "outflow_mean": 2.9809837
+    "outflow_mean": 2.98008995
    },
    {
     "date": "2026-11-21",
-    "outflow_total": 76130.126172,
+    "outflow_total": 76130.115811,
     "outflow_top10": 25326.311656,
-    "outflow_mean": 10.26842813
+    "outflow_mean": 10.26842673
    },
    {
     "date": "2026-11-20",
-    "outflow_total": 73706.52265,
+    "outflow_total": 73706.564982,
     "outflow_top10": 14300.348291,
-    "outflow_mean": 9.71612479
+    "outflow_mean": 9.71356945
    },
    {
     "date": "2026-11-19",
-    "outflow_total": 35387.823864,
+    "outflow_total": 35387.905632,
     "outflow_top10": 8492.852315,
-    "outflow_mean": 5.23101609
+    "outflow_mean": 5.23025504
    },
    {
     "date": "2026-11-18",
-    "outflow_total": 44465.298602,
+    "outflow_total": 44465.307332,
     "outflow_top10": 12843.445223,
-    "outflow_mean": 6.15948173
+    "outflow_mean": 6.1560719
    },
    {
     "date": "2026-11-17",
-    "outflow_total": 33708.566148,
+    "outflow_total": 33708.69624,
     "outflow_top10": 7353.50631,
-    "outflow_mean": 4.73036292
+    "outflow_mean": 4.72839055
    },
    {
     "date": "2026-11-16",
-    "outflow_total": 27944.582228,
+    "outflow_total": 27945.522807,
     "outflow_top10": 5642.429243,
-    "outflow_mean": 3.93142688
+    "outflow_mean": 3.93045328
    },
    {
     "date": "2026-11-15",
-    "outflow_total": 28900.586405,
+    "outflow_total": 28900.934951,
     "outflow_top10": 5679.666476,
-    "outflow_mean": 4.16075243
+    "outflow_mean": 4.16020368
    },
    {
     "date": "2026-11-14",
-    "outflow_total": 21624.966864,
+    "outflow_total": 21624.972229,
     "outflow_top10": 3022.065184,
-    "outflow_mean": 3.19470629
+    "outflow_mean": 3.19376344
    },
    {
     "date": "2026-11-13",
-    "outflow_total": 40079.806859,
+    "outflow_total": 40017.747515,
     "outflow_top10": 8929.641575,
-    "outflow_mean": 5.33970249
+    "outflow_mean": 5.33001432
    },
    {
     "date": "2026-11-12",
-    "outflow_total": 49492.389276,
+    "outflow_total": 49492.690353,
     "outflow_top10": 10875.18427,
-    "outflow_mean": 7.5827163
+    "outflow_mean": 7.57927877
    },
    {
     "date": "2026-11-11",
@@ -3705,33 +3737,33 @@
    },
    {
     "date": "2026-11-10",
-    "outflow_total": 40182.770565,
+    "outflow_total": 40182.890609,
     "outflow_top10": 11045.649573,
-    "outflow_mean": 5.95741595
+    "outflow_mean": 5.95390289
    },
    {
     "date": "2026-11-09",
-    "outflow_total": 31477.223707,
+    "outflow_total": 31477.785216,
     "outflow_top10": 10080.213024,
-    "outflow_mean": 4.76278162
+    "outflow_mean": 4.76214602
    },
    {
     "date": "2026-11-08",
-    "outflow_total": 9483.793417,
+    "outflow_total": 9484.398198,
     "outflow_top10": 2215.905214,
-    "outflow_mean": 1.60660569
+    "outflow_mean": 1.60562015
    },
    {
     "date": "2026-11-07",
-    "outflow_total": 10877.660202,
+    "outflow_total": 10877.661073,
     "outflow_top10": 2922.144738,
-    "outflow_mean": 1.576701
+    "outflow_mean": 1.57670113
    },
    {
     "date": "2026-11-06",
-    "outflow_total": 37847.009704,
+    "outflow_total": 37847.011174,
     "outflow_top10": 8095.595936,
-    "outflow_mean": 5.68188105
+    "outflow_mean": 5.6810284
    },
    {
     "date": "2026-11-05",
@@ -3741,9 +3773,9 @@
    },
    {
     "date": "2026-11-04",
-    "outflow_total": 37077.496997,
+    "outflow_total": 37077.562874,
     "outflow_top10": 7963.338192,
-    "outflow_mean": 6.00737152
+    "outflow_mean": 6.00640902
    },
    {
     "date": "2026-11-03",
@@ -3753,15 +3785,15 @@
    },
    {
     "date": "2026-11-02",
-    "outflow_total": 41168.254344,
+    "outflow_total": 41168.273167,
     "outflow_top10": 8634.709417,
-    "outflow_mean": 6.22723557
+    "outflow_mean": 6.22629661
    },
    {
     "date": "2026-11-01",
-    "outflow_total": 27517.935679,
+    "outflow_total": 27515.955661,
     "outflow_top10": 4562.366485,
-    "outflow_mean": 5.06869325
+    "outflow_mean": 5.0664621
    },
    {
     "date": "2026-10-31",
@@ -3771,21 +3803,21 @@
    },
    {
     "date": "2026-10-30",
-    "outflow_total": 40437.281124,
+    "outflow_total": 40438.270042,
     "outflow_top10": 6253.530532,
-    "outflow_mean": 5.67859586
+    "outflow_mean": 5.67793738
    },
    {
     "date": "2026-10-29",
-    "outflow_total": 43748.745508,
+    "outflow_total": 43748.76816,
     "outflow_top10": 21692.904646,
-    "outflow_mean": 7.0233979
+    "outflow_mean": 7.02227418
    },
    {
     "date": "2026-10-28",
-    "outflow_total": 31634.031408,
+    "outflow_total": 31634.036475,
     "outflow_top10": 7079.660071,
-    "outflow_mean": 5.07443558
+    "outflow_mean": 5.07199559
    },
    {
     "date": "2026-10-27",
@@ -3795,9 +3827,9 @@
    },
    {
     "date": "2026-10-26",
-    "outflow_total": 25798.005356,
+    "outflow_total": 25798.005186,
     "outflow_top10": 7118.767352,
-    "outflow_mean": 3.98055938
+    "outflow_mean": 3.98055936
    },
    {
     "date": "2026-10-25",
@@ -3807,9 +3839,9 @@
    },
    {
     "date": "2026-10-24",
-    "outflow_total": 8083.327821,
+    "outflow_total": 8083.353792,
     "outflow_top10": 2000.610902,
-    "outflow_mean": 1.3537645
+    "outflow_mean": 1.35354216
    },
    {
     "date": "2026-10-23",
@@ -3819,9 +3851,9 @@
    },
    {
     "date": "2026-10-22",
-    "outflow_total": 32938.705594,
+    "outflow_total": 32938.704705,
     "outflow_top10": 7873.689196,
-    "outflow_mean": 4.36274246
+    "outflow_mean": 4.36216457
    },
    {
     "date": "2026-10-21",
@@ -3837,27 +3869,27 @@
    },
    {
     "date": "2026-10-19",
-    "outflow_total": 17672.278045,
+    "outflow_total": 17672.446732,
     "outflow_top10": 4369.437957,
-    "outflow_mean": 2.88432806
+    "outflow_mean": 2.88388491
    },
    {
     "date": "2026-10-18",
-    "outflow_total": 8799.603556,
+    "outflow_total": 8799.603569,
     "outflow_top10": 1295.530207,
-    "outflow_mean": 1.62354309
+    "outflow_mean": 1.6232436
    },
    {
     "date": "2026-10-17",
-    "outflow_total": 12160.253868,
+    "outflow_total": 12160.253891,
     "outflow_top10": 964.633681,
     "outflow_mean": 2.08795568
    },
    {
     "date": "2026-10-16",
-    "outflow_total": 24592.963324,
+    "outflow_total": 24597.150403,
     "outflow_top10": 3989.822962,
-    "outflow_mean": 3.77888189
+    "outflow_mean": 3.77836412
    },
    {
     "date": "2026-10-15",
@@ -3873,9 +3905,9 @@
    },
    {
     "date": "2026-10-13",
-    "outflow_total": 26914.256487,
+    "outflow_total": 26914.257547,
     "outflow_top10": 3533.164068,
-    "outflow_mean": 4.09404571
+    "outflow_mean": 4.0934232
    },
    {
     "date": "2026-10-12",
@@ -3885,21 +3917,21 @@
    },
    {
     "date": "2026-10-11",
-    "outflow_total": 22440.425722,
+    "outflow_total": 22440.552916,
     "outflow_top10": 4785.635837,
-    "outflow_mean": 3.97738847
+    "outflow_mean": 3.97600158
    },
    {
     "date": "2026-10-10",
-    "outflow_total": 12684.765911,
+    "outflow_total": 12685.365641,
     "outflow_top10": 766.27206,
-    "outflow_mean": 2.18816041
+    "outflow_mean": 2.18788645
    },
    {
     "date": "2026-10-09",
-    "outflow_total": 29293.118679,
+    "outflow_total": 29291.86631,
     "outflow_top10": 4997.773787,
-    "outflow_mean": 4.31860809
+    "outflow_mean": 4.31842346
    },
    {
     "date": "2026-10-08",
@@ -3945,27 +3977,27 @@
    },
    {
     "date": "2026-10-01",
-    "outflow_total": 28487.711659,
+    "outflow_total": 28487.767553,
     "outflow_top10": 6617.864637,
-    "outflow_mean": 4.21540569
+    "outflow_mean": 4.21479029
    },
    {
     "date": "2026-09-30",
-    "outflow_total": 34734.325787,
+    "outflow_total": 34647.697934,
     "outflow_top10": 7547.050331,
-    "outflow_mean": 4.96275551
+    "outflow_mean": 4.94967113
    },
    {
     "date": "2026-09-29",
-    "outflow_total": 46341.197268,
+    "outflow_total": 46342.42958,
     "outflow_top10": 11434.507549,
-    "outflow_mean": 6.76217675
+    "outflow_mean": 6.75644111
    },
    {
     "date": "2026-09-28",
-    "outflow_total": 48397.238042,
+    "outflow_total": 48397.238055,
     "outflow_top10": 9389.616173,
-    "outflow_mean": 5.91219619
+    "outflow_mean": 5.91147405
    },
    {
     "date": "2026-09-27",
@@ -3975,15 +4007,15 @@
    },
    {
     "date": "2026-09-26",
-    "outflow_total": 15612.987526,
+    "outflow_total": 15613.048164,
     "outflow_top10": 3295.079545,
-    "outflow_mean": 2.79402067
+    "outflow_mean": 2.79353161
    },
    {
     "date": "2026-09-25",
-    "outflow_total": 42190.790663,
+    "outflow_total": 42190.868193,
     "outflow_top10": 6479.907537,
-    "outflow_mean": 6.46008125
+    "outflow_mean": 6.45811544
    },
    {
     "date": "2026-09-24",
@@ -4005,15 +4037,15 @@
    },
    {
     "date": "2026-09-21",
-    "outflow_total": 53762.427744,
+    "outflow_total": 53762.426286,
     "outflow_top10": 11176.301771,
-    "outflow_mean": 7.07586572
+    "outflow_mean": 7.07586553
    },
    {
     "date": "2026-09-20",
-    "outflow_total": 11583.389867,
+    "outflow_total": 11583.465262,
     "outflow_top10": 1313.472401,
-    "outflow_mean": 2.10263022
+    "outflow_mean": 2.1022623
    },
    {
     "date": "2026-09-19",
@@ -4023,15 +4055,15 @@
    },
    {
     "date": "2026-09-18",
-    "outflow_total": 43527.628332,
+    "outflow_total": 43527.817708,
     "outflow_top10": 7996.447536,
-    "outflow_mean": 6.23873131
+    "outflow_mean": 6.23786439
    },
    {
     "date": "2026-09-17",
-    "outflow_total": 24805.8783,
+    "outflow_total": 24806.50383,
     "outflow_top10": 6086.989634,
-    "outflow_mean": 3.72964641
+    "outflow_mean": 3.72861924
    },
    {
     "date": "2026-09-16",
@@ -4077,15 +4109,15 @@
    },
    {
     "date": "2026-09-09",
-    "outflow_total": 23300.547168,
+    "outflow_total": 23300.64283,
     "outflow_top10": 6054.066197,
-    "outflow_mean": 3.66706754
+    "outflow_mean": 3.66650556
    },
    {
     "date": "2026-09-08",
-    "outflow_total": 24447.845658,
+    "outflow_total": 24447.848131,
     "outflow_top10": 5565.332553,
-    "outflow_mean": 4.08212484
+    "outflow_mean": 4.08144376
    },
    {
     "date": "2026-09-07",
@@ -4107,33 +4139,33 @@
    },
    {
     "date": "2026-09-04",
-    "outflow_total": 34405.774872,
+    "outflow_total": 34405.773422,
     "outflow_top10": 7871.790637,
-    "outflow_mean": 5.13289197
+    "outflow_mean": 5.13289175
    },
    {
     "date": "2026-09-03",
-    "outflow_total": 33656.897755,
+    "outflow_total": 33657.596573,
     "outflow_top10": 7648.844659,
-    "outflow_mean": 4.80606851
+    "outflow_mean": 4.80479608
    },
    {
     "date": "2026-09-02",
-    "outflow_total": 21456.034866,
+    "outflow_total": 21456.424857,
     "outflow_top10": 7215.189817,
-    "outflow_mean": 3.34102069
+    "outflow_mean": 3.34056124
    },
    {
     "date": "2026-09-01",
-    "outflow_total": 30003.769321,
+    "outflow_total": 30028.767834,
     "outflow_top10": 8623.572673,
-    "outflow_mean": 4.56261699
+    "outflow_mean": 4.56503008
    },
    {
     "date": "2026-08-31",
-    "outflow_total": 40289.984587,
+    "outflow_total": 40289.983361,
     "outflow_top10": 8786.318434,
-    "outflow_mean": 5.77634188
+    "outflow_mean": 5.77551367
    },
    {
     "date": "2026-08-30",
@@ -4167,690 +4199,683 @@
    },
    {
     "date": "2026-08-25",
-    "outflow_total": 37541.957723,
+    "outflow_total": 37541.958249,
     "outflow_top10": 8316.638704,
-    "outflow_mean": 5.21778426
-   },
-   {
-    "date": "2026-08-24",
-    "outflow_total": 43448.886506,
-    "outflow_top10": 7401.586628,
-    "outflow_mean": 6.33920142
-   },
-   {
-    "date": "2026-08-23",
-    "outflow_total": 14658.627746,
-    "outflow_top10": 3273.286888,
-    "outflow_mean": 2.51348212
+    "outflow_mean": 5.21705923
    }
   ],
   "btc_reserve": [
    {
+    "date": "2026-12-22",
+    "reserve": 3009689.86723117,
+    "reserve_usd": 135451400226.87427
+   },
+   {
     "date": "2026-12-21",
-    "reserve": 2884981.8382024,
-    "reserve_usd": 135758848003.85304
+    "reserve": 3009627.90994417,
+    "reserve_usd": 135448611832.83746
    },
    {
     "date": "2026-12-20",
-    "reserve": 2884981.8382024,
-    "reserve_usd": 135758848003.85304
+    "reserve": 3011685.56652817,
+    "reserve_usd": 139788570401.8401
    },
    {
     "date": "2026-12-19",
-    "reserve": 2908939.9597254,
-    "reserve_usd": 136886247467.94305
+    "reserve": 3011931.21042417,
+    "reserve_usd": 141732715949.718
    },
    {
     "date": "2026-12-18",
-    "reserve": 2910143.6335394,
-    "reserve_usd": 133034312320.28343
+    "reserve": 3013377.16009217,
+    "reserve_usd": 137753529975.0637
    },
    {
     "date": "2026-12-17",
-    "reserve": 2923186.7953904,
-    "reserve_usd": 130929046834.63953
+    "reserve": 3015713.62586217,
+    "reserve_usd": 135073308070.15225
    },
    {
     "date": "2026-12-16",
-    "reserve": 2981159.3533394,
-    "reserve_usd": 131163649866.77962
+    "reserve": 3018103.79028217,
+    "reserve_usd": 132789113861.6039
    },
    {
     "date": "2026-12-15",
-    "reserve": 2976779.9153304,
-    "reserve_usd": 131747479740.95062
+    "reserve": 3014639.51906317,
+    "reserve_usd": 133423084763.04037
    },
    {
     "date": "2026-12-14",
-    "reserve": 2987581.7678214,
-    "reserve_usd": 136577403198.21451
+    "reserve": 3005678.85117917,
+    "reserve_usd": 137404711985.90611
    },
    {
     "date": "2026-12-13",
-    "reserve": 2995782.8650874,
-    "reserve_usd": 142556336770.08392
+    "reserve": 3005074.16911917,
+    "reserve_usd": 142998469703.68945
    },
    {
     "date": "2026-12-12",
-    "reserve": 2997695.7916364,
-    "reserve_usd": 142724363824.39755
+    "reserve": 3006793.65544617,
+    "reserve_usd": 143157525464.092
    },
    {
     "date": "2026-12-11",
-    "reserve": 2997692.7406424,
-    "reserve_usd": 140711971511.94748
+    "reserve": 3006586.60912417,
+    "reserve_usd": 141129450512.2034
    },
    {
     "date": "2026-12-10",
-    "reserve": 2994572.2660784,
-    "reserve_usd": 140404644669.65317
+    "reserve": 3003372.09241317,
+    "reserve_usd": 140817236646.03784
    },
    {
     "date": "2026-12-09",
-    "reserve": 3002461.3104014,
-    "reserve_usd": 151410431157.21762
+    "reserve": 3011198.40441817,
+    "reserve_usd": 151851032062.73386
    },
    {
     "date": "2026-12-08",
-    "reserve": 3007836.4615524,
-    "reserve_usd": 142279660491.0359
+    "reserve": 3017180.07805917,
+    "reserve_usd": 142721641496.76367
    },
    {
     "date": "2026-12-07",
-    "reserve": 3009240.7895564,
-    "reserve_usd": 142671567063.882
+    "reserve": 3019175.86231317,
+    "reserve_usd": 143142600290.6086
    },
    {
     "date": "2026-12-06",
-    "reserve": 3019834.6693534,
-    "reserve_usd": 140132204945.61926
+    "reserve": 3031279.61442017,
+    "reserve_usd": 140663295406.9495
    },
    {
     "date": "2026-12-05",
-    "reserve": 3024343.0410614,
-    "reserve_usd": 130167478014.45439
+    "reserve": 3035266.55926417,
+    "reserve_usd": 130637625347.67508
    },
    {
     "date": "2026-12-04",
-    "reserve": 3026772.0068324,
-    "reserve_usd": 137572025551.80936
+    "reserve": 3027547.07341317,
+    "reserve_usd": 137607253669.16122
    },
    {
     "date": "2026-12-03",
-    "reserve": 3003554.5740014,
-    "reserve_usd": 158565987369.44125
+    "reserve": 3004324.45133417,
+    "reserve_usd": 158606631331.92514
    },
    {
     "date": "2026-12-02",
-    "reserve": 2984283.1841774,
-    "reserve_usd": 175727811009.3151
+    "reserve": 2985050.27551717,
+    "reserve_usd": 175772980744.78012
    },
    {
     "date": "2026-12-01",
-    "reserve": 2976855.7521054,
-    "reserve_usd": 177583102952.9158
+    "reserve": 2977622.36840317,
+    "reserve_usd": 177628835132.1912
    },
    {
     "date": "2026-11-30",
-    "reserve": 2971174.3613804,
-    "reserve_usd": 176988735907.50732
+    "reserve": 2971940.90434817,
+    "reserve_usd": 177034397808.95877
    },
    {
     "date": "2026-11-29",
-    "reserve": 2960316.0336964,
-    "reserve_usd": 177518426087.0191
+    "reserve": 2961024.85589117,
+    "reserve_usd": 177560931346.24103
    },
    {
     "date": "2026-11-28",
-    "reserve": 2953292.2503654,
-    "reserve_usd": 175264262298.6971
+    "reserve": 2954000.75685317,
+    "reserve_usd": 175306308888.19315
    },
    {
     "date": "2026-11-27",
-    "reserve": 2963390.2708964,
-    "reserve_usd": 177446413023.27008
+    "reserve": 2964098.73120417,
+    "reserve_usd": 177488835292.66125
    },
    {
     "date": "2026-11-26",
-    "reserve": 2961012.6932484,
-    "reserve_usd": 179202870136.72116
+    "reserve": 2961720.14748517,
+    "reserve_usd": 179245685836.2312
    },
    {
     "date": "2026-11-25",
-    "reserve": 2963809.4698904,
-    "reserve_usd": 179021807012.51965
+    "reserve": 2964516.80695917,
+    "reserve_usd": 179064532012.72784
    },
    {
     "date": "2026-11-24",
-    "reserve": 2957450.8019644,
-    "reserve_usd": 176756560536.02145
+    "reserve": 2958148.10124317,
+    "reserve_usd": 176798235691.56342
    },
    {
     "date": "2026-11-23",
-    "reserve": 2957606.3928884,
-    "reserve_usd": 181064702012.92725
+    "reserve": 2958303.66342217,
+    "reserve_usd": 181107388924.1143
    },
    {
     "date": "2026-11-22",
-    "reserve": 2954868.0132104,
-    "reserve_usd": 180841866619.3404
+    "reserve": 2955565.24393717,
+    "reserve_usd": 180884538070.4948
    },
    {
     "date": "2026-11-21",
-    "reserve": 2954494.3516594,
-    "reserve_usd": 177839680164.30133
+    "reserve": 2955191.55678917,
+    "reserve_usd": 177881646985.87186
    },
    {
     "date": "2026-11-20",
-    "reserve": 2964019.1470074,
-    "reserve_usd": 174452103770.68002
+    "reserve": 2964716.33080317,
+    "reserve_usd": 174493137641.87137
    },
    {
     "date": "2026-11-19",
-    "reserve": 2964507.9670534,
-    "reserve_usd": 183711192301.71686
+    "reserve": 2965205.11016817,
+    "reserve_usd": 183754394409.53464
    },
    {
     "date": "2026-11-18",
-    "reserve": 2963889.5940674,
-    "reserve_usd": 186753091810.74973
+    "reserve": 2964586.70906217,
+    "reserve_usd": 186797016652.2423
    },
    {
     "date": "2026-11-17",
-    "reserve": 2967872.1926264,
-    "reserve_usd": 192608820321.26538
+    "reserve": 2968569.28734817,
+    "reserve_usd": 192654060339.46628
    },
    {
     "date": "2026-11-16",
-    "reserve": 2969013.9569634,
-    "reserve_usd": 192526365428.22083
+    "reserve": 2969711.00094817,
+    "reserve_usd": 192571565399.2808
    },
    {
     "date": "2026-11-15",
-    "reserve": 2965430.0177954,
-    "reserve_usd": 193727108106.8009
+    "reserve": 2966129.02910117,
+    "reserve_usd": 193772773469.99887
    },
    {
     "date": "2026-11-14",
-    "reserve": 2969555.5434714,
-    "reserve_usd": 190457568115.51926
+    "reserve": 2970252.87043417,
+    "reserve_usd": 190502292383.3655
    },
    {
     "date": "2026-11-13",
-    "reserve": 2972746.3895804,
-    "reserve_usd": 202957228589.6967
+    "reserve": 2973443.69067117,
+    "reserve_usd": 203004835172.408
    },
    {
     "date": "2026-11-12",
-    "reserve": 2975667.8056984,
-    "reserve_usd": 212472175616.44366
+    "reserve": 2976305.00293317,
+    "reserve_usd": 212517673532.07428
    },
    {
     "date": "2026-11-11",
-    "reserve": 2977280.0150964,
-    "reserve_usd": 220180387617.34866
+    "reserve": 2977917.26905017,
+    "reserve_usd": 220227514801.16754
    },
    {
     "date": "2026-11-10",
-    "reserve": 2974483.9850214,
-    "reserve_usd": 219263380198.82608
+    "reserve": 2975120.79036117,
+    "reserve_usd": 219310322153.13806
    },
    {
     "date": "2026-11-09",
-    "reserve": 2968230.6680334,
-    "reserve_usd": 223503056435.0104
+    "reserve": 2968867.43526317,
+    "reserve_usd": 223551003996.37213
    },
    {
     "date": "2026-11-08",
-    "reserve": 2963548.8478694,
-    "reserve_usd": 221624544155.54132
+    "reserve": 2964185.64598617,
+    "reserve_usd": 221672166145.11972
    },
    {
     "date": "2026-11-07",
-    "reserve": 2965009.7341154,
-    "reserve_usd": 224788732878.55566
+    "reserve": 2965647.35252417,
+    "reserve_usd": 224837073169.8263
    },
    {
     "date": "2026-11-06",
-    "reserve": 2967899.5954164,
-    "reserve_usd": 225005964534.00046
+    "reserve": 2968535.80166117,
+    "reserve_usd": 225054197365.0464
    },
    {
     "date": "2026-11-05",
-    "reserve": 2967717.5730794,
-    "reserve_usd": 225552423845.4734
+    "reserve": 2968353.75708517,
+    "reserve_usd": 225600775092.1738
    },
    {
     "date": "2026-11-04",
-    "reserve": 2968437.0984454,
-    "reserve_usd": 238800472701.6981
+    "reserve": 2969073.26739117,
+    "reserve_usd": 238851650287.72394
    },
    {
     "date": "2026-11-03",
-    "reserve": 2971475.0565554,
-    "reserve_usd": 229945080332.62033
+    "reserve": 2972111.19180517,
+    "reserve_usd": 229994307120.10022
    },
    {
     "date": "2026-11-02",
-    "reserve": 2968600.7101374,
-    "reserve_usd": 227859452546.7096
+    "reserve": 2969236.81697317,
+    "reserve_usd": 227908277892.22165
    },
    {
     "date": "2026-11-01",
-    "reserve": 2964500.6491234,
-    "reserve_usd": 232106110771.5642
+    "reserve": 2965136.73640717,
+    "reserve_usd": 232155913339.69345
    },
    {
     "date": "2026-10-31",
-    "reserve": 2971640.0634514,
-    "reserve_usd": 230336185201.92136
+    "reserve": 2972360.78570617,
+    "reserve_usd": 230392049442.27658
    },
    {
     "date": "2026-10-30",
-    "reserve": 2971936.0778904,
-    "reserve_usd": 229626571797.17203
+    "reserve": 2972656.78237617,
+    "reserve_usd": 229682257012.469
    },
    {
     "date": "2026-10-29",
-    "reserve": 2968794.4282174,
-    "reserve_usd": 231374481692.1338
+    "reserve": 2969516.10497517,
+    "reserve_usd": 231430725931.9475
    },
    {
     "date": "2026-10-28",
-    "reserve": 2987712.1101144,
-    "reserve_usd": 242790516920.1538
+    "reserve": 2988433.76873117,
+    "reserve_usd": 242849161080.68463
    },
    {
     "date": "2026-10-27",
-    "reserve": 2984526.2433694,
-    "reserve_usd": 241210723486.2821
+    "reserve": 2985247.87472917,
+    "reserve_usd": 241269046050.12863
    },
    {
     "date": "2026-10-26",
-    "reserve": 2985528.5493044,
-    "reserve_usd": 239018231793.88953
+    "reserve": 2986250.15931917,
+    "reserve_usd": 239076003122.12393
    },
    {
     "date": "2026-10-25",
-    "reserve": 2979632.4699394,
-    "reserve_usd": 238577417716.3105
+    "reserve": 2980354.06150817,
+    "reserve_usd": 238635195128.41077
    },
    {
     "date": "2026-10-24",
-    "reserve": 2979093.6214394,
-    "reserve_usd": 240745029114.22598
+    "reserve": 2979815.19288517,
+    "reserve_usd": 240803340386.30878
    },
    {
     "date": "2026-10-23",
-    "reserve": 2978139.9373614,
-    "reserve_usd": 241572370107.72418
+    "reserve": 2978860.92328217,
+    "reserve_usd": 241630853013.6178
    },
    {
     "date": "2026-10-22",
-    "reserve": 2971320.0084294,
-    "reserve_usd": 241689328063.94064
+    "reserve": 2972040.97383717,
+    "reserve_usd": 241747971913.96924
    },
    {
     "date": "2026-10-21",
-    "reserve": 2975474.4326914,
-    "reserve_usd": 250071939727.60034
+    "reserve": 2976193.82652517,
+    "reserve_usd": 250132400744.99722
    },
    {
     "date": "2026-10-20",
-    "reserve": 2977974.0217024,
-    "reserve_usd": 247102717202.1898
+    "reserve": 2978693.40089717,
+    "reserve_usd": 247162408976.67505
    },
    {
     "date": "2026-10-19",
-    "reserve": 2973063.4776684,
-    "reserve_usd": 243377825657.8855
+    "reserve": 2973782.84363417,
+    "reserve_usd": 243436713645.2818
    },
    {
     "date": "2026-10-18",
-    "reserve": 2970383.2631944,
-    "reserve_usd": 243660617526.58926
+    "reserve": 2971102.62238617,
+    "reserve_usd": 243719626580.0882
    },
    {
     "date": "2026-10-17",
-    "reserve": 2970910.0134574,
-    "reserve_usd": 241925620237.15524
+    "reserve": 2971629.36483217,
+    "reserve_usd": 241984198089.30203
    },
    {
     "date": "2026-10-16",
-    "reserve": 2969027.3059374,
-    "reserve_usd": 242053862945.8254
+    "reserve": 2969746.74024117,
+    "reserve_usd": 242112515775.32788
    },
    {
     "date": "2026-10-15",
-    "reserve": 2969081.6647684,
-    "reserve_usd": 243951658055.05823
+    "reserve": 2969800.98829017,
+    "reserve_usd": 244010760560.69022
    },
    {
     "date": "2026-10-14",
-    "reserve": 2962625.0818084,
-    "reserve_usd": 241779316784.9817
+    "reserve": 2963344.39324117,
+    "reserve_usd": 241838019665.69336
    },
    {
     "date": "2026-10-13",
-    "reserve": 2964341.5084644,
-    "reserve_usd": 246422383696.43295
+    "reserve": 2965060.80082517,
+    "reserve_usd": 246482177663.35934
    },
    {
     "date": "2026-10-12",
-    "reserve": 2964315.4477794,
-    "reserve_usd": 242406494043.2387
+    "reserve": 2965034.73157117,
+    "reserve_usd": 242465313377.83945
    },
    {
     "date": "2026-10-11",
-    "reserve": 2964630.4369124,
-    "reserve_usd": 248101273843.80536
+    "reserve": 2965349.17206117,
+    "reserve_usd": 248161422691.95383
    },
    {
     "date": "2026-10-10",
-    "reserve": 2963607.9539864,
-    "reserve_usd": 245815067327.3327
+    "reserve": 2964326.68200917,
+    "reserve_usd": 245874681885.01047
    },
    {
     "date": "2026-10-09",
-    "reserve": 2961798.5345734,
-    "reserve_usd": 244561165856.7058
+    "reserve": 2962517.25704517,
+    "reserve_usd": 244620512096.35434
    },
    {
     "date": "2026-10-08",
-    "reserve": 2956250.4829374,
-    "reserve_usd": 241622753188.21844
+    "reserve": 2956967.94364217,
+    "reserve_usd": 241681393290.53436
    },
    {
     "date": "2026-10-07",
-    "reserve": 2952488.1496074,
-    "reserve_usd": 245944448062.31348
+    "reserve": 2953205.59671317,
+    "reserve_usd": 246004211937.22217
    },
    {
     "date": "2026-10-06",
-    "reserve": 2948313.4740034,
-    "reserve_usd": 252194192489.50745
+    "reserve": 2949030.90916217,
+    "reserve_usd": 252255560787.73114
    },
    {
     "date": "2026-10-05",
-    "reserve": 2949414.2727264,
-    "reserve_usd": 252957749552.2996
+    "reserve": 2950131.69759117,
+    "reserve_usd": 253019279796.09857
    },
    {
     "date": "2026-10-04",
-    "reserve": 2952204.4905914,
-    "reserve_usd": 255423340389.0533
+    "reserve": 2952921.90844117,
+    "reserve_usd": 255485411043.11096
    },
    {
     "date": "2026-10-03",
-    "reserve": 2952867.5739234,
-    "reserve_usd": 250226525345.71918
+    "reserve": 2953584.97642317,
+    "reserve_usd": 250287318161.61685
    },
    {
     "date": "2026-10-02",
-    "reserve": 2952967.2506284,
-    "reserve_usd": 249543564550.86008
+    "reserve": 2953684.64787117,
+    "reserve_usd": 249604188949.96973
    },
    {
     "date": "2026-10-01",
-    "reserve": 2957858.2449334,
-    "reserve_usd": 250937488250.60794
+    "reserve": 2958575.62931317,
+    "reserve_usd": 250998349393.86188
    },
    {
     "date": "2026-09-30",
-    "reserve": 2956554.9621944,
-    "reserve_usd": 247097175892.74887
+    "reserve": 2957272.33862617,
+    "reserve_usd": 247157131378.98505
    },
    {
     "date": "2026-09-29",
-    "reserve": 2962360.5630224,
-    "reserve_usd": 247754441582.9856
+    "reserve": 2962991.27209417,
+    "reserve_usd": 247807190386.0274
    },
    {
     "date": "2026-09-28",
-    "reserve": 2962222.3856694,
-    "reserve_usd": 247238127667.5584
+    "reserve": 2962853.22833017,
+    "reserve_usd": 247290780148.701
    },
    {
     "date": "2026-09-27",
-    "reserve": 2963186.6739884,
-    "reserve_usd": 250278438053.63034
+    "reserve": 2963817.33974517,
+    "reserve_usd": 250331705720.47153
    },
    {
     "date": "2026-09-26",
-    "reserve": 2964808.9386874,
-    "reserve_usd": 250300849917.1126
+    "reserve": 2965439.59443317,
+    "reserve_usd": 250354092359.52148
    },
    {
     "date": "2026-09-25",
-    "reserve": 2965940.3609564,
-    "reserve_usd": 249364093437.66605
+    "reserve": 2966571.00443517,
+    "reserve_usd": 249417115353.22308
    },
    {
     "date": "2026-09-24",
-    "reserve": 2970527.1039864,
-    "reserve_usd": 250689180520.474
+    "reserve": 2971157.72319717,
+    "reserve_usd": 250742399833.9609
    },
    {
     "date": "2026-09-23",
-    "reserve": 2977319.3631204,
-    "reserve_usd": 251235485023.39294
+    "reserve": 2977949.97414317,
+    "reserve_usd": 251288697946.44354
    },
    {
     "date": "2026-09-22",
-    "reserve": 2984188.6614624,
-    "reserve_usd": 257201091573.4072
+    "reserve": 2984819.26596317,
+    "reserve_usd": 257255442080.14413
    },
    {
     "date": "2026-09-21",
-    "reserve": 2992895.3860144,
-    "reserve_usd": 259139758952.61142
+    "reserve": 2993525.98072517,
+    "reserve_usd": 259194358977.09253
    },
    {
     "date": "2026-09-20",
-    "reserve": 2993033.2436444,
-    "reserve_usd": 242932819388.60016
+    "reserve": 2993663.82561617,
+    "reserve_usd": 242984001264.57263
    },
    {
     "date": "2026-09-19",
-    "reserve": 2991120.6699754,
-    "reserve_usd": 242990961913.87845
+    "reserve": 2991751.24764317,
+    "reserve_usd": 243042188424.25995
    },
    {
     "date": "2026-09-18",
-    "reserve": 2989345.6705474,
-    "reserve_usd": 241778763042.52115
+    "reserve": 2989976.24059217,
+    "reserve_usd": 241829763650.09164
    },
    {
     "date": "2026-09-17",
-    "reserve": 2986080.0427094,
-    "reserve_usd": 228065492625.6718
+    "reserve": 2986710.79653317,
+    "reserve_usd": 228113667215.59778
    },
    {
     "date": "2026-09-16",
-    "reserve": 2980980.0342574,
-    "reserve_usd": 227047026736.92548
+    "reserve": 2981610.77819117,
+    "reserve_usd": 227095067493.03555
    },
    {
     "date": "2026-09-15",
-    "reserve": 2978483.0621594,
-    "reserve_usd": 225316146926.24808
+    "reserve": 2979113.60788617,
+    "reserve_usd": 225363846419.79956
    },
    {
     "date": "2026-09-14",
-    "reserve": 2975718.4955374,
-    "reserve_usd": 232605457299.93982
+    "reserve": 2976349.02212617,
+    "reserve_usd": 232654744195.10162
    },
    {
     "date": "2026-09-13",
-    "reserve": 2973389.6192654,
-    "reserve_usd": 228423588351.61057
+    "reserve": 2974020.12931417,
+    "reserve_usd": 228472025787.0878
    },
    {
     "date": "2026-09-12",
-    "reserve": 2972996.0031274,
-    "reserve_usd": 229720744932.87515
+    "reserve": 2973626.50163517,
+    "reserve_usd": 229769462989.2505
    },
    {
     "date": "2026-09-11",
-    "reserve": 2972189.5259774,
-    "reserve_usd": 229503454910.04953
+    "reserve": 2972820.01077117,
+    "reserve_usd": 229552139032.3687
    },
    {
     "date": "2026-09-10",
-    "reserve": 2970473.6342184,
-    "reserve_usd": 227391291894.67117
+    "reserve": 2971104.10793217,
+    "reserve_usd": 227439554983.30063
    },
    {
     "date": "2026-09-09",
-    "reserve": 2973658.8311394,
-    "reserve_usd": 232817903215.47217
+    "reserve": 2974289.29402617,
+    "reserve_usd": 232867264307.5436
    },
    {
     "date": "2026-09-08",
-    "reserve": 2970662.0942734,
-    "reserve_usd": 233109905599.8768
+    "reserve": 2971292.55289517,
+    "reserve_usd": 233159378123.22058
    },
    {
     "date": "2026-09-07",
-    "reserve": 2968551.9080344,
-    "reserve_usd": 234761535095.17502
+    "reserve": 2969182.35587717,
+    "reserve_usd": 234811392705.1988
    },
    {
     "date": "2026-09-06",
-    "reserve": 2967868.4682184,
-    "reserve_usd": 238437744595.10468
+    "reserve": 2968498.90779617,
+    "reserve_usd": 238488393939.11594
    },
    {
     "date": "2026-09-05",
-    "reserve": 2966546.9003924,
-    "reserve_usd": 236849866172.73087
+    "reserve": 2967177.33412717,
+    "reserve_usd": 236900200163.97546
    },
    {
     "date": "2026-09-04",
-    "reserve": 2969453.7593494,
-    "reserve_usd": 236550009886.28094
+    "reserve": 2970084.17654517,
+    "reserve_usd": 236600229625.65973
    },
    {
     "date": "2026-09-03",
-    "reserve": 2974168.5461674,
-    "reserve_usd": 241695435153.53906
+    "reserve": 2974798.95200517,
+    "reserve_usd": 241746665005.14902
    },
    {
     "date": "2026-09-02",
-    "reserve": 2971885.2658794,
-    "reserve_usd": 229768998424.80673
+    "reserve": 2972515.66210917,
+    "reserve_usd": 229817737019.12195
    },
    {
     "date": "2026-09-01",
-    "reserve": 2969108.4367214,
-    "reserve_usd": 229852095684.89267
+    "reserve": 2969739.21517617,
+    "reserve_usd": 229900927094.33148
    },
    {
     "date": "2026-08-31",
-    "reserve": 2967887.4158644,
-    "reserve_usd": 233168658827.46442
+    "reserve": 2968518.18047217,
+    "reserve_usd": 233218214122.87198
    },
    {
     "date": "2026-08-30",
-    "reserve": 2969505.7763684,
-    "reserve_usd": 230615168421.05722
+    "reserve": 2970164.99364617,
+    "reserve_usd": 230666363978.49603
    },
    {
     "date": "2026-08-29",
-    "reserve": 2968901.3811704,
-    "reserve_usd": 232249181726.73718
+    "reserve": 2969560.59095917,
+    "reserve_usd": 232300749938.12982
    },
    {
     "date": "2026-08-28",
-    "reserve": 2968831.4570944,
-    "reserve_usd": 231088980150.42557
+    "reserve": 2969490.65703117,
+    "reserve_usd": 231140291194.28406
    },
    {
     "date": "2026-08-27",
-    "reserve": 2971610.4303774,
-    "reserve_usd": 238484078125.47336
+    "reserve": 2972269.61868517,
+    "reserve_usd": 238536980724.77863
    },
    {
     "date": "2026-08-26",
-    "reserve": 2973989.3573284,
-    "reserve_usd": 235020839913.96957
+    "reserve": 2974648.53797617,
+    "reserve_usd": 235072931959.6631
    },
    {
     "date": "2026-08-25",
-    "reserve": 2982607.5970114,
-    "reserve_usd": 234200589121.84848
-   },
-   {
-    "date": "2026-08-24",
-    "reserve": 2984089.5616574,
-    "reserve_usd": 235627324094.3536
+    "reserve": 2983266.77087117,
+    "reserve_usd": 234252348832.528
    }
   ],
   "btc_reserve_binance": [
    {
+    "date": "2026-12-22",
+    "reserve": 712650.75901235,
+    "reserve_usd": 32072920280.577614
+   },
+   {
     "date": "2026-12-21",
-    "reserve": 709376.19544835,
-    "reserve_usd": 33381178980.117985
+    "reserve": 712651.90720135,
+    "reserve_usd": 32072971954.940968
    },
    {
     "date": "2026-12-20",
-    "reserve": 709376.19544835,
-    "reserve_usd": 33381178980.117985
+    "reserve": 709408.35732535,
+    "reserve_usd": 32927467994.59115
    },
    {
     "date": "2026-12-19",
-    "reserve": 709888.49531835,
-    "reserve_usd": 33405286320.85156
+    "reserve": 709888.75913835,
+    "reserve_usd": 33405298735.45286
    },
    {
     "date": "2026-12-18",
-    "reserve": 709805.37634335,
-    "reserve_usd": 32448044500.20597
+    "reserve": 709806.78089035,
+    "reserve_usd": 32448108707.670547
    },
    {
     "date": "2026-12-17",
-    "reserve": 711281.69189335,
-    "reserve_usd": 31858187816.590977
+    "reserve": 711285.92328635,
+    "reserve_usd": 31858377339.97455
    },
    {
     "date": "2026-12-16",
-    "reserve": 713402.15212735,
-    "reserve_usd": 31387933017.07335
+    "reserve": 713414.64606335,
+    "reserve_usd": 31388482719.4048
    },
    {
     "date": "2026-12-15",
-    "reserve": 708123.15371035,
-    "reserve_usd": 31340389112.104557
+    "reserve": 708129.31708135,
+    "reserve_usd": 31340661892.96813
    },
    {
     "date": "2026-12-14",
-    "reserve": 700611.13749835,
-    "reserve_usd": 32028462230.524677
+    "reserve": 700613.18846235,
+    "reserve_usd": 32028555990.41443
    },
    {
     "date": "2026-12-13",
-    "reserve": 700450.92707235,
-    "reserve_usd": 33331427125.21999
+    "reserve": 700463.22979135,
+    "reserve_usd": 33332012558.354477
    },
    {
     "date": "2026-12-12",
-    "reserve": 702645.21871135,
-    "reserve_usd": 33453892191.00453
+    "reserve": 702646.34248635,
+    "reserve_usd": 33453945695.456985
    },
    {
     "date": "2026-12-11",
-    "reserve": 703305.49423035,
-    "reserve_usd": 33013224246.301327
+    "reserve": 703305.49424135,
+    "reserve_usd": 33013224246.81767
    },
    {
     "date": "2026-12-10",
-    "reserve": 704723.03285335,
-    "reserve_usd": 33041909904.506016
+    "reserve": 704723.03285935,
+    "reserve_usd": 33041909904.787334
    },
    {
     "date": "2026-12-09",
-    "reserve": 708008.17715835,
-    "reserve_usd": 35703981595.03674
+    "reserve": 708008.17716435,
+    "reserve_usd": 35703981595.33932
    },
    {
     "date": "2026-12-08",
@@ -5381,17 +5406,16 @@
     "date": "2026-08-25",
     "reserve": 721816.83114035,
     "reserve_usd": 56678567861.39932
-   },
-   {
-    "date": "2026-08-24",
-    "reserve": 719690.29415735,
-    "reserve_usd": 56827616827.55544
    }
   ],
   "eth_netflow": [
    {
+    "date": "2026-12-21",
+    "netflow_total": 358.8869329262525
+   },
+   {
     "date": "2026-12-20",
-    "netflow_total": 0
+    "netflow_total": 1831.449171856104
    },
    {
     "date": "2026-12-19",
@@ -5864,17 +5888,18 @@
    {
     "date": "2026-08-24",
     "netflow_total": 28104.502123033395
-   },
-   {
-    "date": "2026-08-23",
-    "netflow_total": 13819.631420884863
    }
   ],
   "eth_reserve": [
    {
+    "date": "2026-12-21",
+    "reserve": 15595568.638222836,
+    "reserve_usd": 24022738311.570366
+   },
+   {
     "date": "2026-12-20",
-    "reserve": 15593378.302118054,
-    "reserve_usd": 23626749408.97515
+    "reserve": 15595209.75128991,
+    "reserve_usd": 24381141952.019466
    },
    {
     "date": "2026-12-19",
@@ -6465,16 +6490,11 @@
     "date": "2026-08-24",
     "reserve": 15188521.576195192,
     "reserve_usd": 37420361200.124
-   },
-   {
-    "date": "2026-08-23",
-    "reserve": 15160417.074072158,
-    "reserve_usd": 36748812063.483284
    }
   ]
  },
- "cryptoquant_hist_day": "2026-12-21",
- "cryptoquant_hist_try": 1797811221.359802,
+ "cryptoquant_hist_day": "2026-12-22",
+ "cryptoquant_hist_try": 1797901340.5990338,
  "accounts": {
   "大神1": {
    "n_isolated": 0,
@@ -6483,7 +6503,7 @@
    "leverage": 0.0,
    "drop_to_liq_pct": null,
    "coins": {},
-   "avail_pct": 1.7
+   "avail_pct": 1.6
   },
   "大神2": {
    "n_isolated": 0,
@@ -6492,17 +6512,17 @@
    "leverage": 0.0,
    "drop_to_liq_pct": null,
    "coins": {},
-   "avail_pct": 909070.1
+   "avail_pct": 897517.0
   }
  },
  "onchain_liq": {
   "BTC": {
-   "price": 44618.2,
+   "price": 44902.1,
    "n_whales": 11,
    "total_usd": 2365591262,
    "below": [
     {
-     "price": 39710.198,
+     "price": 39962.869,
      "usd": 12456348.276438683,
      "n": 1,
      "long": 12456348.276438683,
@@ -6516,7 +6536,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 1332755766.7087371,
-     "liq": 10862.798858090217,
+     "liq": 10931.917482234889,
      "lev": 1.3,
      "hf": 4.056,
      "dist_pct": -75.65,
@@ -6526,7 +6546,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 618956592.9763529,
-     "liq": 14772.038425167915,
+     "liq": 14866.031049453637,
      "lev": 1.4,
      "hf": 3.02,
      "dist_pct": -66.89,
@@ -6536,7 +6556,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 74970020.66042902,
-     "liq": 15063.120675716602,
+     "liq": 15158.96541978597,
      "lev": 1.4,
      "hf": 2.962,
      "dist_pct": -66.24,
@@ -6546,7 +6566,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 69856039.16851392,
-     "liq": 16090.730213156527,
+     "liq": 16193.113507586046,
      "lev": 1.4,
      "hf": 2.773,
      "dist_pct": -63.94,
@@ -6556,7 +6576,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 67526978.77142003,
-     "liq": 10519.00845344833,
+     "liq": 10585.939582448022,
      "lev": 1.3,
      "hf": 4.242,
      "dist_pct": -76.42,
@@ -6566,7 +6586,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 61291197.065418124,
-     "liq": 8566.757628575515,
+     "liq": 8621.266830890996,
      "lev": 1.2,
      "hf": 5.208,
      "dist_pct": -80.8,
@@ -6576,9 +6596,9 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 58237794.15782659,
-     "liq": 17678.54982241065,
+     "liq": 17791.03621349282,
      "lev": 1.4,
-     "hf": 2.743,
+     "hf": 2.745,
      "dist_pct": -60.38,
      "addr": "0xb213…5e08"
     },
@@ -6586,7 +6606,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 54397384.80587629,
-     "liq": 15399.800762446612,
+     "liq": 15497.787759601553,
      "lev": 1.4,
      "hf": 2.897,
      "dist_pct": -65.49,
@@ -6596,7 +6616,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 12456348.276438683,
-     "liq": 39797.79708819858,
+     "liq": 40051.02547018933,
      "lev": 4.1,
      "hf": 1.121,
      "dist_pct": -10.8,
@@ -6606,7 +6626,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 9033335.67059705,
-     "liq": 56200.19493897994,
+     "liq": 56557.78971741512,
      "lev": null,
      "hf": 0.794,
      "dist_pct": 25.96,
@@ -6616,7 +6636,7 @@
      "src": "Aave-eth",
      "side": "long",
      "usd": 6109803.576981042,
-     "liq": 53657.00155193068,
+     "liq": 53998.41431041474,
      "lev": null,
      "hf": 0.832,
      "dist_pct": 20.26,
@@ -6625,210 +6645,210 @@
    ]
   },
   "ETH": {
-   "price": 1465.31,
+   "price": 1480.12,
    "n_whales": 36,
-   "total_usd": 1367562553,
+   "total_usd": 1385236535,
    "below": [
     {
-     "price": 1370.06485,
-     "usd": 167401339.93683976,
+     "price": 1369.1109999999999,
+     "usd": 169570871.71231782,
      "n": 6,
-     "long": 167401339.93683976,
+     "long": 169570871.71231782,
      "short": 0,
-     "dist_pct": -6.5
+     "dist_pct": -7.5
     },
     {
-     "price": 1318.779,
-     "usd": 28333275.715864677,
+     "price": 1309.9062,
+     "usd": 28700476.73105453,
      "n": 1,
-     "long": 28333275.715864677,
+     "long": 28700476.73105453,
      "short": 0,
-     "dist_pct": -10.0
-    },
-    {
-     "price": 1260.1666,
-     "usd": 13563687.100161344,
-     "n": 1,
-     "long": 13563687.100161344,
-     "short": 0,
-     "dist_pct": -14.0
+     "dist_pct": -11.5
     }
    ],
    "above": [
     {
-     "price": 1538.5755,
-     "usd": 59275363.47249067,
-     "n": 2,
-     "long": 59275363.47249067,
+     "price": 1539.3247999999999,
+     "usd": 37129570.116127804,
+     "n": 1,
+     "long": 37129570.116127804,
      "short": 0,
-     "dist_pct": 5.0
+     "dist_pct": 4.0
     },
     {
-     "price": 1509.2693,
-     "usd": 25487218.21797966,
+     "price": 1502.3218,
+     "usd": 25817534.151014082,
      "n": 1,
-     "long": 25487218.21797966,
+     "long": 25817534.151014082,
      "short": 0,
-     "dist_pct": 3.0
+     "dist_pct": 1.5
     },
     {
-     "price": 1589.8613500000001,
-     "usd": 7688439.9609619295,
+     "price": 1531.9242,
+     "usd": 22914005.753020503,
      "n": 1,
-     "long": 7688439.9609619295,
+     "long": 22914005.753020503,
      "short": 0,
-     "dist_pct": 8.5
+     "dist_pct": 3.5
+    },
+    {
+     "price": 1583.7284,
+     "usd": 7788082.620963668,
+     "n": 1,
+     "long": 7788082.620963668,
+     "short": 0,
+     "dist_pct": 7.0
     }
    ],
    "top": [
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 226710855.14556488,
-     "liq": 941.0239275836009,
+     "usd": 229649041.92632592,
+     "liq": 938.3735486929867,
      "lev": 2.1,
-     "hf": 1.593,
-     "dist_pct": -35.78,
+     "hf": 1.613,
+     "dist_pct": -36.6,
      "addr": "0x741a…31f3"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 174139513.1855307,
-     "liq": 901.501179199894,
+     "usd": 176396372.1053269,
+     "liq": 898.9621155000465,
      "lev": 2.0,
-     "hf": 1.674,
-     "dist_pct": -38.48,
+     "hf": 1.696,
+     "dist_pct": -39.26,
      "addr": "0x28a5…a6b0"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 163835687.36730826,
-     "liq": 738.9998309739635,
+     "usd": 165959008.06375414,
+     "liq": 736.9184497308635,
      "lev": 1.7,
-     "hf": 1.983,
-     "dist_pct": -49.57,
+     "hf": 2.009,
+     "dist_pct": -50.21,
      "addr": "0xbf7e…35ee"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 139183882.97186217,
-     "liq": 851.3881497107793,
-     "lev": 2.0,
-     "hf": 1.721,
-     "dist_pct": -41.9,
+     "usd": 140987714.7503641,
+     "liq": 848.9902285596063,
+     "lev": 1.9,
+     "hf": 1.743,
+     "dist_pct": -42.64,
      "addr": "0x3478…ddcf"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 80047409.60755791,
-     "liq": 1372.7275308878382,
-     "lev": 4.7,
-     "hf": 1.067,
-     "dist_pct": -6.32,
+     "usd": 81084829.0138412,
+     "liq": 1368.8612656805628,
+     "lev": 4.5,
+     "hf": 1.081,
+     "dist_pct": -7.52,
      "addr": "0xc70a…3810"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 36654525.190290295,
-     "liq": 1541.985541502379,
-     "lev": 8.6,
-     "hf": 0.95,
-     "dist_pct": 5.23,
+     "usd": 37129570.116127804,
+     "liq": 1537.642563806451,
+     "lev": 7.9,
+     "hf": 0.963,
+     "dist_pct": 3.89,
      "addr": "0x9992…f242"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 33736865.645222485,
-     "liq": 924.3073338125946,
+     "usd": 34174097.52192049,
+     "liq": 921.7040369418472,
      "lev": 2.1,
-     "hf": 1.585,
-     "dist_pct": -36.92,
+     "hf": 1.606,
+     "dist_pct": -37.73,
      "addr": "0xdea6…1d5c"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 33703316.14394928,
-     "liq": 1038.358059031868,
-     "lev": 2.5,
-     "hf": 1.411,
-     "dist_pct": -29.14,
+     "usd": 34140113.21702449,
+     "liq": 1035.4335401116912,
+     "lev": 2.4,
+     "hf": 1.429,
+     "dist_pct": -30.04,
      "addr": "0x51ab…4eaf"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 32305415.93660808,
-     "liq": 1372.923471030664,
-     "lev": 4.7,
-     "hf": 1.067,
-     "dist_pct": -6.3,
+     "usd": 32724096.136067357,
+     "liq": 1369.0566539611,
+     "lev": 4.5,
+     "hf": 1.081,
+     "dist_pct": -7.5,
      "addr": "0x2bd7…fb82"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28333275.715864677,
-     "liq": 1315.561485338972,
-     "lev": 4.1,
-     "hf": 1.114,
-     "dist_pct": -10.22,
+     "usd": 28700476.73105453,
+     "liq": 1311.8562273876669,
+     "lev": 3.9,
+     "hf": 1.128,
+     "dist_pct": -11.37,
      "addr": "0xf42b…2b51"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28135301.659153283,
-     "liq": 940.26398559902,
-     "lev": 2.2,
-     "hf": 1.558,
-     "dist_pct": -35.83,
+     "usd": 28499936.918257084,
+     "liq": 937.6157470728907,
+     "lev": 2.1,
+     "hf": 1.579,
+     "dist_pct": -36.65,
      "addr": "0x6b9e…84af"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 28023434.716451973,
-     "liq": 509.3760508070673,
+     "usd": 28386620.173021894,
+     "liq": 507.94140128023724,
      "lev": 1.4,
-     "hf": 2.877,
-     "dist_pct": -65.24,
+     "hf": 2.914,
+     "dist_pct": -65.68,
      "addr": "0x3289…9d97"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 27832228.43791583,
-     "liq": 1003.4481124059857,
-     "lev": 2.3,
-     "hf": 1.506,
-     "dist_pct": -31.52,
+     "usd": 28192935.849225707,
+     "liq": 1000.6219167939605,
+     "lev": 2.2,
+     "hf": 1.526,
+     "dist_pct": -32.4,
      "addr": "0x7f0b…8809"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 25487218.21797966,
-     "liq": 1506.1245704903931,
-     "lev": 7.3,
-     "hf": 0.973,
-     "dist_pct": 2.79,
+     "usd": 25817534.151014082,
+     "liq": 1501.882594647639,
+     "lev": 6.8,
+     "hf": 0.986,
+     "dist_pct": 1.47,
      "addr": "0x9d6c…6f75"
     },
     {
      "src": "Aave-eth",
      "side": "long",
-     "usd": 22620838.282200374,
-     "liq": 1538.3072183052711,
-     "lev": 8.5,
-     "hf": 0.953,
-     "dist_pct": 4.98,
+     "usd": 22914005.753020503,
+     "liq": 1533.9746005479894,
+     "lev": 7.7,
+     "hf": 0.965,
+     "dist_pct": 3.64,
      "addr": "0x989b…ae18"
     }
    ]
@@ -6841,27 +6861,35 @@
   "oc_short": 0,
   "has_exmap": false
  },
- "okx_top_pos": 0.8772251301987357,
+ "okx_top_pos": 0.8736017690949055,
  "whale_entry": {},
- "whale_news": [],
+ "whale_news": [
+  {
+   "src": "Odaily",
+   "title": "在Genesis清算中获赔ETH最多巨鲸/机构再卖9950枚ETH，价值1471万美元",
+   "body": "Odaily星球日报讯 据链上分析师余烬监测，曾在 2024 年 Genesis Trading 清算赔付中获赔 ETH 最多的巨鲸/机构 (0x999E...9946E) 6 小时前再次出售 9950 枚 ETH，价值 1471 万美元。6 天时间内，该主体已将 2.985 万枚 ETH 转入 Coinbase Prime，价值 4353 万美元。",
+   "link": "https://www.odaily.news/zh-CN/newsflash/549674",
+   "id": "5d6b6df1f65d"
+  }
+ ],
  "ma": {
-  "d_ema200": 69001,
-  "d_sma200": 68771,
-  "d_sma50": 58997,
-  "d_sma365": 72380,
-  "w_ema200": 68277,
+  "d_ema200": 68765,
+  "d_sma200": 68692,
+  "d_sma50": 58367,
+  "d_sma365": 72261,
+  "w_ema200": 68279,
   "n_d": 1000,
   "n_w": 468
  },
  "reversal": {
   "oi_yi": 21.48,
   "oi_target_yi": 36.3,
-  "retail_ls": 2.78,
+  "retail_ls": 2.84,
   "retail_ls_bn": null,
   "retail_ls_bn_24h_high": null,
   "bn_ok": true,
   "wick": null,
-  "spot_buy_15m": 51.6,
+  "spot_buy_15m": 39.6,
   "conds": {
    "oi": true,
    "ls": false,
@@ -6869,15 +6897,141 @@
   },
   "n_ok": 1
  },
- "jin10": [
-  {
-   "id": "20261222044148046800",
-   "time": "2026-12-22 04:41:48",
-   "text": "【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】金十数据12月22日讯，当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。",
-   "imp": 1
-  }
- ],
+ "jin10": [],
  "jin10_all": [
+  {
+   "id": "20261222090226383800",
+   "time": "2026-12-22 09:02:26",
+   "text": "台湾加权指数12月22日（周二）开盘下跌475.91点，跌幅1.2%，报39044.78点。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222090040487800",
+   "time": "2026-12-22 09:00:40",
+   "text": "【我国快递年业务量首次突破2000亿件 创历史新高】金十数据12月22日讯，从国家邮政局了解到，截至12月21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。随着我国寄递网络持续加密、东中西部布局更加均衡。国家邮政局数据显示，1—11月，中部、西部地区快递业务量占全国比重分别为20.9%和10.5%，比2025年分别提高1.1个和1.0个百分点，中",
+   "imp": 0,
+   "kw": true
+  },
+  {
+   "id": "20261222090026020800",
+   "time": "2026-12-22 09:00:26",
+   "text": "VIP年终底价85折，解锁全新黄金冰山预警，六大盘口异动信号，看不见的盘口信号也能识别，再赠AI智能终端机>>",
+   "imp": 1,
+   "kw": false
+  },
+  {
+   "id": "20261222090009876800",
+   "time": "2026-12-22 09:00:09",
+   "text": "上海黄金交易所黄金T+D 12月22日（周二）早盘盘初下跌1.09%报781.0元/克；上海黄金交易所白银T+D 12月22日（周二）早盘盘初下跌2.63%报10020.0元/千克。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222090002484800",
+   "time": "2026-12-22 09:00:02",
+   "text": "早盘开盘，国内期货主力合约跌多涨少，沪银、钯跌近2%，多晶硅、液化石油气（LPG）、焦炭、苹果跌超1%，纯苯、丙烯跌近1%。涨幅方面，胶版纸涨超2%，豆粕、豆二涨超1%，玻璃、沪铅、鸡蛋、氧化铝、硅铁涨近1%。",
+   "imp": 1,
+   "kw": false
+  },
+  {
+   "id": "20261222085525872800",
+   "time": "2026-12-22 08:55:25",
+   "text": "【索尼放弃收购镜头制造商腾龙，消费电子业务面临市场波动】金十数据12月22日讯，索尼集团放弃了对日本镜头制造商腾龙的收购提议。这一态度的转变反映出这家娱乐巨头在消费电子领域所面临的市场动荡。周二上午，腾龙股价一度下跌17%，索尼股价则一度上涨3.1%。腾龙为索尼E卡口系统生产镜头，目前市值约为2300亿日元（约合14亿美元）。索尼近年来一直将业务重心放在扩大娱乐部门上，同时减少对硬件研发的投资，以",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222085305709800",
+   "time": "2026-12-22 08:53:05",
+   "text": "【期货热点追踪】在第四季度美元升值的推动下，2026年底巴西以雷亚尔计价的大豆价格创下2023年初以来的最高水平。分析师指出，若后续雷亚尔升值可能会迅速拉低每袋大豆价格，而天气状况的变化也可能改变升贴水。点击阅读。",
+   "imp": 1,
+   "kw": false
+  },
+  {
+   "id": "20261222085236974800",
+   "time": "2026-12-22 08:52:36",
+   "text": "双旦福利来袭！年会员4699元，买一年赠1个月，额外赠送1年期货快讯PRO会员及2027金十格言日历！订单流、资金炸弹、指标共振、异动提醒等26项专业权益，升级盯盘体验，迎接2027新周期！点击开通！",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222085224149800",
+   "time": "2026-12-22 08:52:24",
+   "text": "【国资委：聚焦生物育种、农机装备等领域突破关键核心技术】金十数据12月22日讯，12月21日，国务院国资委党委召开扩大会议。会议强调，要指导有关中央企业切实做好重要农产品稳产保供，加大农业科技攻关力度，聚焦生物育种、农机装备等领域突破关键核心技术，积极服务和参与高标准农田建设，坚决保障国家粮食安全；扎实做好国资央企常态化定点帮扶，坚持产业、就业、科技、消费和教育医疗帮扶协同发力，实施开发式精准帮扶",
+   "imp": 0,
+   "kw": true
+  },
+  {
+   "id": "20261222085008665800",
+   "time": "2026-12-22 08:50:08",
+   "text": "标普持续上行，国际黄金为何无太大反应？金价还能等来转机吗？点击看VIP《机构交易洞察》最新解读>",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222084742172800",
+   "time": "2026-12-22 08:47:42",
+   "text": "【两市融资余额增加53.2亿元】金十数据12月22日讯，截至12月21日，上交所融资余额报11566.49亿元，较前一交易日增加38.02亿元；深交所融资余额报10387.76亿元，较前一交易日增加15.18亿元；两市合计21954.25亿元，较前一交易日增加53.2亿元。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222084512735800",
+   "time": "2026-12-22 08:45:12",
+   "text": "亚股1. 中国上证综指12月21日（周一）收盘上涨4.52点，涨幅：0.12%，报3624.26点；2. 中国深证成指12月21日（周一）收盘上涨110.48点，涨幅：1.03%，报10833.03点；3. 中国沪深300指数12月21日（周一）收盘下跌3.24点，跌幅：0.08%，报3987.46点；4. 中国创业板指数12月21日（周一）收盘上涨26.93点，涨幅：1.15%，报2365.32",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222084003283800",
+   "time": "2026-12-22 08:40:03",
+   "text": "澳大利亚国家网络安全协调员：澳大利亚的银行“极其安全”。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222083956183800",
+   "time": "2026-12-22 08:39:56",
+   "text": "【澳洲联储会议纪要：政策需要在一段时间内保持限制性】金十数据12月22日讯，澳洲联储货币政策委员会认为，在今年五次加息后，当前货币政策可能已具备足够的限制性，能够抑制通胀；不过，2027年经济前景面临双向风险。澳洲联储公布的12月政策会议纪要显示，九名委员认为，将利率维持在4.85%的18年来高位具有合理性，因为此前货币紧缩政策的全部影响尚未完全显现。这与11月的立场有所不同，当时有六名委员投票支",
+   "imp": 0,
+   "kw": true
+  },
+  {
+   "id": "20261222083547670800",
+   "time": "2026-12-22 08:35:47",
+   "text": "【期货盯盘神器专属文章】农产品市场分析：由于市场对巴西天气的担忧增加了天气升水，CBOT大豆期货昨日跳空高开并创下本轮行情的新高，后续美豆价格能否突破13美元？点击阅读。",
+   "imp": 1,
+   "kw": false
+  },
+  {
+   "id": "20261222083432238800",
+   "time": "2026-12-22 08:34:32",
+   "text": "澳洲联储公布会议纪要后，澳元兑美元AUD/USD持平，报0.64915。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222083356272800",
+   "time": "2026-12-22 08:33:56",
+   "text": "澳洲联储会议纪要：房价下跌速度快于预期，给经济带来温和的额外风险。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222083351783800",
+   "time": "2026-12-22 08:33:51",
+   "text": "澳洲联储会议纪要：商业信贷非常强劲，数据中心融资占今年增量的五分之一。",
+   "imp": 0,
+   "kw": false
+  },
+  {
+   "id": "20261222083330679800",
+   "time": "2026-12-22 08:33:30",
+   "text": "澳洲联储会议纪要：澳元总体符合基本面，正发挥其常规的冲击缓冲作用。",
+   "imp": 0,
+   "kw": false
+  },
   {
    "id": "20261222044851307800",
    "time": "2026-12-22 04:48:51",
@@ -8844,147 +8998,14 @@
    "text": "上海黄金交易所黄金T+D 12月21日（周一）早盘盘初上涨0.07%报795.83元/克；上海黄金交易所白银T+D 12月21日（周一）早盘盘初上涨1.29%报10400.0元/千克。",
    "imp": 0,
    "kw": false
-  },
-  {
-   "id": "20261221090121506800",
-   "time": "2026-12-21 09:01:21",
-   "text": "台湾加权指数12月21日（周一）开盘上涨472.23点，涨幅1.23%，报38909.61点。",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221090115993800",
-   "time": "2026-12-21 09:01:15",
-   "text": "据华尔街日报：美国卫生部长小罗伯特·肯尼迪显现出在2028年与美国副总统万斯结盟的迹象。",
-   "imp": 1,
-   "kw": false
-  },
-  {
-   "id": "20261221090009260800",
-   "time": "2026-12-21 09:00:09",
-   "text": "【一年期、五年期LPR均维持不变】金十数据12月21日讯，中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不变，为连续19个月保持不变。",
-   "imp": 1,
-   "kw": true
-  },
-  {
-   "id": "20261221090004097800",
-   "time": "2026-12-21 09:00:04",
-   "text": "中国至12月21日五年期贷款市场报价利率 3.5%，预期3.50%，前值3.50%。",
-   "imp": 0,
-   "kw": true
-  },
-  {
-   "id": "20261221090004095800",
-   "time": "2026-12-21 09:00:04",
-   "text": "中国至12月21日一年期贷款市场报价利率 3%，预期3.00%，前值3.00%。",
-   "imp": 1,
-   "kw": true
-  },
-  {
-   "id": "20261221090002671800",
-   "time": "2026-12-21 09:00:02",
-   "text": "早盘开盘，国内期货主力合约涨跌不一，钯涨超3%，铂、烧碱、国际铜、集运欧线、多晶硅、氢氧化锂涨超1%，液化石油气（LPG）涨近1%。跌幅方面，聚乙烯跌超2%，丙烯、生猪、鸡蛋、聚丙烯、聚氯乙烯（PVC）、合成橡胶跌超1%。",
-   "imp": 1,
-   "kw": false
-  },
-  {
-   "id": "20261221090002093800",
-   "time": "2026-12-21 09:00:02",
-   "text": "五年期贷款市场报价利率 公布 3.5 预期 3.50 前值 3.50",
-   "imp": 0,
-   "kw": true
-  },
-  {
-   "id": "20261221090002091800",
-   "time": "2026-12-21 09:00:02",
-   "text": "一年期贷款市场报价利率 公布 3 预期 3.00 前值 3.00",
-   "imp": 1,
-   "kw": true
-  },
-  {
-   "id": "20261221085712122800",
-   "time": "2026-12-21 08:57:12",
-   "text": "美国参议院一致通过芯片出口管制法案，拟扩大国会审查权、追踪先进AI芯片去向，并推动盟友收紧半导体设备销售及维修限制。点击查看...",
-   "imp": 1,
-   "kw": false
-  },
-  {
-   "id": "20261221085558001800",
-   "time": "2026-12-21 08:55:58",
-   "text": "【晶泰科技与溪砾科技合作研发全国首款AI+RNA小分子新药完成I期临床试验】金十数据12月21日讯，据晶泰科技消息，近日，晶泰科技生态圈企业溪砾科技宣布，双方合作研发的口服小分子1类创新药RTX-117已顺利完成中国I期临床试验，并计划于2027年上半年正式启动针对腓骨肌萎缩症（CMT）的II期临床研究。RTX-117是国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获准开展CMT",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221085233327800",
-   "time": "2026-12-21 08:52:33",
-   "text": "【中国证券业协会召开投资咨询业务专业委员会全体会议】金十数据12月21日讯，2026年12月1日，中国证券业协会投资咨询业务专业委员会全体会议在北京召开。会议强调，行业正处于深化资本市场改革、服务实体经济和财富管理转型的关键阶段，面对科技产业资本深度融合、投融资功能协调发展、投资者回报导向不断强化、人工智能加快应用、互联网新业态持续涌现等新形势，行业机构要按照“十五五”规划《纲要》，不断做强投研、",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221085000000800",
-   "time": "2026-12-21 08:50:00",
-   "text": "中国至12月21日一年期贷款市场报价利率将于十分钟后公布。",
-   "imp": 1,
-   "kw": true
-  },
-  {
-   "id": "20261221084829479800",
-   "time": "2026-12-21 08:48:29",
-   "text": "WTI原油日内下跌1.00%，现报80.85美元/桶。",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221084701278800",
-   "time": "2026-12-21 08:47:01",
-   "text": "【两市融资余额减少64.88亿元】金十数据12月21日讯，截至12月18日，上交所融资余额报11528.46亿元，较前一交易日减少31.95亿元；深交所融资余额报10372.58亿元，较前一交易日减少32.93亿元；两市合计21901.04亿元，较前一交易日减少64.88亿元。",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221084627198800",
-   "time": "2026-12-21 08:46:27",
-   "text": "【韩国12月上旬出口保持强劲，AI芯片需求持续提供支撑】金十数据12月21日讯，受全球人工智能需求推动半导体出口增长影响，韩国12月上旬出口继续保持强劲增长，表明在年底临近之际，出口热潮几乎没有放缓迹象。根据韩国海关部门周一公布的数据，12月前20天，按工作日差异调整后的出口额同比增长95.4%，高于去年同期水平。相比之下，11月同期增幅为95.2%。按未经调整的数据计算，出口额同比增长83.5%",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221084213096800",
-   "time": "2026-12-21 08:42:13",
-   "text": "亚股1. 中国上证综指12月18日（周五）收盘上涨3.7点，涨幅：0.1%，报3619.74点；2. 中国深证成指12月18日（周五）收盘下跌90.68点，跌幅：0.84%，报10722.55点；3. 中国沪深300指数12月18日（周五）收盘下跌1.85点，跌幅：0.05%，报3990.7点；4. 中国创业板指数12月18日（周五）收盘下跌28.08点，跌幅：1.19%，报2338.39点；5.",
-   "imp": 0,
-   "kw": false
-  },
-  {
-   "id": "20261221084003242800",
-   "time": "2026-12-21 08:40:03",
-   "text": "万斯曾私下拜访默多克父子，至今仍与多名福克斯主持人保持联系。但在他的一名密友看来，默多克旗下媒体正重演当年试图阻挠特朗普赢得提名的一幕。点击查看…",
-   "imp": 1,
-   "kw": true
-  },
-  {
-   "id": "20261221083935710800",
-   "time": "2026-12-21 08:39:35",
-   "text": "英国海事贸易组织：已收到霍尔木兹海峡内发生一起事件的报告。一艘油轮的船长报告称，船头被不明抛射物击中，引发火灾，火势已被扑灭。目前没有人员伤亡或环境影响的报告。",
-   "imp": 0,
-   "kw": true
-  },
-  {
-   "id": "20261221083922881800",
-   "time": "2026-12-21 08:39:22",
-   "text": "【港媒：香港金管局防黑客拟今公布设后量子专家小组】金十数据12月21日讯，据星岛日报报道，消息人士指，香港金管局拟本周初、最快今日公布成立“后量子专家小组”，由该局助理总裁统领小组，并邀请了业界组织如银行公会、主要大银行、4间院校科研团队、两间电信公司加入为小组成员，目的是研究讨论有关科技发展带来的挑战、风险和机遇，以及银行如何应对相关风险，预计首次会议或于今年底至下月期间召开。此外，消息指，金管",
-   "imp": 0,
-   "kw": false
   }
  ],
  "stablecoins": {
   "USDT": {
-   "now_b": 169.97,
+   "now_b": 169.96,
    "chg7_b": -2.31,
-   "chg30_b": -4.46,
-   "chg60_b": -12.65
+   "chg30_b": -4.47,
+   "chg60_b": -12.66
   },
   "ALL": {
    "now_b": 279.08,
@@ -8995,81 +9016,81 @@
  },
  "macro_mkt": {
   "NQ": {
-   "last": 27829.0,
-   "chg24h": -0.06,
-   "chg1h": 0.04
+   "last": 27853.0,
+   "chg24h": 0.3,
+   "chg1h": 0.09
   },
   "NVDA": {
-   "last": 140.54,
-   "chg24h": -0.01,
-   "chg1h": -0.22
+   "last": 140.86,
+   "chg24h": 1.11,
+   "chg1h": 0.23
   },
   "GOLD": {
-   "last": 3624.3,
-   "chg24h": -1.08,
-   "chg1h": -0.04
+   "last": 3617.9,
+   "chg24h": -1.8,
+   "chg1h": -0.18
   },
   "OIL": {
-   "last": 81.78,
-   "chg24h": 1.08,
-   "chg1h": 0.15
+   "last": 81.75,
+   "chg24h": 1.05,
+   "chg1h": -0.04
   },
   "DXY": {
-   "last": 106.176,
-   "chg24h": -0.11,
-   "chg1h": -0.0
+   "last": 106.165,
+   "chg24h": -0.12,
+   "chg1h": -0.01
   },
   "US10Y": {
    "last": 5.01,
    "chg24h": 0.62,
-   "chg1h": -0.02
+   "chg1h": 0.0
   }
  },
  "gold": {
   "GC": {
-   "last": 3635.0,
+   "last": 3631.1,
    "prev": 3677.9,
-   "chg1d": -1.17,
-   "chg5d": -1.48,
+   "chg1d": -1.27,
+   "chg5d": -1.59,
    "hi1m": 3801.8,
    "lo1m": 3535.8,
-   "t": 1797885659
+   "t": 1797900789
   },
   "GVZ": {
-   "last": 27.82,
+   "last": 27.72,
    "prev": 27.12,
-   "chg1d": 2.58,
-   "chg5d": -9.03,
+   "chg1d": 2.21,
+   "chg5d": -9.35,
    "hi1m": 35.84,
    "lo1m": 27.12,
-   "t": 1797885346
+   "t": 1797886921
   },
   "GLD": {
-   "last": 331.33,
-   "prev": 333.99,
-   "chg1d": -0.8,
-   "chg5d": -1.2,
+   "last": 331.29,
+   "prev": 339.19,
+   "chg1d": -2.33,
+   "chg5d": -2.79,
    "hi1m": 352.71,
    "lo1m": 325.45,
-   "t": 1797886261
+   "t": 1797886800
   },
   "SI": {
-   "last": 42.21,
+   "last": 42.325,
    "prev": 42.746,
-   "chg1d": -1.25,
-   "chg5d": 1.15,
+   "chg1d": -0.98,
+   "chg5d": 1.43,
    "hi1m": 45.926,
    "lo1m": 40.052,
-   "t": 1797885661
+   "t": 1797900759
   },
   "VIX": {
-   "last": 17.01,
+   "last": 17.0,
    "prev": 17.39,
-   "chg1d": -2.19,
-   "chg5d": -30.88,
+   "chg1d": -2.24,
+   "chg5d": -30.92,
    "hi1m": 28.29,
-   "lo1m": 17.01,
-   "t": 1797885346
+   "lo1m": 17.0,
+   "t": 1797887701
   },
   "cot": [
    {
@@ -9140,15 +9161,6 @@
   },
   "hist": [
    {
-    "d": "2026-12-07",
-    "IBIT": 720403,
-    "FBTC": 176513,
-    "GBTC": 120068,
-    "BITB": 36698,
-    "ARKB": 27633,
-    "ALL": 1163766
-   },
-   {
     "d": "2026-12-08",
     "IBIT": 709450
    },
@@ -9203,117 +9215,123 @@
    {
     "d": "2026-12-21",
     "IBIT": 700285
+   },
+   {
+    "d": "2026-12-22",
+    "IBIT": 700285
    }
   ]
  },
  "options": {
-  "dvol": 66.8,
-  "dvol_24h": -5.0,
+  "dvol": 65.9,
+  "dvol_24h": -3.7,
   "skew_exp": "1JAN27",
-  "put10_iv": 74.68,
-  "call10_iv": 61.52,
-  "skew10": 13.2,
+  "put10_iv": 70.44,
+  "call10_iv": 59.09,
+  "skew10": 11.3,
   "key_exp": "25DEC26",
   "key_puts": [
    40000,
    35000,
-   45000
+   50000
   ],
   "key_calls": [
    80000,
    60000,
    100000
   ],
-  "buy_puts_1h": 369,
-  "buy_calls_1h": 125,
+  "buy_puts_1h": 1336,
+  "buy_calls_1h": 97,
   "big_1h": [
    {
-    "inst": "BTC-25DEC26-75000-P",
+    "inst": "BTC-25DEC26-60000-P",
     "dir": "sell",
-    "amt": 100.0,
-    "iv": 0.0,
+    "amt": 676.0,
+    "iv": 119.07,
     "block": true
    },
    {
-    "inst": "BTC-25DEC26-45000-P",
-    "dir": "sell",
-    "amt": 150.0,
-    "iv": 62.9,
+    "inst": "BTC-25DEC26-56000-P",
+    "dir": "buy",
+    "amt": 676.0,
+    "iv": 90.42,
     "block": true
    },
    {
-    "inst": "BTC-25DEC26-45000-P",
-    "dir": "sell",
-    "amt": 100.0,
-    "iv": 63.98,
+    "inst": "BTC-25DEC26-55000-P",
+    "dir": "buy",
+    "amt": 476.8,
+    "iv": 98.76,
     "block": true
    },
    {
-    "inst": "BTC-25DEC26-45000-P",
+    "inst": "BTC-25DEC26-72000-P",
     "dir": "sell",
-    "amt": 250.0,
-    "iv": 63.44,
+    "amt": 476.8,
+    "iv": 170.66,
     "block": true
    }
   ]
  },
  "alts": {
   "ETH": {
-   "oi_m": 1252.8,
-   "oi_chg24": -6.6,
-   "ls": 2.55,
-   "fund": -0.0004
+   "oi_m": 1249.0,
+   "oi_chg24": -5.9,
+   "ls": 2.74,
+   "fund": 0.0047
   },
   "SOL": {
-   "oi_m": 187.9,
-   "oi_chg24": -3.5,
-   "ls": 3.2,
-   "fund": 0.0065
+   "oi_m": 195.2,
+   "oi_chg24": 4.0,
+   "ls": 3.31,
+   "fund": 0.0079
   },
   "XRP": {
-   "oi_m": 73.2,
-   "oi_chg24": -4.3,
-   "ls": 2.32,
-   "fund": -0.0028
+   "oi_m": 73.9,
+   "oi_chg24": -0.3,
+   "ls": 2.4,
+   "fund": 0.0035
   },
   "ADA": {
-   "oi_m": 23.7,
-   "oi_chg24": -3.5,
-   "ls": 2.24,
-   "fund": 0.0024
+   "oi_m": 24.1,
+   "oi_chg24": -0.2,
+   "ls": 2.18,
+   "fund": -0.0126
   },
   "DOGE": {
-   "oi_m": 53.8,
-   "oi_chg24": -4.8,
-   "ls": 2.81,
-   "fund": -0.0017
+   "oi_m": 53.6,
+   "oi_chg24": -3.1,
+   "ls": 2.82,
+   "fund": 0.0006
   },
   "UNI": {
-   "oi_m": 24.6,
-   "oi_chg24": -6.0,
-   "ls": 1.66,
-   "fund": 0.0073
+   "oi_m": 24.5,
+   "oi_chg24": -4.1,
+   "ls": 1.76,
+   "fund": 0.0032
   },
   "SUI": {
-   "oi_m": 19.0,
-   "oi_chg24": -4.3,
-   "ls": 2.49,
-   "fund": 0.0037
+   "oi_m": 18.9,
+   "oi_chg24": -1.1,
+   "ls": 2.48,
+   "fund": 0.0047
   },
   "LTC": {
    "oi_m": 20.6,
-   "oi_chg24": -5.7,
-   "ls": 1.8,
+   "oi_chg24": -3.2,
+   "ls": 1.78,
    "fund": 0.01
   }
  },
  "fear_greed": {
-  "now": 14,
+  "now": 12,
   "label": "Extreme Fear",
-  "prev": 13
+  "prev": 14
  },
  "alerts_sent": [
-  "⚡ 金十｜【美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击】金十数据12月22日讯，当地时间12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险系统下线的人工智能网络攻击。相关措施暂停失业救济申请补报的两周期限，允许州劳工部受理超过通常期限的补报申请。",
-  "📊 20:51Z\n━━━━━━━━━━\nBTC 44618 · ETH 1465 · SOL 56.92（支撑/起飞位: CoinGlass 没读到）\n━━━ 机构/大户 ━━━\nCoinbase 溢价 修正 -0.041%（原始 -0.121%，USDT -0.080%） | OKX大户持仓比 0.88(<1偏空)\n期权(25DEC26) 防守位 40k/35k/45k · 押注位 80k/60k/100k · 看跌溢价 13.2\n交易所净流 12-21 +2,892 | 矿工 578 | USDT 7天 -2.3B\n━━━ 散户/高杠杆 ━━━\nOKX OI 21.48亿\n燃料±5%: 交易所部分没读到\n链上强平(近): ETH 1539 0.6亿(+5.0%) · 1509 0.3亿(+3.0%)\n山寨 OI24h/散户/费率: ETH -7%/2.5/-0.000% · SOL -4%/3.2/0.006% · XRP -4%/2.3/-0.003% · ADA -4%/2.2/0.002%\n反转: OI 21.48/36.3✅ · 散户 OKX 2.78/2.3❌ · 长下影❌\n━━━ 宏观/技术 ━━━\n均线: 日EMA200 69,001 · 365日 72,380 · 日SMA200 68,771 · 周EMA200 68,277\n外部24h: 纳指 -0.1% · 英伟达 -0.0% · 美元 -0.1% · 黄金 -1.1% · 原油 +1.1% · 10Y 5.01%\n恐慌贪婪 14（Extreme Fear）"
+  "📰 Odaily｜在Genesis清算中获赔ETH最多巨鲸/机构再卖9950枚ETH，价值1471万美元\nOdaily星球日报讯 据链上分析师余烬监测，曾在 2024 年 Genesis Trading 清算赔付中获赔 ETH 最多的巨鲸/机构 (0x999E...9946E) 6 小时前再次出售 9950 枚 ETH，价值 1471 万美元。6 天时间内，该主体已将 2.985 万枚 ETH 转入 Coinbase Prime，价值 4353 万美元。\nhttps://www.odaily.news/zh-CN/newsflash/549674",
+  "🎯 期权大单：买入 BTC-25DEC26-56000-P 676 BTC（大宗）——有人在买下跌保护",
+  "🎯 期权大单：买入 BTC-25DEC26-55000-P 477 BTC（大宗）——有人在买下跌保护",
+  "📊 01:03Z\n━━━━━━━━━━\nBTC 44902 · ETH 1480 · SOL 57.67（支撑/起飞位: CoinGlass 没读到）\n━━━ 机构/大户 ━━━\nCoinbase 溢价 修正 -0.036%（原始 -0.125%，USDT -0.089%） | OKX大户持仓比 0.87(<1偏空)\n期权(25DEC26) 防守位 40k/35k/50k · 押注位 80k/60k/100k · 看跌溢价 11.3\n交易所净流 12-22 +62 | 矿工 1 | USDT 7天 -2.3B\n━━━ 散户/高杠杆 ━━━\nOKX OI 21.48亿\n燃料±5%: 交易所部分没读到\n链上强平(近): ETH 1539 0.4亿(+4.0%) · 1502 0.3亿(+1.5%)\n山寨 OI24h/散户/费率: ETH -6%/2.7/0.005% · SOL +4%/3.3/0.008% · XRP -0%/2.4/0.004% · ADA -0%/2.2/-0.013%\n反转: OI 21.48/36.3✅ · 散户 OKX 2.84/2.3❌ · 长下影❌\n━━━ 宏观/技术 ━━━\n均线: 日EMA200 68,765 · 365日 72,261 · 日SMA200 68,692 · 周EMA200 68,279\n外部24h: 纳指 +0.3% · 英伟达 +1.1% · 美元 -0.1% · 黄金 -1.8% · 原油 +1.1% · 10Y 5.01%\n恐慌贪婪 12（Extreme Fear）"
  ]
 }
