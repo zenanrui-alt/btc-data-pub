@@ -1096,6 +1096,33 @@ try:
 except Exception as e:
     summary["venues"] = {"probe": {"error": str(e)[:100]}}
 
+# 5j) Futu NiuNiu 7x24 flash (public web endpoint news.futunn.com; may change). Read-only, rolling list in summary["futu_all"].
+#     Like 5i, this is a probe: failures go to summary["futu_probe"], never to errors, and the previous list is kept.
+FUTU_KW = _re.compile(JIN_KW.pattern + r"|Coinbase|币安|Binance|以太坊|稳定币|USDT|USDC|IBIT|贝莱德|SEC|CFTC|沃什|Warsh")
+try: _fprev = (json.load(open("summary.json", encoding="utf-8")).get("futu_all") or []) if os.path.exists("summary.json") else []
+except Exception: _fprev = []
+try:
+    _fr = get("https://news.futunn.com/news-site-api/main/get-flash-list?pageSize=50",
+              {"Referer": "https://news.futunn.com/main/live?lang=zh-cn", "accept-language": "zh-CN,zh;q=0.9"}, timeout=20)
+    _fl = (((_fr.get("data") or {}).get("data") or {}).get("news")) or []
+    fall = []
+    for x in _fl:
+        txt = _clean((x.get("title") or "") + (" " if x.get("title") else "") + (x.get("content") or ""))
+        if not txt: continue
+        try: _ts = int(x.get("time") or 0)
+        except Exception: _ts = 0
+        _bj = (dt.datetime.utcfromtimestamp(_ts) + dt.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S") if _ts else None
+        fall.append({"id": str(x.get("id") or x.get("newsUniqueId")), "ts": _ts, "time": _bj, "text": txt[:220],
+                     "level": x.get("level"), "kw": bool(FUTU_KW.search(txt))})
+    _fids = {f["id"] for f in fall}
+    fall += [f for f in _fprev if isinstance(f, dict) and f.get("id") not in _fids]
+    fall.sort(key=lambda f: f.get("ts") or 0, reverse=True)
+    summary["futu_all"] = fall[:150]
+    summary["futu_probe"] = f"ok {len(_fl)}"
+except Exception as e:
+    summary["futu_all"] = _fprev[:150]
+    summary["futu_probe"] = f"fail: {str(e)[:80]}"
+
 # 5h) Spot-ETF bitcoin holdings (IBIT from iShares site: shares outstanding x basket; all funds from Coinglass ETF list). Daily history kept in alerts_state.json.
 etfh = {}
 try:
