@@ -988,6 +988,114 @@ except Exception as e:
     summary["errors"].append(f"gold cot -> {str(e)[:160]}")
 summary["gold"] = gold
 
+# 5i) More venues, read-only public data: Bybit + Hyperliquid perps, CME bitcoin futures (Yahoo), CFTC Traders in Financial Futures (CME bitcoin).
+#     Like the Binance block, every call is a probe: data lands in summary["venues"], what worked or failed in summary["venues"]["probe"] (never in errors).
+#     Bybit refuses some cloud regions; when it does, the probe says so and the other venues still fill in.
+try:
+    _vn = {"probe": {}}
+    try: _vprev = (json.load(open("summary.json", encoding="utf-8")).get("venues") or {}) if os.path.exists("summary.json") else {}
+    except Exception: _vprev = {}
+    _vh = lambda ms: dt.datetime.utcfromtimestamp(int(ms) / 1000).strftime("%m-%d %H:%M")
+    # --- Bybit BTCUSDT linear perp ---
+    _by = {}; _bydead = False
+    for _nm, _path in (("ticker", "/v5/market/tickers?category=linear&symbol=BTCUSDT"),
+                       ("oi", "/v5/market/open-interest?category=linear&symbol=BTCUSDT&intervalTime=1h&limit=24"),
+                       ("ls", "/v5/market/account-ratio?category=linear&symbol=BTCUSDT&period=1h&limit=24"),
+                       ("kline", "/v5/market/kline?category=linear&symbol=BTCUSDT&interval=60&limit=24")):
+        if _bydead: _vn["probe"]["bybit_" + _nm] = "skipped"; continue
+        _r = None
+        for _h in ("https://api.bybit.com", "https://api.bytick.com"):
+            try:
+                _j = get(_h + _path, timeout=12)
+                if _j.get("retCode") != 0: raise Exception(f"retCode={_j.get('retCode')} {str(_j.get('retMsg'))[:40]}")
+                _r = _j["result"]; _vn["probe"]["bybit_" + _nm] = "ok " + _h.split("//")[1]; break
+            except Exception as e:
+                _vn["probe"]["bybit_" + _nm] = f"fail {_h.split('//')[1]}: {str(e)[:60]}"
+        if _r is None: _bydead = True; continue
+        if _nm == "ticker":
+            _t = _r["list"][0]
+            _by.update({"price": float(_t["lastPrice"]), "funding": float(_t["fundingRate"]),
+                        "oi_btc": round(float(_t.get("singleOpenInterest") or _t["openInterest"])), "vol24_btc": round(float(_t["volume24h"]))})
+        elif _nm == "oi":   # [hour, OI BTC one side], newest first; Bybit reports both sides in openInterest
+            _by["oi_h1"] = [[_vh(x["timestamp"]), round(float(x.get("singleOpenInterest") or float(x["openInterest"]) / 2))] for x in _r["list"]]
+        elif _nm == "ls":   # [hour, account long/short ratio], newest first
+            _by["ls_h1"] = [[_vh(x["timestamp"]), round(float(x["buyRatio"]) / max(float(x["sellRatio"]), 1e-9), 2)] for x in _r["list"]]
+        elif _nm == "kline":  # [hour, close, volume BTC], newest first (Bybit gives no taker split)
+            _by["h1"] = [[_vh(x[0]), float(x[4]), round(float(x[5]), 1)] for x in _r["list"]]
+    if _by: _vn["bybit"] = _by
+    # --- Hyperliquid BTC perp (on-chain venue) ---
+    try:
+        _hl = _post("https://api.hyperliquid.xyz/info", {"type": "metaAndAssetCtxs"}, timeout=15)
+        _hi = next(i for i, u in enumerate(_hl[0]["universe"]) if u.get("name") == "BTC")
+        _hc = _hl[1][_hi]
+        _vn["hyperliquid"] = {"mark": float(_hc["markPx"]), "oracle": float(_hc["oraclePx"]), "oi_btc": round(float(_hc["openInterest"])),
+                              "funding_1h": float(_hc["funding"]), "premium": float(_hc["premium"]), "vol24_btc": round(float(_hc["dayBaseVlm"]))}
+        _hs = (_vprev.get("hyperliquid") or {}).get("oi_hist") or []      # [UTC hour, OI BTC], oldest first, kept for 48 h
+        _hk = dt.datetime.utcnow().strftime("%m-%d %H:00")
+        _hs = [x for x in _hs if x[0] != _hk][-47:] + [[_hk, _vn["hyperliquid"]["oi_btc"]]]
+        _vn["hyperliquid"]["oi_hist"] = _hs
+        _vn["probe"]["hyperliquid"] = "ok"
+    except Exception as e:
+        _vn["probe"]["hyperliquid"] = f"fail: {str(e)[:60]}"
+        if _vprev.get("hyperliquid"): _vn["hyperliquid"] = {"oi_hist": _vprev["hyperliquid"].get("oi_hist", [])}
+    # --- CME bitcoin futures, front month (Yahoo BTC=F): basis vs spot, annualised to the CME last trading day ---
+    try:
+        _cr = None
+        for _h in ("query1", "query2"):
+            try: _cr = _wget(f"https://{_h}.finance.yahoo.com/v8/finance/chart/BTC%3DF?range=1d&interval=5m", 20)["chart"]["result"][0]; break
+            except Exception as e: _vn["probe"]["cme"] = f"fail {_h}: {str(e)[:60]}"
+        if _cr is None: raise Exception("yahoo unavailable")
+        _cm = _cr["meta"]; _fut = float(_cm["regularMarketPrice"])
+        _spot = px_of("BTC")
+        _today = dt.date.today()
+        def _last_fri(y, m):   # CME bitcoin futures expire on the last Friday of the contract month
+            d = dt.date(y + (m == 12), m % 12 + 1, 1) - dt.timedelta(days=1)
+            return d - dt.timedelta(days=(d.weekday() - 4) % 7)
+        _exp = _last_fri(_today.year, _today.month)
+        if _exp < _today: _exp = _last_fri(_today.year + (_today.month == 12), _today.month % 12 + 1)
+        _days = max((_exp - _today).days, 1)
+        _age_min = (time.time() - int(_cm.get("regularMarketTime", 0))) / 60
+        _bp = (_fut / _spot - 1) * 100 if (_spot and _age_min <= 30) else None   # stale quote (CME closed) -> no basis
+        _vn["cme"] = {"fut": _fut, "spot": _spot, "basis_pct": round(_bp, 3) if _bp is not None else None,
+                      "basis_ann_pct": round(_bp * 365 / _days, 2) if (_bp is not None and _days >= 7) else None, "days_to_exp": _days,
+                      "stale": _age_min > 30,
+                      "mkt_time": dt.datetime.utcfromtimestamp(int(_cm.get("regularMarketTime", 0))).strftime("%m-%d %H:%M")}
+        _vn["probe"]["cme"] = "ok"
+    except Exception as e:
+        _vn["probe"]["cme"] = f"fail: {str(e)[:60]}"
+    # --- CFTC Traders in Financial Futures, CME bitcoin (5 BTC contracts). Weekly report: refresh at most every 6 h. ---
+    _cp = _vprev.get("cftc") or {}
+    _cfresh = _cp.get("fetched") and (time.time() - _cp.get("fetched", 0) < 6 * 3600)
+    if _cfresh:
+        _vn["cftc"] = _cp; _vn["probe"]["cftc"] = "cached"
+    else:
+        try:
+            _q = urllib.parse.urlencode({"$where": "cftc_contract_market_code='133741'", "$order": "report_date_as_yyyy_mm_dd DESC", "$limit": "6"})
+            _ct = _wget("https://publicreporting.cftc.gov/resource/gpe5-46if.json?" + _q, 40)
+            def _ci(x, k):
+                try: return int(float(x.get(k)))
+                except Exception: return None
+            _rows = []
+            for x in _ct:
+                r = {"date": str(x.get("report_date_as_yyyy_mm_dd", ""))[:10], "oi": _ci(x, "open_interest_all")}
+                for nm, kl, ks in (("dealer", "dealer_positions_long_all", "dealer_positions_short_all"),
+                                   ("asset_mgr", "asset_mgr_positions_long", "asset_mgr_positions_short"),
+                                   ("lev_money", "lev_money_positions_long", "lev_money_positions_short"),
+                                   ("other", "other_rept_positions_long", "other_rept_positions_short"),
+                                   ("small", "nonrept_positions_long_all", "nonrept_positions_short_all")):
+                    l, s_ = _ci(x, kl), _ci(x, ks)
+                    r[nm] = [l, s_, (l - s_) if (l is not None and s_ is not None) else None]   # [long, short, net] in contracts
+                _rows.append(r)
+            if not _rows: raise Exception("empty")
+            _vn["cftc"] = {"fetched": time.time(), "unit": "contracts of 5 BTC", "rows": _rows}
+            _vn["probe"]["cftc"] = "ok"
+        except Exception as e:
+            _vn["probe"]["cftc"] = f"fail: {str(e)[:60]}"
+            if _cp: _vn["cftc"] = _cp
+    summary["venues"] = _vn
+except Exception as e:
+    summary["venues"] = {"probe": {"error": str(e)[:100]}}
+
 # 5h) Spot-ETF bitcoin holdings (IBIT from iShares site: shares outstanding x basket; all funds from Coinglass ETF list). Daily history kept in alerts_state.json.
 etfh = {}
 try:
@@ -1562,6 +1670,9 @@ try:
                 "etf_last": (lambda e: {"t": e.get("timestamp"), "flow": e.get("flow_usd")} if e else None)((summary.get("etf") or [None])[-1]),
                 "ibit_btc": ((summary.get("etf_hold") or {}).get("IBIT") or {}).get("btc"),
                 "etf_total_btc": (summary.get("etf_hold") or {}).get("cg_total_btc"),
+                "venues": (lambda v: {"by_oi": (v.get("bybit") or {}).get("oi_btc"), "by_ls": _last((v.get("bybit") or {}).get("ls_h1"), 1, 0),
+                                      "by_fund": (v.get("bybit") or {}).get("funding"), "hl_oi": (v.get("hyperliquid") or {}).get("oi_btc"),
+                                      "hl_fund": (v.get("hyperliquid") or {}).get("funding_1h"), "cme_basis_ann": (v.get("cme") or {}).get("basis_ann_pct")})(summary.get("venues") or {}),
                 "coins": {c: {"oi": _last(d.get("oi"), 1), "ls": _last(d.get("ls"), 1), "top": _last(d.get("top_pos"), 1)}
                           for c, d in ((_cg.get("coin_agg") or {}).items()) if isinstance(d, dict)}}
         with open(_hp, "a", encoding="utf-8") as _hf:
