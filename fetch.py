@@ -1123,6 +1123,40 @@ except Exception as e:
     summary["futu_all"] = _fprev[:150]
     summary["futu_probe"] = f"fail: {str(e)[:80]}"
 
+# 5k) Futu NiuNiu bitcoin page news (www.futunn.com/crypto/BTC-CC/news; server-rendered page, read from its __INITIAL_STATE__ JSON). Read-only.
+#     Probe like 5j: failures go to summary["futu_btc_probe"], never to errors, and the previous list is kept.
+try: _bprev = (json.load(open("summary.json", encoding="utf-8")).get("futu_btc") or []) if os.path.exists("summary.json") else []
+except Exception: _bprev = []
+try:
+    _req = urllib.request.Request("https://www.futunn.com/crypto/BTC-CC/news?lang=zh-cn",
+                                  headers={"User-Agent": UA, "accept": "text/html", "accept-language": "zh-CN,zh;q=0.9"})
+    with urllib.request.urlopen(_req, timeout=25) as _r:
+        _html_page = _r.read().decode("utf-8", "replace")
+    _mk = "window.__INITIAL_STATE__="
+    _i = _html_page.index(_mk) + len(_mk)
+    _raw = _html_page[_i:_html_page.index("</script>", _i)].strip()
+    if ";(function" in _raw: _raw = _raw[:_raw.index(";(function")]
+    _st = json.loads(_raw.rstrip(";"))
+    _bl = ((_st.get("stock_news") or {}).get("list")) or []
+    ball = []
+    for x in _bl:
+        _t = _clean(x.get("title") or "")
+        if not _t: continue
+        try: _ts = int(x.get("time") or 0)
+        except Exception: _ts = 0
+        ball.append({"id": str(x.get("id")), "ts": _ts,
+                     "time": (dt.datetime.utcfromtimestamp(_ts) + dt.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S") if _ts else None,
+                     "title": _t[:160], "abstract": _clean(x.get("abstract") or "")[:240], "source": x.get("source"),
+                     "imp": x.get("impt_lvl"), "url": (x.get("url") or "").split("?")[0]})
+    _bids = {b["id"] for b in ball}
+    ball += [b for b in _bprev if isinstance(b, dict) and b.get("id") not in _bids]
+    ball.sort(key=lambda b: b.get("ts") or 0, reverse=True)
+    summary["futu_btc"] = ball[:80]
+    summary["futu_btc_probe"] = f"ok {len(_bl)}"
+except Exception as e:
+    summary["futu_btc"] = _bprev[:80]
+    summary["futu_btc_probe"] = f"fail: {str(e)[:80]}"
+
 # 5h) Spot-ETF bitcoin holdings (IBIT from iShares site: shares outstanding x basket; all funds from Coinglass ETF list). Daily history kept in alerts_state.json.
 etfh = {}
 try:
