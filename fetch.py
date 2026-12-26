@@ -1154,8 +1154,33 @@ try:
     summary["futu_btc"] = ball[:80]
     summary["futu_btc_probe"] = f"ok {len(_bl)}"
 except Exception as e:
-    summary["futu_btc"] = _bprev[:80]
-    summary["futu_btc_probe"] = f"fail: {str(e)[:80]}"
+    # Fallback: Futu search API (JSON, latest few bitcoin news per keyword); merged into the rolling list each run.
+    _perr = str(e)[:60]
+    try:
+        ball, _n = [], 0
+        for _kw in ("比特币", "BTC"):
+            _sr = get("https://www.futunn.com/search-stock/predict?keyword=" + urllib.parse.quote(_kw) + "&lang=zh-cn",
+                      {"Referer": "https://www.futunn.com/", "accept-language": "zh-CN,zh;q=0.9"}, timeout=20)
+            for x in ((_sr.get("data") or {}).get("news")) or []:
+                _t = _clean(x.get("title") or "")
+                if not _t: continue
+                try: _ts = int(x.get("timestamp") or 0)
+                except Exception: _ts = 0
+                _n += 1
+                ball.append({"id": str(x.get("newsUniqueId")), "ts": _ts,
+                             "time": (dt.datetime.utcfromtimestamp(_ts) + dt.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S") if _ts else None,
+                             "title": _t[:160], "abstract": "", "source": None, "imp": None, "url": (x.get("url") or "").split("?")[0]})
+        _seen, _uniq = set(), []
+        for b in ball:
+            if b["id"] in _seen: continue
+            _seen.add(b["id"]); _uniq.append(b)
+        _uniq += [b for b in _bprev if isinstance(b, dict) and b.get("id") not in _seen]
+        _uniq.sort(key=lambda b: b.get("ts") or 0, reverse=True)
+        summary["futu_btc"] = _uniq[:80]
+        summary["futu_btc_probe"] = f"ok-search {_n} (page: {_perr})"
+    except Exception as e2:
+        summary["futu_btc"] = _bprev[:80]
+        summary["futu_btc_probe"] = f"fail: page {_perr}; search {str(e2)[:60]}"
 
 # 5h) Spot-ETF bitcoin holdings (IBIT from iShares site: shares outstanding x basket; all funds from Coinglass ETF list). Daily history kept in alerts_state.json.
 etfh = {}
