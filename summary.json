@@ -1,52 +1,57 @@
 {
- "ts_utc": "2026-12-26T20:16:28Z",
+ "ts_utc": "2026-12-26T20:27:29Z",
  "heatmap": {},
  "heatmap_extra": {},
  "coinbase": {
-  "price": 49341.25,
+  "price": 49375.49,
   "ref": "okx",
-  "binance_price": 49386.6,
-  "premium_pct": -0.092,
-  "usdc_usdt": 1.00073,
-  "usdt_disc_pct": -0.073,
-  "premium_adj_pct": -0.019,
-  "last1000_taker_buy_btc": 2.175,
-  "last1000_taker_sell_btc": 4.073,
-  "buy_ratio": 34.8,
-  "span_min": 1.7
+  "binance_price": 49416.2,
+  "premium_pct": -0.082,
+  "usdc_usdt": 1.00072,
+  "usdt_disc_pct": -0.072,
+  "premium_adj_pct": -0.01,
+  "last1000_taker_buy_btc": 2.167,
+  "last1000_taker_sell_btc": 4.223,
+  "buy_ratio": 33.9,
+  "span_min": 2.8
  },
  "etf": null,
  "errors": [
   "coinglass skipped this pass -> code=401 msg=Upgrade plan",
   "gold gld_opt -> HTTP Error 403: Forbidden",
-  "tg subs -> HTTP Error 401: Unauthorized"
+  "tg subs -> HTTP Error 401: Unauthorized",
+  "tg 8734.. -> HTTP Error 401: Unauthorized",
+  "tg 5107.. -> HTTP Error 401: Unauthorized",
+  "tg 8652.. -> HTTP Error 401: Unauthorized",
+  "tg 8551.. -> HTTP Error 401: Unauthorized",
+  "tg 8942.. -> HTTP Error 401: Unauthorized"
  ],
  "source": "github-actions",
  "coinglass_status": "code=401 msg=Upgrade plan",
  "coinbase_book": {
-  "best_bid": 49341.25,
-  "best_ask": 49341.26,
+  "best_bid": 49375.52,
+  "best_ask": 49375.53,
   "bin_usd": 250,
   "asks": [
    [
     49250,
-    99.8
+    73.5
    ],
    [
     49500,
-    54.3
+    70.5
    ],
    [
     49750,
-    97.5
+    102.7
    ],
    [
     50000,
-    33.8
+    34.3
    ],
    [
     50250,
-    11.2
+    12.7
    ],
    [
     50500,
@@ -80,19 +85,19 @@
   "bids": [
    [
     49250,
-    54.8
+    84.1
    ],
    [
     49000,
-    102.0
+    100.7
    ],
    [
     48750,
-    129.8
+    105.9
    ],
    [
     48500,
-    73.2
+    63.2
    ],
    [
     48250,
@@ -116,11 +121,11 @@
    ],
    [
     47000,
-    40.7
+    40.8
    ],
    [
     46750,
-    13.7
+    12.7
    ],
    [
     46500,
@@ -131,8 +136,8 @@
  "coinbase_h1": [
   [
    "12-26 20:00",
-   49322.49,
-   45.7
+   49352.84,
+   72.0
   ],
   [
    "12-26 19:00",
@@ -371,13 +376,6 @@
   ]
  ],
  "coinbase_flow": [
-  {
-   "t": "2026-12-25T02:04:44Z",
-   "px": 49506.41,
-   "buy": 6.085,
-   "sell": 0.995,
-   "span_min": 1.8
-  },
   {
    "t": "2026-12-25T02:15:47Z",
    "px": 49473.44,
@@ -1770,13 +1768,20 @@
    "buy": 2.175,
    "sell": 4.073,
    "span_min": 1.7
+  },
+  {
+   "t": "2026-12-26T20:27:29Z",
+   "px": 49375.49,
+   "buy": 2.167,
+   "sell": 4.223,
+   "span_min": 2.8
   }
  ],
  "coinbase_taker": {
-  "last_id": 1202722262,
-  "last_t": "2026-12-26T20:16:25.740474Z",
+  "last_id": 1202726435,
+  "last_t": "2026-12-26T20:27:26.520880Z",
   "complete": true,
-  "new_trades": 5279,
+  "new_trades": 4173,
   "hours": {
    "2026-12-21T20": [
     28.161,
@@ -2359,16 +2364,16 @@
     60.0
    ],
    "2026-12-26T20": [
-    18.743,
-    34.303,
-    16.42
+    32.5,
+    46.121,
+    27.44
    ]
   },
   "today": {
    "date": "2026-12-26",
-   "buy": 2401.2,
-   "sell": 2455.1,
-   "net": -53.8,
+   "buy": 2415.0,
+   "sell": 2466.9,
+   "net": -51.9,
    "covered_pct": 100.0
   }
  },
@@ -2385,9 +2390,9 @@
   "spot_h1": [
    [
     "12-26 20:00",
-    49385.4,
-    470.0,
-    34.6
+    49414.92,
+    757.4,
+    -65.8
    ],
    [
     "12-26 19:00",
@@ -2677,23 +2682,23 @@
    "asks": [
     [
      49250,
-     159.0
+     149.6
     ],
     [
      49500,
-     104.2
+     122.0
     ],
     [
      49750,
-     53.2
+     53.3
     ],
     [
      50000,
-     57.7
+     57.8
     ],
     [
      50250,
-     79.8
+     85.6
     ],
     [
      50500,
@@ -2703,27 +2708,27 @@
    "bids": [
     [
      49250,
-     247.3
+     198.4
     ],
     [
      49000,
-     105.5
+     73.7
     ],
     [
      48750,
-     26.7
+     26.6
     ],
     [
      48500,
-     462.5
+     458.9
     ],
     [
      48250,
-     50.8
+     50.9
     ],
     [
      48000,
-     62.4
+     62.2
     ]
    ]
   }
@@ -7058,17 +7063,17 @@
    "leverage": 0.0,
    "drop_to_liq_pct": null,
    "coins": {},
-   "avail_pct": 861606.4
+   "avail_pct": 861049.1
   }
  },
  "onchain_liq": {
   "BTC": {
-   "price": 49360.8,
+   "price": 49392.3,
    "n_whales": 11,
    "total_usd": 2403051760,
    "below": [
     {
-     "price": 47879.976,
+     "price": 47910.531,
      "usd": 12495007.455900576,
      "n": 1,
      "long": 12495007.455900576,
@@ -7085,7 +7090,7 @@
      "liq": 12034.942626827533,
      "lev": 1.3,
      "hf": 4.052,
-     "dist_pct": -75.62,
+     "dist_pct": -75.63,
      "addr": "0x7cd0…c912"
     },
     {
@@ -7095,7 +7100,7 @@
      "liq": 16366.006335078466,
      "lev": 1.4,
      "hf": 3.02,
-     "dist_pct": -66.84,
+     "dist_pct": -66.87,
      "addr": "0xabdb…f8d6"
     },
     {
@@ -7105,7 +7110,7 @@
      "liq": 13064.232061498029,
      "lev": 1.3,
      "hf": 3.784,
-     "dist_pct": -73.53,
+     "dist_pct": -73.55,
      "addr": "0xb561…5f60"
     },
     {
@@ -7115,7 +7120,7 @@
      "liq": 16688.497640570353,
      "lev": 1.4,
      "hf": 2.962,
-     "dist_pct": -66.19,
+     "dist_pct": -66.21,
      "addr": "0x219d…ded1"
     },
     {
@@ -7125,7 +7130,7 @@
      "liq": 18022.013939996195,
      "lev": 1.4,
      "hf": 2.743,
-     "dist_pct": -63.49,
+     "dist_pct": -63.51,
      "addr": "0x9d8f…b9ea"
     },
     {
@@ -7135,7 +7140,7 @@
      "liq": 11654.05572561814,
      "lev": 1.3,
      "hf": 4.242,
-     "dist_pct": -76.39,
+     "dist_pct": -76.41,
      "addr": "0x8559…36c0"
     },
     {
@@ -7145,7 +7150,7 @@
      "liq": 17751.095378321632,
      "lev": 1.4,
      "hf": 3.037,
-     "dist_pct": -64.04,
+     "dist_pct": -64.06,
      "addr": "0xb213…5e08"
     },
     {
@@ -7155,7 +7160,7 @@
      "liq": 16960.870489706787,
      "lev": 1.4,
      "hf": 2.915,
-     "dist_pct": -65.64,
+     "dist_pct": -65.66,
      "addr": "0x834b…8389"
     },
     {
@@ -7165,7 +7170,7 @@
      "liq": 47918.416807201036,
      "lev": 5.7,
      "hf": 1.032,
-     "dist_pct": -2.92,
+     "dist_pct": -2.98,
      "addr": "0x5f46…0726"
     },
     {
@@ -7175,7 +7180,7 @@
      "liq": 62264.44312769484,
      "lev": null,
      "hf": 0.794,
-     "dist_pct": 26.14,
+     "dist_pct": 26.06,
      "addr": "0xb5c9…adf4"
     },
     {
@@ -7185,18 +7190,18 @@
      "liq": 59446.82798983652,
      "lev": null,
      "hf": 0.832,
-     "dist_pct": 20.43,
+     "dist_pct": 20.36,
      "addr": "0x9297…21bf"
     }
    ]
   },
   "ETH": {
-   "price": 1575.88,
+   "price": 1576.73,
    "n_whales": 37,
    "total_usd": 1522993730,
    "below": [
     {
-     "price": 1441.9302,
+     "price": 1442.70795,
      "usd": 214770227.7713547,
      "n": 6,
      "long": 214770227.7713547,
@@ -7204,7 +7209,7 @@
      "dist_pct": -8.5
     },
     {
-     "price": 1536.4830000000002,
+     "price": 1537.31175,
      "usd": 63984878.940624714,
      "n": 2,
      "long": 63984878.940624714,
@@ -7212,7 +7217,7 @@
      "dist_pct": -2.5
     },
     {
-     "price": 1355.2568,
+     "price": 1355.9878,
      "usd": 30465760.87165114,
      "n": 1,
      "long": 30465760.87165114,
@@ -7220,7 +7225,7 @@
      "dist_pct": -14.0
     },
     {
-     "price": 1504.9654,
+     "price": 1505.7771500000001,
      "usd": 27512215.474942736,
      "n": 1,
      "long": 27512215.474942736,
@@ -7228,7 +7233,7 @@
      "dist_pct": -4.5
     },
     {
-     "price": 1489.2066,
+     "price": 1490.0098500000001,
      "usd": 7915072.264570629,
      "n": 1,
      "long": 7915072.264570629,
@@ -7238,7 +7243,7 @@
    ],
    "above": [
     {
-     "price": 1583.7594000000001,
+     "price": 1584.61365,
      "usd": 8299297.909370367,
      "n": 1,
      "long": 8299297.909370367,
@@ -7254,7 +7259,7 @@
      "liq": 939.3515407392775,
      "lev": 2.0,
      "hf": 1.718,
-     "dist_pct": -40.39,
+     "dist_pct": -40.42,
      "addr": "0x741a…31f3"
     },
     {
@@ -7264,7 +7269,7 @@
      "liq": 899.8990321470475,
      "lev": 1.9,
      "hf": 1.805,
-     "dist_pct": -42.9,
+     "dist_pct": -42.93,
      "addr": "0x28a5…a6b0"
     },
     {
@@ -7274,7 +7279,7 @@
      "liq": 737.6864811652592,
      "lev": 1.6,
      "hf": 2.14,
-     "dist_pct": -53.19,
+     "dist_pct": -53.21,
      "addr": "0xbf7e…35ee"
     },
     {
@@ -7284,7 +7289,7 @@
      "liq": 849.8750634870896,
      "lev": 1.8,
      "hf": 1.858,
-     "dist_pct": -46.07,
+     "dist_pct": -46.1,
      "addr": "0x3478…ddcf"
     },
     {
@@ -7294,7 +7299,7 @@
      "liq": 1443.7020571185694,
      "lev": 4.3,
      "hf": 1.094,
-     "dist_pct": -8.39,
+     "dist_pct": -8.44,
      "addr": "0xc70a…3810"
     },
     {
@@ -7304,7 +7309,7 @@
      "liq": 1443.6166867375075,
      "lev": 4.3,
      "hf": 1.094,
-     "dist_pct": -8.39,
+     "dist_pct": -8.44,
      "addr": "0x2bd7…fb82"
     },
     {
@@ -7314,7 +7319,7 @@
      "liq": 1539.2451262396478,
      "lev": 5.5,
      "hf": 1.026,
-     "dist_pct": -2.32,
+     "dist_pct": -2.38,
      "addr": "0x9992…f242"
     },
     {
@@ -7324,7 +7329,7 @@
      "liq": 922.6646556830926,
      "lev": 2.0,
      "hf": 1.711,
-     "dist_pct": -41.45,
+     "dist_pct": -41.48,
      "addr": "0xdea6…1d5c"
     },
     {
@@ -7334,7 +7339,7 @@
      "liq": 1036.512690060134,
      "lev": 2.2,
      "hf": 1.523,
-     "dist_pct": -34.23,
+     "dist_pct": -34.26,
      "addr": "0x51ab…4eaf"
     },
     {
@@ -7344,7 +7349,7 @@
      "liq": 913.1794392623011,
      "lev": 1.9,
      "hf": 1.729,
-     "dist_pct": -42.05,
+     "dist_pct": -42.08,
      "addr": "0x6b9e…84af"
     },
     {
@@ -7354,7 +7359,7 @@
      "liq": 1355.2677797477672,
      "lev": 3.6,
      "hf": 1.165,
-     "dist_pct": -14.0,
+     "dist_pct": -14.05,
      "addr": "0xf42b…2b51"
     },
     {
@@ -7364,7 +7369,7 @@
      "liq": 508.47078816579676,
      "lev": 1.4,
      "hf": 3.105,
-     "dist_pct": -67.73,
+     "dist_pct": -67.75,
      "addr": "0x3289…9d97"
     },
     {
@@ -7374,7 +7379,7 @@
      "liq": 1001.6647853587574,
      "lev": 2.1,
      "hf": 1.625,
-     "dist_pct": -36.44,
+     "dist_pct": -36.47,
      "addr": "0x7f0b…8809"
     },
     {
@@ -7384,7 +7389,7 @@
      "liq": 1503.4478873118176,
      "lev": 5.0,
      "hf": 1.05,
-     "dist_pct": -4.6,
+     "dist_pct": -4.65,
      "addr": "0x9d6c…6f75"
     },
     {
@@ -7394,7 +7399,7 @@
      "liq": 1535.573340155087,
      "lev": 5.5,
      "hf": 1.028,
-     "dist_pct": -2.56,
+     "dist_pct": -2.61,
      "addr": "0x989b…ae18"
     }
    ]
@@ -7407,7 +7412,7 @@
   "oc_short": 0,
   "has_exmap": false
  },
- "okx_top_pos": 0.9718659563700313,
+ "okx_top_pos": 0.9713310417481195,
  "whale_entry": {},
  "whale_news": [
   {
@@ -7419,23 +7424,23 @@
   }
  ],
  "ma": {
-  "d_ema200": 68016,
+  "d_ema200": 68017,
   "d_sma200": 68441,
-  "d_sma50": 56143,
+  "d_sma50": 56144,
   "d_sma365": 71847,
   "w_ema200": 68324,
   "n_d": 1000,
   "n_w": 468
  },
  "reversal": {
-  "oi_yi": 24.23,
+  "oi_yi": 24.25,
   "oi_target_yi": 36.3,
   "retail_ls": 1.54,
   "retail_ls_bn": null,
   "retail_ls_bn_24h_high": null,
   "bn_ok": true,
   "wick": null,
-  "spot_buy_15m": 60.3,
+  "spot_buy_15m": 49.7,
   "conds": {
    "oi": true,
    "ls": true,
@@ -9567,19 +9572,19 @@
    "chg1h": 0.02
   },
   "NVDA": {
-   "last": 141.05,
-   "chg24h": 0.75,
-   "chg1h": 0.06
+   "last": 141.08,
+   "chg24h": 0.76,
+   "chg1h": 0.09
   },
   "GOLD": {
-   "last": 3647.1,
-   "chg24h": -0.01,
-   "chg1h": 0.0
+   "last": 3647.8,
+   "chg24h": 0.01,
+   "chg1h": 0.02
   },
   "OIL": {
-   "last": 81.34,
-   "chg24h": 0.31,
-   "chg1h": 0.2
+   "last": 81.35,
+   "chg24h": 0.28,
+   "chg1h": 0.22
   },
   "DXY": {
    "last": 106.064,
@@ -9707,12 +9712,12 @@
    "cftc": "cached"
   },
   "hyperliquid": {
-   "mark": 49370.0,
-   "oracle": 49390.0,
-   "oi_btc": 50738,
+   "mark": 49407.0,
+   "oracle": 49424.4,
+   "oi_btc": 50715,
    "funding_1h": 1.25e-05,
-   "premium": -0.0004049403,
-   "vol24_btc": 44151,
+   "premium": -0.0003520528,
+   "vol24_btc": 43946,
    "oi_hist": [
     [
      "12-25 14:00",
@@ -9836,15 +9841,15 @@
     ],
     [
      "12-26 20:00",
-     50738
+     50715
     ]
    ]
   },
   "cme": {
    "fut": 49810.0,
-   "spot": 49360.8,
-   "basis_pct": 0.91,
-   "basis_ann_pct": 9.77,
+   "spot": 49392.3,
+   "basis_pct": 0.846,
+   "basis_ann_pct": 9.08,
    "days_to_exp": 34,
    "stale": false,
    "mkt_time": "12-26 20:02"
@@ -11233,8 +11238,89 @@
   }
  ],
  "futu_probe": "ok 50",
- "futu_btc": [],
- "futu_btc_probe": "fail: substring not found",
+ "futu_btc": [
+  {
+   "id": "1008335155",
+   "ts": 1798310141,
+   "time": "2026-12-27 02:35:41",
+   "title": "彭博分析师称比特币七次跌50%均收复",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/flash/1008335155/bloomberg-analysts-note-that-bitcoin-has-recovered-from-seven-separate"
+  },
+  {
+   "id": "1008335032",
+   "ts": 1798307557,
+   "time": "2026-12-27 01:52:37",
+   "title": "27.2%量子风险BTC集中于289个地址",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/flash/1008335032/27-2-of-bitcoin-quantum-risk-is-concentrated-in-289"
+  },
+  {
+   "id": "1008334957",
+   "ts": 1798306200,
+   "time": "2026-12-27 01:30:00",
+   "title": "一项为期11年的回顾研究发现，比特币的“圣诞行情”声誉大多是个神话",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/post/1008334957/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an"
+  },
+  {
+   "id": "1008334919",
+   "ts": 1798305332,
+   "time": "2026-12-27 01:15:32",
+   "title": "比特币网络算力跌破1ZH/s",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/flash/1008334919/bitcoin-network-hashrate-falls-below-1-zh-s"
+  },
+  {
+   "id": "1008334844",
+   "ts": 1798302712,
+   "time": "2026-12-27 00:31:52",
+   "title": "超越比特币：为何华尔街在加密寒冬中对 Hyperliquid 的 HYPE 青睐有加",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/post/1008334844/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquid-s"
+  },
+  {
+   "id": "1008333453",
+   "ts": 1798284403,
+   "time": "2026-12-26 19:26:43",
+   "title": "Hayes 预警 AI 泡沫破裂：BTC 反弹至 9 万美元后迎 2008 式崩盘",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/post/1008333453/hayes-warns-of-ai-bubble-burst-bitcoin-to-rebound-to"
+  },
+  {
+   "id": "1008333423",
+   "ts": 1798284358,
+   "time": "2026-12-26 19:25:58",
+   "title": "562 万 BTC 面临量子威胁，289 个地址集中 27% 风险敞口",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/post/1008333423/5-62-million-btc-face-quantum-threats-with-27-of"
+  },
+  {
+   "id": "1007712731",
+   "ts": 1797547148,
+   "time": "2026-12-18 06:39:08",
+   "title": "BTC Digital | 20-F/A：年度報告/過渡報告/註冊聲明(修正)",
+   "abstract": "",
+   "source": null,
+   "imp": null,
+   "url": "https://news.futunn.com/notice/1007712731/registration-statement-annual-report-transition-report-amendment"
+  }
+ ],
+ "futu_btc_probe": "ok-search 8 (page: substring not found)",
  "etf_hold": {
   "IBIT": {
    "btc": 699833,
@@ -11308,12 +11394,12 @@
   ]
  },
  "options": {
-  "dvol": 61.3,
-  "dvol_24h": 0.8,
+  "dvol": 61.5,
+  "dvol_24h": 0.9,
   "skew_exp": "8JAN27",
-  "put10_iv": 64.42,
-  "call10_iv": 56.43,
-  "skew10": 8.0,
+  "put10_iv": 64.36,
+  "call10_iv": 56.5,
+  "skew10": 7.9,
   "key_exp": "29JAN27",
   "key_puts": [
    42000,
@@ -11326,57 +11412,57 @@
    62000
   ],
   "buy_puts_1h": 1,
-  "buy_calls_1h": 0,
+  "buy_calls_1h": 30,
   "big_1h": []
  },
  "alts": {
   "ETH": {
-   "oi_m": 1314.2,
-   "oi_chg24": -1.6,
+   "oi_m": 1313.4,
+   "oi_chg24": -1.7,
    "ls": 2.04,
    "fund": 0.0012
   },
   "SOL": {
-   "oi_m": 205.2,
+   "oi_m": 205.3,
    "oi_chg24": -0.4,
-   "ls": 3.04,
+   "ls": 3.05,
    "fund": -0.0072
   },
   "XRP": {
    "oi_m": 80.8,
-   "oi_chg24": -0.9,
+   "oi_chg24": -1.1,
    "ls": 2.11,
-   "fund": 0.0047
+   "fund": 0.0049
   },
   "ADA": {
    "oi_m": 23.6,
-   "oi_chg24": -0.3,
+   "oi_chg24": -0.4,
    "ls": 2.06,
-   "fund": -0.0022
+   "fund": -0.0004
   },
   "DOGE": {
-   "oi_m": 60.7,
-   "oi_chg24": -2.5,
+   "oi_m": 60.6,
+   "oi_chg24": -2.6,
    "ls": 3.02,
-   "fund": 0.0072
+   "fund": 0.0071
   },
   "UNI": {
    "oi_m": 24.7,
-   "oi_chg24": 0.6,
-   "ls": 1.88,
-   "fund": 0.0073
+   "oi_chg24": 0.7,
+   "ls": 1.86,
+   "fund": 0.0074
   },
   "SUI": {
-   "oi_m": 20.2,
-   "oi_chg24": -0.6,
+   "oi_m": 20.1,
+   "oi_chg24": -0.7,
    "ls": 2.39,
-   "fund": 0.0091
+   "fund": 0.0086
   },
   "LTC": {
    "oi_m": 22.6,
    "oi_chg24": 2.7,
-   "ls": 2.45,
-   "fund": 0.0087
+   "ls": 2.44,
+   "fund": 0.0067
   }
  },
  "fear_greed": {
@@ -11384,5 +11470,7 @@
   "label": "Extreme Fear",
   "prev": 15
  },
- "alerts_sent": []
+ "alerts_sent": [
+  "🐋 链上强平集中区 ETH 1537（-2.5%）≈0.64亿美元 / 2个大户多单"
+ ]
 }
